@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T22:46:54+00:00",
+  "updated": "2026-11-29T22:47:35+00:00",
   "posts": [
+    {
+      "id": "07110324",
+      "image": "img/07110324.png",
+      "image_sha": "cde0a40255b217cd4fe3b292b8ce205e093f9120",
+      "url": "https://www.radiodos.com.ar/217855-trfa-brutal-agresion-al-plantel-de-municipal-de-laishi-en-goya-previo-a-la-final",
+      "title": "TRFA: Brutal agresión al plantel de Municipal de Laishí en Goya previo a la final",
+      "volanta": "Escándalo y violencia en el fútbol regional",
+      "date": "2026-11-29T22:47:35+00:00"
+    },
     {
       "id": "5c71fe73",
       "image": "img/5c71fe73.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio intensifica acciones de prevención para evitar la proliferación del mosquito del dengue",
       "volanta": "ACCIONES",
       "date": "2026-11-26T13:27:29+00:00"
-    },
-    {
-      "id": "132e15a0",
-      "image": "img/132e15a0.png",
-      "image_sha": "2d68c7173e78dc27586b22af2d7e61a76ecc7011",
-      "url": "https://www.radiodos.com.ar/217693-santo-tome-una-empleada-domestica-fue-atacada-por-el-perro-pitbull-de-su-empleador",
-      "title": "Santo Tomé: una empleada doméstica fue atacada por el perro Pitbull de su empleador",
-      "volanta": "FUE DERIVADA A CORRIENTES",
-      "date": "2026-11-26T12:59:12+00:00"
     }
   ]
 }
