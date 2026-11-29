@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T16:57:44+00:00",
+  "updated": "2026-11-29T18:38:54+00:00",
   "posts": [
+    {
+      "id": "6936fa99",
+      "image": "img/6936fa99.png",
+      "image_sha": "b79d9357965da4e50b50606f01a567e2e382b9f7",
+      "url": "https://www.radiodos.com.ar/217853-hallaron-mas-de-50-envoltorios-de-marihuana-en-una-plaza-frente-a-la-basilica-de-itati",
+      "title": "Hallaron más de 50 envoltorios de marihuana en una plaza frente a la Basílica de Itatí",
+      "volanta": "CORRIENTES",
+      "date": "2026-11-29T18:38:54+00:00"
+    },
     {
       "id": "2cfbfab8",
       "image": "img/2cfbfab8.png",
@@ -531,15 +540,6 @@
       "title": "Advertencia de ANSES por estafas: cómo operan los falsos gestores que intentan quedarse con claves y cuentas",
       "volanta": "ALERTA",
       "date": "2026-11-26T12:38:46+00:00"
-    },
-    {
-      "id": "0422dba8",
-      "image": "img/0422dba8.png",
-      "image_sha": "813b320c044bc9c4aaf0ab743d3c462925631bbf",
-      "url": "https://www.radiodos.com.ar/217690-recuperan-dos-vehiculos-denunciados-como-robados-un-hombre-fue-detenido",
-      "title": "Recuperan dos vehículos denunciados como robados: Un hombre fue detenido",
-      "volanta": "SANTA LUCÍA",
-      "date": "2026-11-26T12:05:09+00:00"
     }
   ]
 }
