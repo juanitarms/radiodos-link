@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T13:18:52+00:00",
+  "updated": "2026-11-29T13:32:31+00:00",
   "posts": [
+    {
+      "id": "8603aff9",
+      "image": "img/8603aff9.png",
+      "image_sha": "dfb2028b0c660ddb7f1af8dc59a5191cd1cc6739",
+      "url": "https://www.radiodos.com.ar/217846-braillard-poccard-encabezo-el-acto-por-el-185-aniversario-de-la-batalla-de-caa-guazu",
+      "title": "Braillard Poccard encabezó el acto por el 185° aniversario de la Batalla de Caá Guazú",
+      "volanta": "CHAVARRÍA",
+      "date": "2026-11-29T13:32:31+00:00"
+    },
     {
       "id": "adb6f6dc",
       "image": "img/adb6f6dc.png",
@@ -531,15 +540,6 @@
       "title": "Alerta hidrológica: Yacyretá anuncia crecimiento de los ríos Paraná y Uruguay",
       "volanta": "PARA LOS PRÓXIMOS DÍAS",
       "date": "2026-11-26T11:02:25+00:00"
-    },
-    {
-      "id": "6222cebc",
-      "image": "img/6222cebc.png",
-      "image_sha": "3e382a6db35f28ab5238dddad042ce74a9768907",
-      "url": "https://www.radiodos.com.ar/217677-torneo-clausura-la-liga-profesional-designo-a-los-arbitros-para-los-partidos-de-cuartos-de-final",
-      "title": "Torneo Clausura: La Liga Profesional designó a los árbitros para los partidos de cuartos de final",
-      "volanta": "DEPORTES",
-      "date": "2026-11-25T23:24:06+00:00"
     }
   ]
 }
