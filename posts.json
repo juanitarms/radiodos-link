@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T13:32:31+00:00",
+  "updated": "2026-11-29T15:24:27+00:00",
   "posts": [
+    {
+      "id": "534fcae6",
+      "image": "img/534fcae6.png",
+      "image_sha": "706fe92a59b7d363e5a5672d30564b62c7f32d14",
+      "url": "https://www.radiodos.com.ar/217849-crece-el-rio-parana-y-en-itati-ya-supero-los-630-metros",
+      "title": "Crece el río Paraná y en Itatí ya superó los 6,30 metros",
+      "volanta": "CORRIENTES",
+      "date": "2026-11-29T15:24:27+00:00"
+    },
     {
       "id": "8603aff9",
       "image": "img/8603aff9.png",
@@ -531,15 +540,6 @@
       "title": "Hermanos adolescentes fueron los autores del robo a una escuela técnica",
       "volanta": "PASO DE LOS LIBRES",
       "date": "2026-11-26T11:22:11+00:00"
-    },
-    {
-      "id": "8cc3071f",
-      "image": "img/8cc3071f.png",
-      "image_sha": "d80c2ee63cd112cda2d110b001cd49e3e0fa7a0d",
-      "url": "https://www.radiodos.com.ar/217682-alerta-hidrologica-yacyreta-anuncia-crecimiento-de-los-rios-parana-y-uruguay",
-      "title": "Alerta hidrológica: Yacyretá anuncia crecimiento de los ríos Paraná y Uruguay",
-      "volanta": "PARA LOS PRÓXIMOS DÍAS",
-      "date": "2026-11-26T11:02:25+00:00"
     }
   ]
 }
