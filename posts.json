@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-28T12:27:54+00:00",
+  "updated": "2026-11-29T13:18:52+00:00",
   "posts": [
+    {
+      "id": "adb6f6dc",
+      "image": "img/adb6f6dc.png",
+      "image_sha": "fe5998d3ddcdde10216568546fdb024ab5e510ba",
+      "url": "https://www.radiodos.com.ar/217848-gustavo-valdes-continuara-conduciendo-la-ucr-de-corrientes-con-una-lista-de-unidad",
+      "title": "Gustavo Valdés continuará conduciendo la UCR de Corrientes con una lista de unidad",
+      "volanta": "UNIDAD Y RENOVACIÓN PARTIDARIA",
+      "date": "2026-11-29T13:18:52+00:00"
+    },
     {
       "id": "a4b86e5c",
       "image": "img/a4b86e5c.png",
@@ -531,15 +540,6 @@
       "title": "Torneo Clausura: La Liga Profesional designó a los árbitros para los partidos de cuartos de final",
       "volanta": "DEPORTES",
       "date": "2026-11-25T23:24:06+00:00"
-    },
-    {
-      "id": "32a62e14",
-      "image": "img/32a62e14.png",
-      "image_sha": "ccc74b7f31685e72b148d2621a514ae85c310099",
-      "url": "https://www.radiodos.com.ar/217672-copa-argentina-el-silbatoy-el-escenario-elegidos-que-guardan-el-secreto-de-la-gloria-en-la-gran-definicion",
-      "title": "Copa Argentina: El silbatoy el escenario elegidos que guardan el secreto de la gloria en la gran definición",
-      "volanta": "Miércoles 2 de diciembre a las 20 horas",
-      "date": "2026-11-25T23:23:11+00:00"
     }
   ]
 }
