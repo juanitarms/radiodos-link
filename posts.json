@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T16:56:49+00:00",
+  "updated": "2026-11-29T16:57:44+00:00",
   "posts": [
+    {
+      "id": "2cfbfab8",
+      "image": "img/2cfbfab8.png",
+      "image_sha": "c76c278aab056f82ade50899cd6c366b0e122058",
+      "url": "https://www.radiodos.com.ar/217852-el-parque-industrial-santa-catalina-ya-cuenta-con-53-empresas-vinculadas-y-dos-mas-por-instalarse",
+      "title": "El Parque Industrial Santa Catalina ya cuenta con 53 empresas vinculadas y dos más por instalarse",
+      "volanta": "CORRIENTES",
+      "date": "2026-11-29T16:57:44+00:00"
+    },
     {
       "id": "10ee703c",
       "image": "img/10ee703c.png",
@@ -531,15 +540,6 @@
       "title": "Recuperan dos vehículos denunciados como robados: Un hombre fue detenido",
       "volanta": "SANTA LUCÍA",
       "date": "2026-11-26T12:05:09+00:00"
-    },
-    {
-      "id": "80108993",
-      "image": "img/80108993.png",
-      "image_sha": "2f915f55e03717b91a96cbc08db1ae7442c55566",
-      "url": "https://www.radiodos.com.ar/217685-el-senado-provincial-preve-debatir-el-presupuesto-y-da-ingreso-al-pliego-de-ortega-hoy",
-      "title": "El Senado Provincial prevé debatir el Presupuesto y da ingreso al pliego de Ortega hoy",
-      "volanta": "CIERRE DEL PERÍODO ORDINARIO DE SESIONES",
-      "date": "2026-11-26T11:47:23+00:00"
     }
   ]
 }
