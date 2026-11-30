@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T21:02:17+00:00",
+  "updated": "2026-11-30T21:03:05+00:00",
   "posts": [
+    {
+      "id": "a28fa073",
+      "image": "img/a28fa073.png",
+      "image_sha": "e1cb8ef4691a6b371d1258fbe301614fe0047af0",
+      "url": "https://www.radiodos.com.ar/217919-denuncia-por-presuntos-apremios-ilegales-derivo-en-el-relevo-de-una-cupula-policial",
+      "title": "Denuncia por presuntos apremios ilegales derivó en el relevo de una cúpula policial",
+      "volanta": "CORRIENTES",
+      "date": "2026-11-30T21:03:05+00:00"
+    },
     {
       "id": "3885b7eb",
       "image": "img/3885b7eb.png",
@@ -531,15 +540,6 @@
       "title": "Bella Vista fortalece su liderazgo en la producción de arándanos",
       "volanta": "PRODUCCIÓN Y EMPLEO",
       "date": "2026-11-27T11:16:32+00:00"
-    },
-    {
-      "id": "56c17f4e",
-      "image": "img/56c17f4e.png",
-      "image_sha": "0c4e31acb914332c01db81cb3c1f0210f6f2fa91",
-      "url": "https://www.radiodos.com.ar/217754-corrientes-nena-de-2-anos-sufrio-heridas-en-la-cabeza-en-pelea-de-familias",
-      "title": "Corrientes: Nena de 2 años sufrió heridas en la cabeza en pelea de familias",
-      "volanta": "Asentamiento de calle alberdi",
-      "date": "2026-11-27T10:58:40+00:00"
     }
   ]
 }
