@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T17:19:13+00:00",
+  "updated": "2026-11-30T17:19:50+00:00",
   "posts": [
+    {
+      "id": "873ba532",
+      "image": "img/873ba532.png",
+      "image_sha": "88974f6772247226baab6b55809a0101bc250e91",
+      "url": "https://www.radiodos.com.ar/217909-recuperaron-en-una-vivienda-tres-terneros-robados",
+      "title": "Recuperaron en una vivienda tres terneros robados",
+      "volanta": "PERUGORRÍA",
+      "date": "2026-11-30T17:19:50+00:00"
+    },
     {
       "id": "3c88fc69",
       "image": "img/3c88fc69.png",
@@ -531,15 +540,6 @@
       "title": "El Concejo capitalino aprobó el Código Fiscal Municipal",
       "volanta": "CUENTAS PÚBLICAS",
       "date": "2026-11-26T22:50:22+00:00"
-    },
-    {
-      "id": "e01812b5",
-      "image": "img/e01812b5.png",
-      "image_sha": "c0f07db36acc699933ea69ce0b2e21d4c5ce987f",
-      "url": "https://www.radiodos.com.ar/217745-nena-correntina-muerta-en-buenos-aires-dictan-prision-domiciliaria-para-la-mama-por-cursar-un-embarazo",
-      "title": "Nena correntina muerta en Buenos Aires: dictan prisión domiciliaria para la mamá por cursar un embarazo",
-      "volanta": "ORIUNDA DE MONTE CASEROS",
-      "date": "2026-11-26T22:49:47+00:00"
     }
   ]
 }
