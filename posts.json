@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T21:03:05+00:00",
+  "updated": "2026-11-30T22:08:48+00:00",
   "posts": [
+    {
+      "id": "f787ccca",
+      "image": "img/f787ccca.png",
+      "image_sha": "70d7ff2954e1ab351160990411815948a1874bbc",
+      "url": "https://www.radiodos.com.ar/217920-aguinaldo-para-jubilados-anses-confirmo-el-calendario-de-pagos-de-diciembre",
+      "title": "Aguinaldo para jubilados: ANSES confirmó el calendario de pagos de diciembre",
+      "volanta": "cronograma",
+      "date": "2026-11-30T22:08:48+00:00"
+    },
     {
       "id": "a28fa073",
       "image": "img/a28fa073.png",
@@ -531,15 +540,6 @@
       "title": "Caputo en Corrientes: \"Vamos a bajar todos los impuestos\"",
       "volanta": "13º congreso de economÍa regional",
       "date": "2026-11-27T11:32:44+00:00"
-    },
-    {
-      "id": "c3e29ec4",
-      "image": "img/c3e29ec4.png",
-      "image_sha": "cdd19bd2d55d0a230bb5f9dcf2c9d10e36ebc21e",
-      "url": "https://www.radiodos.com.ar/217759-bella-vista-fortalece-su-liderazgo-en-la-produccion-de-arandanos",
-      "title": "Bella Vista fortalece su liderazgo en la producción de arándanos",
-      "volanta": "PRODUCCIÓN Y EMPLEO",
-      "date": "2026-11-27T11:16:32+00:00"
     }
   ]
 }
