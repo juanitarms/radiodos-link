@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T17:20:31+00:00",
+  "updated": "2026-11-30T17:57:57+00:00",
   "posts": [
+    {
+      "id": "ae163c32",
+      "image": "img/ae163c32.png",
+      "image_sha": "a6514b8d9bbc5c5d0cee909aec42997ba11b0477",
+      "url": "https://www.radiodos.com.ar/217906-de-la-tierra-correntina-gano-el-exitoso-primer-festival-nueva-cancion",
+      "title": "\"De la Tierra Correntina\" ganó el exitoso primer Festival Nueva Canción",
+      "volanta": "CULTURA EN LA CIUDAD",
+      "date": "2026-11-30T17:57:57+00:00"
+    },
     {
       "id": "c505c70e",
       "image": "img/c505c70e.png",
@@ -531,15 +540,6 @@
       "title": "Una nena con fractura de cráneo tras una violenta \"pueblada\" en peligroso asentamiento de Corrientes",
       "volanta": "ASENTAMIENTO DE ALBERDI",
       "date": "2026-11-26T23:00:55+00:00"
-    },
-    {
-      "id": "4a99b083",
-      "image": "img/4a99b083.png",
-      "image_sha": "b36ebcc3cd3fac7c002750f361f59ce42e0454a3",
-      "url": "https://www.radiodos.com.ar/217747-allanaron-una-casa-por-presunto-trafico-de-material-pornografico",
-      "title": "Allanaron una casa por presunto tráfico de material pornográfico",
-      "volanta": "CORRIENTES",
-      "date": "2026-11-26T22:59:17+00:00"
     }
   ]
 }
