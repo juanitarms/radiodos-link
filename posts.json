@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T17:57:57+00:00",
+  "updated": "2026-11-30T17:58:36+00:00",
   "posts": [
+    {
+      "id": "719a6d02",
+      "image": "img/719a6d02.png",
+      "image_sha": "a8969f5e624a1e0614b10c7ab89d5a3b437e4ab2",
+      "url": "https://www.radiodos.com.ar/217901-anses-pension-no-contributiva-para-madre-de-7-hijos-cobraran-mas-de-900-mil",
+      "title": "Anses: Pensión No Contributiva para Madre de 7 hijos cobrarán  más de $900 mil",
+      "volanta": "INFO ÚTIL",
+      "date": "2026-11-30T17:58:36+00:00"
+    },
     {
       "id": "ae163c32",
       "image": "img/ae163c32.png",
@@ -531,15 +540,6 @@
       "title": "Torneo Clausura: Todo confirmado para un fin de semana a puro fútbol por los cuartos de final",
       "volanta": "Sábado y domingo",
       "date": "2026-11-26T23:01:29+00:00"
-    },
-    {
-      "id": "cf0d75a3",
-      "image": "img/cf0d75a3.png",
-      "image_sha": "8b931aaa2665e2b221fad3e3126aa4b03fdf59e9",
-      "url": "https://www.radiodos.com.ar/217746-una-nena-con-fractura-de-craneo-tras-una-violenta-pueblada-en-peligroso-asentamiento-de-corrientes",
-      "title": "Una nena con fractura de cráneo tras una violenta \"pueblada\" en peligroso asentamiento de Corrientes",
-      "volanta": "ASENTAMIENTO DE ALBERDI",
-      "date": "2026-11-26T23:00:55+00:00"
     }
   ]
 }
