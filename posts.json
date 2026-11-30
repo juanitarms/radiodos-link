@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-29T22:47:35+00:00",
+  "updated": "2026-11-30T10:33:30+00:00",
   "posts": [
+    {
+      "id": "a703d208",
+      "image": "img/a703d208.png",
+      "image_sha": "6aa857c04c81847f46625d1d7fefffc08a930231",
+      "url": "https://www.radiodos.com.ar/217867-peajes-en-corrientes-y-chaco-falta-de-mantenimiento-y-demoras-en-el-sistema-de-pago",
+      "title": "Peajes en Corrientes y Chaco: falta de mantenimiento y demoras en el sistema de pago",
+      "volanta": "CONCESIÓN DE RUTAS",
+      "date": "2026-11-30T10:33:30+00:00"
+    },
     {
       "id": "07110324",
       "image": "img/07110324.png",
@@ -531,15 +540,6 @@
       "title": "Tras una intensa búsqueda encontraron a un hombre que estaba perdido",
       "volanta": "ESQUINA",
       "date": "2026-11-26T14:03:19+00:00"
-    },
-    {
-      "id": "9925c895",
-      "image": "img/9925c895.png",
-      "image_sha": "4112a63c290e0d0f1548452fcc950e782335102f",
-      "url": "https://www.radiodos.com.ar/217710-el-municipio-intensifica-acciones-de-prevencion-para-evitar-la-proliferacion-del-mosquito-del-dengue",
-      "title": "El Municipio intensifica acciones de prevención para evitar la proliferación del mosquito del dengue",
-      "volanta": "ACCIONES",
-      "date": "2026-11-26T13:27:29+00:00"
     }
   ]
 }
