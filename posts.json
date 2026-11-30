@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T17:19:50+00:00",
+  "updated": "2026-11-30T17:20:31+00:00",
   "posts": [
+    {
+      "id": "c505c70e",
+      "image": "img/c505c70e.png",
+      "image_sha": "b1b8069d15ed63e3ec327081d7ef4c715aca234d",
+      "url": "https://www.radiodos.com.ar/217910-femicidio-de-micaela-garcia-nestor-pavon-fue-condenado-a-prision-perpetua",
+      "title": "Femicidio de Micaela García: Néstor Pavón fue condenado a prisión perpetua",
+      "volanta": "JUICIO",
+      "date": "2026-11-30T17:20:31+00:00"
+    },
     {
       "id": "873ba532",
       "image": "img/873ba532.png",
@@ -531,15 +540,6 @@
       "title": "Allanaron una casa por presunto tráfico de material pornográfico",
       "volanta": "CORRIENTES",
       "date": "2026-11-26T22:59:17+00:00"
-    },
-    {
-      "id": "61e363f0",
-      "image": "img/61e363f0.png",
-      "image_sha": "2219a86d6eb8f87963c8867e4c900bf2c5d09c1f",
-      "url": "https://www.radiodos.com.ar/217744-el-concejo-capitalino-aprobo-el-codigo-fiscal-municipal",
-      "title": "El Concejo capitalino aprobó el Código Fiscal Municipal",
-      "volanta": "CUENTAS PÚBLICAS",
-      "date": "2026-11-26T22:50:22+00:00"
     }
   ]
 }
