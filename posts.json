@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T22:09:27+00:00",
+  "updated": "2026-11-30T22:11:06+00:00",
   "posts": [
+    {
+      "id": "df68f29f",
+      "image": "img/df68f29f.png",
+      "image_sha": "044f8aaa22af22983f6d153cb05e5cd190c1d935",
+      "url": "https://www.radiodos.com.ar/217922-celeste-itati-ely-reina-nacional-del-mate-y-la-amistad-me-quede-en-shock-no-podia-sonreir",
+      "title": "Celeste Itatí Ely, Reina Nacional del Mate y la Amistad: \"Me quedé en shock, no podía sonreír\"",
+      "volanta": "VIRASORO",
+      "date": "2026-11-30T22:11:06+00:00"
+    },
     {
       "id": "999498f9",
       "image": "img/999498f9.png",
@@ -531,15 +540,6 @@
       "title": "Horacio Ortega defenderá el 10 diciembre su postulación al STJ",
       "volanta": "Recambio",
       "date": "2026-11-27T12:27:24+00:00"
-    },
-    {
-      "id": "11e69b57",
-      "image": "img/11e69b57.png",
-      "image_sha": "70d665df0559acea958ebf113db617c756d361cc",
-      "url": "https://www.radiodos.com.ar/217757-hoy-concluye-la-inscripcion-en-los-centros-de-desarrollo-infantil",
-      "title": "Hoy concluye la inscripción en los Centros de Desarrollo Infantil",
-      "volanta": "EDUCACIÓN",
-      "date": "2026-11-27T12:00:33+00:00"
     }
   ]
 }
