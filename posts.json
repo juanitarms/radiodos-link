@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T14:44:25+00:00",
+  "updated": "2026-11-30T15:17:44+00:00",
   "posts": [
+    {
+      "id": "9094c9d3",
+      "image": "img/9094c9d3.png",
+      "image_sha": "63257045373de7aaf5801925f801ba33bf20d400",
+      "url": "https://www.radiodos.com.ar/217903-investigan-la-muerte-de-una-joven-en-una-comisaria",
+      "title": "Investigan la muerte de una joven en una comisaría",
+      "volanta": "Barracas",
+      "date": "2026-11-30T15:17:44+00:00"
+    },
     {
       "id": "a9b305dd",
       "image": "img/a9b305dd.png",
@@ -531,15 +540,6 @@
       "title": "Un hombre resultó gravemente herido tras ser atacado por su hermano",
       "volanta": "violencia intrafamiliar",
       "date": "2026-11-26T21:08:11+00:00"
-    },
-    {
-      "id": "34d6d87d",
-      "image": "img/34d6d87d.png",
-      "image_sha": "24907ef3a10c37dd494d6ef433bb2a3264fec453",
-      "url": "https://www.radiodos.com.ar/217741-cayo-parte-de-la-mamposteria-del-techo-en-un-salon-de-historico-colegio-de-corrientes",
-      "title": "Cayó parte de la mampostería del techo en un salón de histórico colegio de Corrientes",
-      "volanta": "CERCA DEL MILAGRO",
-      "date": "2026-11-26T20:56:21+00:00"
     }
   ]
 }
