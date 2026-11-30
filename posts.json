@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T14:31:40+00:00",
+  "updated": "2026-11-30T14:44:25+00:00",
   "posts": [
+    {
+      "id": "a9b305dd",
+      "image": "img/a9b305dd.png",
+      "image_sha": "0a0d7c72e6f824159860843b7160295bcfc1e759",
+      "url": "https://www.radiodos.com.ar/217898-xuxa-volvera-a-la-argentina-en-2027-el-anuncio-que-revoluciono-las-redes",
+      "title": "Xuxa volverá a la Argentina en 2027: el anuncio que revolucionó las redes",
+      "volanta": "¿CUÁNDO?",
+      "date": "2026-11-30T14:44:25+00:00"
+    },
     {
       "id": "c702858e",
       "image": "img/c702858e.png",
@@ -531,15 +540,6 @@
       "title": "Cayó parte de la mampostería del techo en un salón de histórico colegio de Corrientes",
       "volanta": "CERCA DEL MILAGRO",
       "date": "2026-11-26T20:56:21+00:00"
-    },
-    {
-      "id": "4cd268f6",
-      "image": "img/4cd268f6.png",
-      "image_sha": "de4209bad942ecefa16a6ebf341ff5dee765759e",
-      "url": "https://www.radiodos.com.ar/217738-un-excustodio-de-diego-maradona-destrozo-a-rocio-oliva-no-fue-buena-influencia",
-      "title": "Un excustodio de Diego Maradona destrozó a Rocío Oliva: \"No fue buena influencia\"",
-      "volanta": "SINCERO",
-      "date": "2026-11-26T19:40:42+00:00"
     }
   ]
 }
