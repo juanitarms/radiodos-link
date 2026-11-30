@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T12:48:30+00:00",
+  "updated": "2026-11-30T13:00:49+00:00",
   "posts": [
+    {
+      "id": "05343b71",
+      "image": "img/05343b71.png",
+      "image_sha": "9ae126b59bfe454fe607b4855147d38f793e4152",
+      "url": "https://www.radiodos.com.ar/217881-pedro-sanchez-reconocio-la-derrota-y-felicito-a-alberto-nunez-feijoo-no-vamos-a-dejarles-pasar-ni-una",
+      "title": "Pedro Sánchez reconoció la derrota y felicitó a Alberto Núñez Feijóo: \"No vamos a dejarles pasar ni una\"",
+      "volanta": "ESPAÑA",
+      "date": "2026-11-30T13:00:49+00:00"
+    },
     {
       "id": "44a4cf14",
       "image": "img/44a4cf14.png",
@@ -531,15 +540,6 @@
       "title": "Presentaron el Concurso \"Iberá, Corazón Correntino\"",
       "volanta": "LEGISLATURA",
       "date": "2026-11-26T16:52:50+00:00"
-    },
-    {
-      "id": "027af042",
-      "image": "img/027af042.png",
-      "image_sha": "11792b3c23a288fa6458db41b99bd83626d6cde2",
-      "url": "https://www.radiodos.com.ar/217728-tomo-estado-parlamentario-la-prorroga-de-la-intervencion-a-la-caja-municipal-de-prestamos",
-      "title": "Tomó estado parlamentario la prórroga de la intervención a la Caja Municipal de Préstamos",
-      "volanta": "SESIÓN",
-      "date": "2026-11-26T16:52:14+00:00"
     }
   ]
 }
