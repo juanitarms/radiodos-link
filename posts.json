@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T14:22:20+00:00",
+  "updated": "2026-11-30T14:31:40+00:00",
   "posts": [
+    {
+      "id": "c702858e",
+      "image": "img/c702858e.png",
+      "image_sha": "54b049b0560fcff600eb7c7533e98ed2d6be8dcf",
+      "url": "https://www.radiodos.com.ar/217887-santa-fe-lo-despidieron-de-su-trabajo-y-murio-horas-despues-tras-sufrir-un-paro-cardiaco",
+      "title": "Santa Fe: lo despidieron de su trabajo y murió horas después tras sufrir un paro cardíaco",
+      "volanta": "CRISIS",
+      "date": "2026-11-30T14:31:40+00:00"
+    },
     {
       "id": "97357741",
       "image": "img/97357741.png",
@@ -531,15 +540,6 @@
       "title": "Un excustodio de Diego Maradona destrozó a Rocío Oliva: \"No fue buena influencia\"",
       "volanta": "SINCERO",
       "date": "2026-11-26T19:40:42+00:00"
-    },
-    {
-      "id": "ac76c7c5",
-      "image": "img/ac76c7c5.png",
-      "image_sha": "f1c6946b8f9976de296c35734e5c5133d4bf807b",
-      "url": "https://www.radiodos.com.ar/217733-cierre-de-empresas-quebro-una-reconocida-cadena-de-panaderias-y-se-perdieron-otros-100-puestos-de-trabajo",
-      "title": "Cierre de empresas: quebró una reconocida cadena de panaderías y se perdieron otros 100 puestos de trabajo",
-      "volanta": "ECONOMÍA",
-      "date": "2026-11-26T17:36:58+00:00"
     }
   ]
 }
