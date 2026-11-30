@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T22:11:06+00:00",
+  "updated": "2026-11-30T22:11:53+00:00",
   "posts": [
+    {
+      "id": "0c11a712",
+      "image": "img/0c11a712.png",
+      "image_sha": "0c054ed61f965ec27d6aea2bdddc4fff1302d315",
+      "url": "https://www.radiodos.com.ar/217924-corrientes-registro-42-c-de-sensacion-termica-en-plena-primavera",
+      "title": "Corrientes registró 42 °C de sensación térmica en plena primavera",
+      "volanta": "CALOR EXTREMO",
+      "date": "2026-11-30T22:11:53+00:00"
+    },
     {
       "id": "df68f29f",
       "image": "img/df68f29f.png",
@@ -531,15 +540,6 @@
       "title": "Qué senadores votaron a favor de la suspensión de las PASO",
       "volanta": "CONGRESO",
       "date": "2026-11-27T13:03:30+00:00"
-    },
-    {
-      "id": "eefd8119",
-      "image": "img/eefd8119.png",
-      "image_sha": "33e8b85c7413fd8845062cc95e33b46c08592c27",
-      "url": "https://www.radiodos.com.ar/217758-horacio-ortega-defendera-el-10-diciembre-su-postulacion-al-stj",
-      "title": "Horacio Ortega defenderá el 10 diciembre su postulación al STJ",
-      "volanta": "Recambio",
-      "date": "2026-11-27T12:27:24+00:00"
     }
   ]
 }
