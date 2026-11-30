@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T21:01:02+00:00",
+  "updated": "2026-11-30T21:01:42+00:00",
   "posts": [
+    {
+      "id": "777c2712",
+      "image": "img/777c2712.png",
+      "image_sha": "435e2ea251a281c5340b6c40fa49e10ba0e4942b",
+      "url": "https://www.radiodos.com.ar/217918-como-sumarse-al-servicio-penitenciario-requisitos-y-donde-inscribirse",
+      "title": "Cómo sumarse al Servicio Penitenciario: requisitos y dónde inscribirse",
+      "volanta": "convocatoria abierta",
+      "date": "2026-11-30T21:01:42+00:00"
+    },
     {
       "id": "04eb4e41",
       "image": "img/04eb4e41.png",
@@ -531,15 +540,6 @@
       "title": "Dos yerbateras correntinas concentran el 41% del mercado interno",
       "volanta": "EN TODO EL PAÍS",
       "date": "2026-11-27T10:44:10+00:00"
-    },
-    {
-      "id": "0bb54295",
-      "image": "img/0bb54295.png",
-      "image_sha": "11cc0ad8ffcf842da667abd1e9a1a8db3ca2bd46",
-      "url": "https://www.radiodos.com.ar/217748-lanzaron-la-fiesta-nacional-del-chamame-2027-y-confirmaron-que-no-habra-aumento-en-las-entradas",
-      "title": "Lanzaron la Fiesta Nacional del Chamamé 2027 y confirmaron que no habrá aumento en las entradas",
-      "volanta": "CORRIENTES",
-      "date": "2026-11-26T23:11:45+00:00"
     }
   ]
 }
