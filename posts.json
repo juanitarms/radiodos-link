@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T21:01:42+00:00",
+  "updated": "2026-11-30T21:02:17+00:00",
   "posts": [
+    {
+      "id": "3885b7eb",
+      "image": "img/3885b7eb.png",
+      "image_sha": "d0ebc54f493d53fa6a623794a10ef3ff9137fbb5",
+      "url": "https://www.radiodos.com.ar/217917-productos-correntinos-podran-llegar-a-todo-el-pais-con-un-30-de-descuento-en-envios",
+      "title": "Productos correntinos podrán llegar a todo el país con un 30% de descuento en envíos",
+      "volanta": "BENEFICIOS PARA EL SECTOR PRODUCTIVO",
+      "date": "2026-11-30T21:02:17+00:00"
+    },
     {
       "id": "777c2712",
       "image": "img/777c2712.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: Nena de 2 años sufrió heridas en la cabeza en pelea de familias",
       "volanta": "Asentamiento de calle alberdi",
       "date": "2026-11-27T10:58:40+00:00"
-    },
-    {
-      "id": "cd672d44",
-      "image": "img/cd672d44.png",
-      "image_sha": "859386d97af815459e145c79f2f7fc5a5220a9c8",
-      "url": "https://www.radiodos.com.ar/217755-dos-yerbateras-correntinas-concentran-el-41-del-mercado-interno",
-      "title": "Dos yerbateras correntinas concentran el 41% del mercado interno",
-      "volanta": "EN TODO EL PAÍS",
-      "date": "2026-11-27T10:44:10+00:00"
     }
   ]
 }
