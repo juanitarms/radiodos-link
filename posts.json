@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T20:36:57+00:00",
+  "updated": "2026-11-30T21:01:02+00:00",
   "posts": [
+    {
+      "id": "04eb4e41",
+      "image": "img/04eb4e41.png",
+      "image_sha": "fa1db3c157100c033ccfc7eacb6a5b042368ada6",
+      "url": "https://www.radiodos.com.ar/217915-el-gobierno-nacional-anuncio-descuentos-en-las-tarifas-de-luz",
+      "title": "El Gobierno nacional anunció descuentos en las tarifas de luz",
+      "volanta": "ALIVIO PARA EL BOLSILLO",
+      "date": "2026-11-30T21:01:02+00:00"
+    },
     {
       "id": "0faa2cb7",
       "image": "img/0faa2cb7.png",
@@ -531,15 +540,6 @@
       "title": "Lanzaron la Fiesta Nacional del Chamamé 2027 y confirmaron que no habrá aumento en las entradas",
       "volanta": "CORRIENTES",
       "date": "2026-11-26T23:11:45+00:00"
-    },
-    {
-      "id": "82184c48",
-      "image": "img/82184c48.png",
-      "image_sha": "f4de20dbb2deace99e4e179a4543daed25d161e5",
-      "url": "https://www.radiodos.com.ar/217749-vuelven-las-lluvias-y-tormentas-a-corrientes-como-estara-el-tiempo-este-viernes",
-      "title": "Vuelven las lluvias y tormentas a Corrientes: cómo estará el tiempo este viernes",
-      "volanta": "pronostico",
-      "date": "2026-11-26T23:02:11+00:00"
     }
   ]
 }
