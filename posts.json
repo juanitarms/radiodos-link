@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T12:02:17+00:00",
+  "updated": "2026-11-30T12:21:29+00:00",
   "posts": [
+    {
+      "id": "760e8e7c",
+      "image": "img/760e8e7c.png",
+      "image_sha": "933cc2459acdc256f8465a75bc12b38773901f42",
+      "url": "https://www.radiodos.com.ar/217872-increible-robo-en-una-iglesia-de-corrientes-lo-atrapo-la-policia-y-a-las-dos-horas-quedo-libre",
+      "title": "Increíble: robó en una iglesia de Corrientes, lo atrapó la Policía y a las dos horas quedó libre",
+      "volanta": "DE NO CREER",
+      "date": "2026-11-30T12:21:29+00:00"
+    },
     {
       "id": "cee60138",
       "image": "img/cee60138.png",
@@ -531,15 +540,6 @@
       "title": "En una investigación por supuesto tráfico de material pornográfico en redes sociales secuestraron diversos dispositivos electrónicos",
       "volanta": "ITUZAINGÓ",
       "date": "2026-11-26T16:51:42+00:00"
-    },
-    {
-      "id": "244a3872",
-      "image": "img/244a3872.png",
-      "image_sha": "6cb2c95ab38e83c00ff9ffce4938074b7134c4b2",
-      "url": "https://www.radiodos.com.ar/217725-este-lunes-30-iniciara-el-pago-de-sueldos-a-trabajadores-municipales",
-      "title": "Este lunes 30 iniciará el pago de sueldos a trabajadores municipales",
-      "volanta": "DISPONIBLE PARA TODO EL PERSONAL",
-      "date": "2026-11-26T15:07:56+00:00"
     }
   ]
 }
