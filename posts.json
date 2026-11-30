@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T22:11:53+00:00",
+  "updated": "2026-11-30T22:12:27+00:00",
   "posts": [
+    {
+      "id": "c285ae75",
+      "image": "img/c285ae75.png",
+      "image_sha": "29208e430ea3972798ec73991374b0d9fa24dabb",
+      "url": "https://www.radiodos.com.ar/217923-corrientes-un-hombre-agredio-a-su-pareja-y-se-atrinchero-con-su-hija",
+      "title": "Corrientes: un hombre agredió a su pareja y se atrincheró con su hija",
+      "volanta": "VIOLENCIA FAMILIAR",
+      "date": "2026-11-30T22:12:27+00:00"
+    },
     {
       "id": "0c11a712",
       "image": "img/0c11a712.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: lo buscaban por cuatrero y hallaron plantas de marihuana en su casa",
       "volanta": "VIRASORO",
       "date": "2026-11-27T13:26:12+00:00"
-    },
-    {
-      "id": "6398fa6b",
-      "image": "img/6398fa6b.png",
-      "image_sha": "216ad8f43e407efc62c849d5087378f08485b6f9",
-      "url": "https://www.radiodos.com.ar/217773-que-senadores-votaron-a-favor-de-la-suspension-de-las-paso",
-      "title": "Qué senadores votaron a favor de la suspensión de las PASO",
-      "volanta": "CONGRESO",
-      "date": "2026-11-27T13:03:30+00:00"
     }
   ]
 }
