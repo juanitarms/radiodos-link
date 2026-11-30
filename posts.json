@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T22:08:48+00:00",
+  "updated": "2026-11-30T22:09:27+00:00",
   "posts": [
+    {
+      "id": "999498f9",
+      "image": "img/999498f9.png",
+      "image_sha": "9980c60813dd5bd547e9d20310da75f6be568a53",
+      "url": "https://www.radiodos.com.ar/217921-caso-loan-prorrogan-por-tres-meses-la-prision-preventiva-de-los-siete-acusados",
+      "title": "Caso Loan: prorrogan por tres meses la prisión preventiva de los siete acusados",
+      "volanta": "CORRIENTES",
+      "date": "2026-11-30T22:09:27+00:00"
+    },
     {
       "id": "f787ccca",
       "image": "img/f787ccca.png",
@@ -531,15 +540,6 @@
       "title": "Hoy concluye la inscripción en los Centros de Desarrollo Infantil",
       "volanta": "EDUCACIÓN",
       "date": "2026-11-27T12:00:33+00:00"
-    },
-    {
-      "id": "04c1d5b3",
-      "image": "img/04c1d5b3.png",
-      "image_sha": "cb3a780eaa4562a804933b15767fbad93b47c41f",
-      "url": "https://www.radiodos.com.ar/217756-caputo-en-corrientes-vamos-a-bajar-todos-los-impuestos",
-      "title": "Caputo en Corrientes: \"Vamos a bajar todos los impuestos\"",
-      "volanta": "13º congreso de economÍa regional",
-      "date": "2026-11-27T11:32:44+00:00"
     }
   ]
 }
