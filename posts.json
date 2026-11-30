@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T16:31:20+00:00",
+  "updated": "2026-11-30T16:32:07+00:00",
   "posts": [
+    {
+      "id": "405be094",
+      "image": "img/405be094.png",
+      "image_sha": "334559c10b2ff72276f6da4a25b70b480ba9d5ef",
+      "url": "https://www.radiodos.com.ar/217904-una-raya-hirio-a-un-pescador-en-esquina-y-le-perforo-una-arteria",
+      "title": "Una raya hirió a un pescador en Esquina y le perforó una arteria",
+      "volanta": "CORRIENTES",
+      "date": "2026-11-30T16:32:07+00:00"
+    },
     {
       "id": "bb920a07",
       "image": "img/bb920a07.png",
@@ -531,15 +540,6 @@
       "title": "Milei celebró la reforma de la carta orgánica del BCRA: \"Se terminó la estafa vía emisión\"",
       "volanta": "proyecto del ejecutivo",
       "date": "2026-11-26T21:11:11+00:00"
-    },
-    {
-      "id": "5d593797",
-      "image": "img/5d593797.png",
-      "image_sha": "93343f9f9f3c2ea469f3954b311f7c2a094788fe",
-      "url": "https://www.radiodos.com.ar/217739-el-senado-provincial-dio-media-sancion-al-presupuesto-2027-con-mayoria-especial",
-      "title": "El Senado Provincial dio media sanción al Presupuesto 2027 con mayoría especial",
-      "volanta": "SESION 16",
-      "date": "2026-11-26T21:09:10+00:00"
     }
   ]
 }
