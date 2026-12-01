@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T18:31:32+00:00",
+  "updated": "2026-12-01T18:32:12+00:00",
   "posts": [
+    {
+      "id": "12c8658e",
+      "image": "img/12c8658e.png",
+      "image_sha": "e9ec34be07e8ef9ba899c78d7e2731be33f9baca",
+      "url": "https://www.radiodos.com.ar/217965-la-imagen-peregrina-de-la-virgen-de-itati-ya-esta-en-paraguay-y-avanza-hacia-caacupe",
+      "title": "La imagen peregrina de la Virgen de Itatí ya está en Paraguay y avanza hacia Caacupé",
+      "volanta": "DEVOCIÓN",
+      "date": "2026-12-01T18:32:12+00:00"
+    },
     {
       "id": "a13cccc3",
       "image": "img/a13cccc3.png",
@@ -531,15 +540,6 @@
       "title": "El papá de la nena de 3 años que murió en la provincia de Bs As pidió declarar desde Corrientes",
       "volanta": "DICEN QUE TIENE MUCHO POR CONTAR",
       "date": "2026-11-27T21:03:52+00:00"
-    },
-    {
-      "id": "9ee1ee76",
-      "image": "img/9ee1ee76.png",
-      "image_sha": "6dc93971be594cefea1c865f40bec1ffbce32652",
-      "url": "https://www.radiodos.com.ar/217802-corrientes-registro-el-menor-crecimiento-del-pais-en-ventas-de-supermercados",
-      "title": "Corrientes registró el menor crecimiento del país en ventas de supermercados",
-      "volanta": "crisis en el consumo",
-      "date": "2026-11-27T21:03:16+00:00"
     }
   ]
 }
