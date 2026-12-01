@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T13:13:08+00:00",
+  "updated": "2026-12-01T13:38:44+00:00",
   "posts": [
+    {
+      "id": "7e05c582",
+      "image": "img/7e05c582.png",
+      "image_sha": "41647b608d62ec622d12edde2cbc067aa890a805",
+      "url": "https://www.radiodos.com.ar/217951-anses-el-gobierno-oficializo-la-suba-en-diciembre-del-217-en-jubilaciones-y-asignaciones-no-contributivas",
+      "title": "ANSES: el Gobierno oficializó la suba en diciembre del 2,17% en jubilaciones y asignaciones no contributivas",
+      "volanta": "BUENA NOTICIA",
+      "date": "2026-12-01T13:38:44+00:00"
+    },
     {
       "id": "02ef3da0",
       "image": "img/02ef3da0.png",
@@ -531,15 +540,6 @@
       "title": "Dos jóvenes fueron rescatados tras darse vuelta su embarcación en el río Paraná",
       "volanta": "INTERVENCIÓN DE PREFECTURA",
       "date": "2026-11-27T16:49:51+00:00"
-    },
-    {
-      "id": "ff8672d2",
-      "image": "img/ff8672d2.png",
-      "image_sha": "dbccfdd97748decc2c66e9755749a8abce6cc2f2",
-      "url": "https://www.radiodos.com.ar/217792-revelan-el-nuevo-emprendimiento-de-jesica-cirio-tras-alejarse-de-los-medios-decidio-importar",
-      "title": "Revelan el nuevo emprendimiento de Jésica Cirio tras alejarse de los medios: \"Decidió importar...\"",
-      "volanta": "SORPRESA",
-      "date": "2026-11-27T16:49:14+00:00"
     }
   ]
 }
