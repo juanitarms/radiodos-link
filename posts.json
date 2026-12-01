@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T10:46:20+00:00",
+  "updated": "2026-12-01T11:19:57+00:00",
   "posts": [
+    {
+      "id": "35578f65",
+      "image": "img/35578f65.png",
+      "image_sha": "facabaae80da1f69eb147e640527802840d8b9a4",
+      "url": "https://www.radiodos.com.ar/217929-prision-preventiva-a-seis-acusados-de-contrabando-que-tenian-pick-up-robadas",
+      "title": "Prisión preventiva a seis acusados de contrabando que tenían pick up robadas",
+      "volanta": "INVESTIGACIÓN",
+      "date": "2026-12-01T11:19:57+00:00"
+    },
     {
       "id": "6307e4bf",
       "image": "img/6307e4bf.png",
@@ -531,15 +540,6 @@
       "title": "Rescataron a un mono carayá herido en una vivienda rural",
       "volanta": "CORRIENTES",
       "date": "2026-11-27T14:17:57+00:00"
-    },
-    {
-      "id": "e29c8892",
-      "image": "img/e29c8892.png",
-      "image_sha": "33a649ed59e578b8ffb0b8f415841bc634aee96e",
-      "url": "https://www.radiodos.com.ar/217776-un-triunfo-colectivo-la-iglesia-celebro-la-sancion-de-la-ley-contra-la-ludopatia",
-      "title": "\"Un triunfo colectivo\": la Iglesia celebró la sanción de la ley contra la ludopatía",
-      "volanta": "Comisión Episcopal de Pastoral Social",
-      "date": "2026-11-27T13:59:45+00:00"
     }
   ]
 }
