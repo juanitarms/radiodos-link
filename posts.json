@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T22:14:11+00:00",
+  "updated": "2026-12-01T22:14:50+00:00",
   "posts": [
+    {
+      "id": "d6415159",
+      "image": "img/d6415159.png",
+      "image_sha": "b99a3192fa014baf09bb0b4a98ca2b3435fe1866",
+      "url": "https://www.radiodos.com.ar/217982-copa-davis-2027-argentina-conoce-a-su-rival-para-los-qualifiers",
+      "title": "Copa Davis 2027: Argentina conoce a su rival para los Qualifiers",
+      "volanta": "Debut de local",
+      "date": "2026-12-01T22:14:50+00:00"
+    },
     {
       "id": "2f511223",
       "image": "img/2f511223.png",
@@ -531,15 +540,6 @@
       "title": "El gobernador Valdés inauguró obras y realizó anuncios en Pago de los Deseos",
       "volanta": "GESTIÓN Y DESARROLLO",
       "date": "2026-11-28T12:27:54+00:00"
-    },
-    {
-      "id": "dccb5bb4",
-      "image": "img/dccb5bb4.png",
-      "image_sha": "c96210f1a5fbb6889e66c2f7459d8b025a119393",
-      "url": "https://www.radiodos.com.ar/217809-copa-davis-las-confesiones-de-juan-martin-del-potro-a-10-anos-de-la-obtencion-de-la-ensaladera",
-      "title": "Copa Davis: Las confesiones de Juan Martín del Potro a 10 años de la obtención de la Ensaladera",
-      "volanta": "Del llanto en el vestuario a la gloria eterna",
-      "date": "2026-11-28T12:07:52+00:00"
     }
   ]
 }
