@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T12:54:51+00:00",
+  "updated": "2026-12-01T13:13:08+00:00",
   "posts": [
+    {
+      "id": "02ef3da0",
+      "image": "img/02ef3da0.png",
+      "image_sha": "47def8bd29960dd38d987c839317a52d1f6dbed9",
+      "url": "https://www.radiodos.com.ar/217945-javier-milei-presento-su-libro-y-aseguro-en-30-meses-hicimos-mas-que-en-100-anos-de-historia-argentina",
+      "title": "Javier Milei presentó su libro y aseguró: \"En 30 meses hicimos más que en 100 años de historia argentina\"",
+      "volanta": "ECONOMÍA",
+      "date": "2026-12-01T13:13:08+00:00"
+    },
     {
       "id": "136ed8f3",
       "image": "img/136ed8f3.png",
@@ -531,15 +540,6 @@
       "title": "Revelan el nuevo emprendimiento de Jésica Cirio tras alejarse de los medios: \"Decidió importar...\"",
       "volanta": "SORPRESA",
       "date": "2026-11-27T16:49:14+00:00"
-    },
-    {
-      "id": "85b8086e",
-      "image": "img/85b8086e.png",
-      "image_sha": "9b57b36e3fa2c7f890c4e827b9b1b1f65866e953",
-      "url": "https://www.radiodos.com.ar/217768-cerraron-la-pasarela-de-cataratas-en-el-lado-brasileno-por-una-crecida-record-del-rio-iguazu",
-      "title": "Cerraron la pasarela de Cataratas en el lado brasileño por una crecida récord del río Iguazú",
-      "volanta": "FENÓMENO EL NIÑO",
-      "date": "2026-11-27T15:05:27+00:00"
     }
   ]
 }
