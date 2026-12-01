@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T22:14:50+00:00",
+  "updated": "2026-12-01T23:07:15+00:00",
   "posts": [
+    {
+      "id": "f0e17157",
+      "image": "img/f0e17157.png",
+      "image_sha": "9a846e4dcd1bae4686c92592bc94672a764a3d9d",
+      "url": "https://www.radiodos.com.ar/217987-corrientes-le-robo-la-bicicleta-a-una-nena-y-quedo-grabado-por-las-camaras",
+      "title": "Corrientes: le robó la bicicleta a una nena y quedó grabado por las cámaras",
+      "volanta": "BARRIO CHIQUITA",
+      "date": "2026-12-01T23:07:15+00:00"
+    },
     {
       "id": "d6415159",
       "image": "img/d6415159.png",
@@ -531,15 +540,6 @@
       "title": "Gustavo Valdés continuará conduciendo la UCR de Corrientes con una lista de unidad",
       "volanta": "UNIDAD Y RENOVACIÓN PARTIDARIA",
       "date": "2026-11-29T13:18:52+00:00"
-    },
-    {
-      "id": "a4b86e5c",
-      "image": "img/a4b86e5c.png",
-      "image_sha": "0a788667c22a90117c5921b272c9a0c3253e6926",
-      "url": "https://www.radiodos.com.ar/217813-el-gobernador-valdes-inauguro-obras-y-realizo-anuncios-en-pago-de-los-deseos",
-      "title": "El gobernador Valdés inauguró obras y realizó anuncios en Pago de los Deseos",
-      "volanta": "GESTIÓN Y DESARROLLO",
-      "date": "2026-11-28T12:27:54+00:00"
     }
   ]
 }
