@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T13:38:44+00:00",
+  "updated": "2026-12-01T14:05:25+00:00",
   "posts": [
+    {
+      "id": "180c1a64",
+      "image": "img/180c1a64.png",
+      "image_sha": "b338a60c8aea69ed19d2d8f70eb07e740c0c14ec",
+      "url": "https://www.radiodos.com.ar/217948-repartiran-de-manera-gratuita-equipos-starlink-para-familias-de-anses",
+      "title": "Repartirán de manera gratuita equipos Starlink para familias de ANSES",
+      "volanta": "EN SALTA",
+      "date": "2026-12-01T14:05:25+00:00"
+    },
     {
       "id": "7e05c582",
       "image": "img/7e05c582.png",
@@ -531,15 +540,6 @@
       "title": "Triple crimen de Florencio Varela: un audio confirmaría que fue transmitido en tiempo real",
       "volanta": "FEMICIDIO",
       "date": "2026-11-27T16:50:24+00:00"
-    },
-    {
-      "id": "6da9aeb2",
-      "image": "img/6da9aeb2.png",
-      "image_sha": "c8543c5a091ef1211b3aabb257b5235c0408b302",
-      "url": "https://www.radiodos.com.ar/217793-dos-jovenes-fueron-rescatados-tras-darse-vuelta-su-embarcacion-en-el-rio-parana",
-      "title": "Dos jóvenes fueron rescatados tras darse vuelta su embarcación en el río Paraná",
-      "volanta": "INTERVENCIÓN DE PREFECTURA",
-      "date": "2026-11-27T16:49:51+00:00"
     }
   ]
 }
