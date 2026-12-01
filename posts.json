@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T20:33:28+00:00",
+  "updated": "2026-12-01T20:34:12+00:00",
   "posts": [
+    {
+      "id": "21f9e830",
+      "image": "img/21f9e830.png",
+      "image_sha": "314d41e7e22e1aaddfa5372037646afc8c59beb4",
+      "url": "https://www.radiodos.com.ar/217978-internet-en-casa-como-conectar-trabajo-entretenimiento-y-vida-familiar-en-simultaneo",
+      "title": "Internet en casa: cómo conectar trabajo, entretenimiento y vida familiar en simultáneo",
+      "volanta": "Tecnología",
+      "date": "2026-12-01T20:34:12+00:00"
+    },
     {
       "id": "5ef72a8b",
       "image": "img/5ef72a8b.png",
@@ -531,15 +540,6 @@
       "title": "Un docente quedó preso por ofrecer drogas a sus alumnos y proponerles encuentros sexuales pagos",
       "volanta": "insolito",
       "date": "2026-11-27T22:02:03+00:00"
-    },
-    {
-      "id": "f94f3d7b",
-      "image": "img/f94f3d7b.png",
-      "image_sha": "39791db67659b31e050f8adc66d55f87aae2f8cf",
-      "url": "https://www.radiodos.com.ar/217805-pena-ciclismo-crossfit-y-sunset-para-disfrutar-en-familia-y-con-amigos-en-la-ciudad",
-      "title": "Peña, ciclismo, crossfit y sunset para disfrutar en familia y con amigos en la ciudad",
-      "volanta": "fin de semana en corrientes",
-      "date": "2026-11-27T22:01:25+00:00"
     }
   ]
 }
