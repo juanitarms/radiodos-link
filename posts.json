@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T20:34:12+00:00",
+  "updated": "2026-12-01T20:35:34+00:00",
   "posts": [
+    {
+      "id": "f569e824",
+      "image": "img/f569e824.png",
+      "image_sha": "93ccf99a599f829e018f3d52284fc8c50bd0360f",
+      "url": "https://www.radiodos.com.ar/217977-primero-esta-el-club-hoy-racing-es-lo-mas-importante-y-los-necesita-todos-mas-unidos-que-nunca",
+      "title": "\"Primero está el club, hoy Racing es lo más importante y los necesita todos más unidos que nunca\"",
+      "volanta": "Gustavo Costas. Personalidad destacada del deporte porteño",
+      "date": "2026-12-01T20:35:34+00:00"
+    },
     {
       "id": "21f9e830",
       "image": "img/21f9e830.png",
@@ -531,15 +540,6 @@
       "title": "Almirón celebró los avances en el Congreso: \"La economía es confianza, seguridad y previsibilidad\"",
       "volanta": "diputado correntino",
       "date": "2026-11-27T22:04:59+00:00"
-    },
-    {
-      "id": "d6b8b4ce",
-      "image": "img/d6b8b4ce.png",
-      "image_sha": "9e1766edb777bcbe10b1de8831f242e400f84fd1",
-      "url": "https://www.radiodos.com.ar/217804-un-docente-quedo-preso-por-ofrecer-drogas-a-sus-alumnos-y-proponerles-encuentros-sexuales-pagos",
-      "title": "Un docente quedó preso por ofrecer drogas a sus alumnos y proponerles encuentros sexuales pagos",
-      "volanta": "insolito",
-      "date": "2026-11-27T22:02:03+00:00"
     }
   ]
 }
