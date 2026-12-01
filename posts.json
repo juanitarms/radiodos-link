@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T14:38:44+00:00",
+  "updated": "2026-12-01T14:57:45+00:00",
   "posts": [
+    {
+      "id": "f73cde33",
+      "image": "img/f73cde33.png",
+      "image_sha": "e940814ef67d52c45e69a728c6774d2b7a5d5d52",
+      "url": "https://www.radiodos.com.ar/217961-plus-unificado-el-jueves-inicia-el-pago-a-la-administracion-publica",
+      "title": "Plus Unificado: El jueves inicia el pago a la administración pública",
+      "volanta": "POLÍTICA SALARIAL",
+      "date": "2026-12-01T14:57:45+00:00"
+    },
     {
       "id": "da7cea4d",
       "image": "img/da7cea4d.png",
@@ -531,15 +540,6 @@
       "title": "Es crítico el estado de salud del presunto delincuente linchado por vecinos en un asentamiento de Corrientes",
       "volanta": "GRAVÍSIMO",
       "date": "2026-11-27T20:03:14+00:00"
-    },
-    {
-      "id": "6e48300f",
-      "image": "img/6e48300f.png",
-      "image_sha": "04b50e8b279f3d8c3d5dfd733c97de2490defbc5",
-      "url": "https://www.radiodos.com.ar/217794-ana-amendola-participo-del-12-aniversario-de-el-sombrero",
-      "title": "Ana Améndola participó del 12º aniversario de El Sombrero",
-      "volanta": "Feliz aniversario",
-      "date": "2026-11-27T19:32:17+00:00"
     }
   ]
 }
