@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T16:58:38+00:00",
+  "updated": "2026-12-01T16:59:20+00:00",
   "posts": [
+    {
+      "id": "b3d2ebe2",
+      "image": "img/b3d2ebe2.png",
+      "image_sha": "05d12e17ba079c917e41672bffb644a312f94d6e",
+      "url": "https://www.radiodos.com.ar/217968-violento-robo-en-un-kiosco-asaltaron-a-tres-clientes-quisieron-llevarse-una-camioneta-y-la-balearon",
+      "title": "Violento robo en un kiosco: asaltaron a tres clientes, quisieron llevarse una camioneta y la balearon",
+      "volanta": "Almirante Brown",
+      "date": "2026-12-01T16:59:20+00:00"
+    },
     {
       "id": "4dab2983",
       "image": "img/4dab2983.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: dos policías lesionados y daños a patrulleros tras ataque de violentos en medio de una persecución",
       "volanta": "LOMAS DEL MIRADOR",
       "date": "2026-11-27T20:39:45+00:00"
-    },
-    {
-      "id": "40965256",
-      "image": "img/40965256.png",
-      "image_sha": "bf54d2e87dd0b6c31575a35e4bed70168e887a3c",
-      "url": "https://www.radiodos.com.ar/217798-carlos-tevez-prepara-su-gran-fiesta-de-despedida-en-la-bombonera-con-un-desfile-de-estrellas-mundiales",
-      "title": "Carlos Tévez prepara su gran fiesta de despedida en La Bombonera con un desfile de estrellas mundiales",
-      "volanta": "20 de diciembre",
-      "date": "2026-11-27T20:38:35+00:00"
     }
   ]
 }
