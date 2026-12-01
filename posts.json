@@ -1,6 +1,15 @@
 {
-  "updated": "2026-11-30T22:12:27+00:00",
+  "updated": "2026-12-01T10:03:43+00:00",
   "posts": [
+    {
+      "id": "5b0d7727",
+      "image": "img/5b0d7727.png",
+      "image_sha": "666c3e8a9d5dd4012c0b72f38d62baa7e89c758a",
+      "url": "https://www.radiodos.com.ar/217928-corrientes-la-mesa-paritaria-municipal-acordo-aumento-del-10-en-haberes-remunerativos-con-impacto-en-el-aguinaldo",
+      "title": "Corrientes: la Mesa Paritaria municipal acordó aumento del 10% en haberes remunerativos con impacto en el aguinaldo",
+      "volanta": "ACUERDO",
+      "date": "2026-12-01T10:03:43+00:00"
+    },
     {
       "id": "c285ae75",
       "image": "img/c285ae75.png",
@@ -531,15 +540,6 @@
       "title": "Cobró 200 mil dólares de herencia y le robaron hasta el perro",
       "volanta": "MISIONES",
       "date": "2026-11-27T13:42:53+00:00"
-    },
-    {
-      "id": "b70f27d8",
-      "image": "img/b70f27d8.png",
-      "image_sha": "b8a893f3131e38c84b8964d74b50f67da6e202a8",
-      "url": "https://www.radiodos.com.ar/217772-corrientes-lo-buscaban-por-cuatrero-y-hallaron-plantas-de-marihuana-en-su-casa",
-      "title": "Corrientes: lo buscaban por cuatrero y hallaron plantas de marihuana en su casa",
-      "volanta": "VIRASORO",
-      "date": "2026-11-27T13:26:12+00:00"
     }
   ]
 }
