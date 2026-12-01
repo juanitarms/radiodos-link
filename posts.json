@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T14:57:45+00:00",
+  "updated": "2026-12-01T16:58:38+00:00",
   "posts": [
+    {
+      "id": "4dab2983",
+      "image": "img/4dab2983.png",
+      "image_sha": "fbb9d976c3f23cbba62aca4a0a71c40e7adf8422",
+      "url": "https://www.radiodos.com.ar/217969-audiencia-publica-por-la-ordenanza-tarifaria-2027",
+      "title": "Audiencia Pública por la ordenanza Tarifaria 2027",
+      "volanta": "CONCEJO",
+      "date": "2026-12-01T16:58:38+00:00"
+    },
     {
       "id": "f73cde33",
       "image": "img/f73cde33.png",
@@ -531,15 +540,6 @@
       "title": "Carlos Tévez prepara su gran fiesta de despedida en La Bombonera con un desfile de estrellas mundiales",
       "volanta": "20 de diciembre",
       "date": "2026-11-27T20:38:35+00:00"
-    },
-    {
-      "id": "c62f8504",
-      "image": "img/c62f8504.png",
-      "image_sha": "7c0260d9cba0523dda01feb1599cada268ad3445",
-      "url": "https://www.radiodos.com.ar/217797-es-critico-el-estado-de-salud-del-presunto-delincuente-linchado-por-vecinos-en-un-asentamiento-de-corrientes",
-      "title": "Es crítico el estado de salud del presunto delincuente linchado por vecinos en un asentamiento de Corrientes",
-      "volanta": "GRAVÍSIMO",
-      "date": "2026-11-27T20:03:14+00:00"
     }
   ]
 }
