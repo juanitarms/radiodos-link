@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T10:03:43+00:00",
+  "updated": "2026-12-01T10:46:20+00:00",
   "posts": [
+    {
+      "id": "6307e4bf",
+      "image": "img/6307e4bf.png",
+      "image_sha": "a3e2c5af0b4d56a5305f46dadc0c9ece62ca12e8",
+      "url": "https://www.radiodos.com.ar/217930-el-rio-uruguay-alcanzo-los-763-metros-y-se-mantiene-el-estado-de-alerta",
+      "title": "El río Uruguay alcanzó los 7,63 metros y se mantiene el estado de alerta",
+      "volanta": "CRECIENTE",
+      "date": "2026-12-01T10:46:20+00:00"
+    },
     {
       "id": "5b0d7727",
       "image": "img/5b0d7727.png",
@@ -531,15 +540,6 @@
       "title": "\"Un triunfo colectivo\": la Iglesia celebró la sanción de la ley contra la ludopatía",
       "volanta": "Comisión Episcopal de Pastoral Social",
       "date": "2026-11-27T13:59:45+00:00"
-    },
-    {
-      "id": "73051f1d",
-      "image": "img/73051f1d.png",
-      "image_sha": "bce77545554aa62bfa47164b7f1155b95a5b7012",
-      "url": "https://www.radiodos.com.ar/217775-cobro-200-mil-dolares-de-herencia-y-le-robaron-hasta-el-perro",
-      "title": "Cobró 200 mil dólares de herencia y le robaron hasta el perro",
-      "volanta": "MISIONES",
-      "date": "2026-11-27T13:42:53+00:00"
     }
   ]
 }
