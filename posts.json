@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T22:13:31+00:00",
+  "updated": "2026-12-01T22:14:11+00:00",
   "posts": [
+    {
+      "id": "2f511223",
+      "image": "img/2f511223.png",
+      "image_sha": "d4d7bf3e2f0abc04090b002e4adbfd40afe792cd",
+      "url": "https://www.radiodos.com.ar/217981-el-gobierno-cerro-con-el-bid-un-financiamiento-por-us6000-millones-para-2027",
+      "title": "El Gobierno cerró con el BID un financiamiento por u$s6.000 millones para 2027",
+      "volanta": "Anunció oficial",
+      "date": "2026-12-01T22:14:11+00:00"
+    },
     {
       "id": "df32b5c2",
       "image": "img/df32b5c2.png",
@@ -531,15 +540,6 @@
       "title": "Copa Davis: Las confesiones de Juan Martín del Potro a 10 años de la obtención de la Ensaladera",
       "volanta": "Del llanto en el vestuario a la gloria eterna",
       "date": "2026-11-28T12:07:52+00:00"
-    },
-    {
-      "id": "0374ba0b",
-      "image": "img/0374ba0b.png",
-      "image_sha": "432dc8b887bad70524da2486588260b1adf89c2c",
-      "url": "https://www.radiodos.com.ar/217810-celeste-itati-ely-fue-coronada-como-la-primera-reina-nacional-del-mate-y-la-amistad-en-gobernador-virasoro",
-      "title": "Celeste Itatí Ely fue coronada como la primera Reina Nacional del Mate y la Amistad en Gobernador Virasoro",
-      "volanta": "CULTURA",
-      "date": "2026-11-28T09:18:16+00:00"
     }
   ]
 }
