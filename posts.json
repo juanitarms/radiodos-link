@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T14:05:25+00:00",
+  "updated": "2026-12-01T14:38:44+00:00",
   "posts": [
+    {
+      "id": "da7cea4d",
+      "image": "img/da7cea4d.png",
+      "image_sha": "54cf38bc297acdcebfe65ae3f5670cc08a53e861",
+      "url": "https://www.radiodos.com.ar/217958-flor-vigna-termino-internada-de-urgencia-tras-someterse-a-un-entrenamiento-extremo-en-estados-unidos",
+      "title": "Flor Vigna terminó internada de urgencia tras someterse a un entrenamiento extremo en Estados Unidos",
+      "volanta": "¿QUÉ PASÓ?",
+      "date": "2026-12-01T14:38:44+00:00"
+    },
     {
       "id": "180c1a64",
       "image": "img/180c1a64.png",
@@ -531,15 +540,6 @@
       "title": "Ana Améndola participó del 12º aniversario de El Sombrero",
       "volanta": "Feliz aniversario",
       "date": "2026-11-27T19:32:17+00:00"
-    },
-    {
-      "id": "725eef23",
-      "image": "img/725eef23.png",
-      "image_sha": "f89a3a259f6dbeaa7084792dd7826a1abcb1ec27",
-      "url": "https://www.radiodos.com.ar/217787-triple-crimen-de-florencio-varela-un-audio-confirmaria-que-fue-transmitido-en-tiempo-real",
-      "title": "Triple crimen de Florencio Varela: un audio confirmaría que fue transmitido en tiempo real",
-      "volanta": "FEMICIDIO",
-      "date": "2026-11-27T16:50:24+00:00"
     }
   ]
 }
