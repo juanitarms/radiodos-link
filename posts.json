@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-01T20:35:34+00:00",
+  "updated": "2026-12-01T22:13:31+00:00",
   "posts": [
+    {
+      "id": "df32b5c2",
+      "image": "img/df32b5c2.png",
+      "image_sha": "a670cc12d822c024af991480d4e9d527c3837004",
+      "url": "https://www.radiodos.com.ar/217980-un-hombre-de-75-anos-fue-golpeado-con-una-cadena-y-denuncian-que-la-policia-no-le-tomo-la-denuncia",
+      "title": "Un hombre de 75 años fue golpeado con una cadena y denuncian que la Policía no le tomó la denuncia",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-01T22:13:31+00:00"
+    },
     {
       "id": "f569e824",
       "image": "img/f569e824.png",
@@ -531,15 +540,6 @@
       "title": "Celeste Itatí Ely fue coronada como la primera Reina Nacional del Mate y la Amistad en Gobernador Virasoro",
       "volanta": "CULTURA",
       "date": "2026-11-28T09:18:16+00:00"
-    },
-    {
-      "id": "c0cd4a19",
-      "image": "img/c0cd4a19.png",
-      "image_sha": "e10577d4c3657aee4b7b65b3502eae4ddfeace60",
-      "url": "https://www.radiodos.com.ar/217806-almiron-celebro-los-avances-en-el-congreso-la-economia-es-confianza-seguridad-y-previsibilidad",
-      "title": "Almirón celebró los avances en el Congreso: \"La economía es confianza, seguridad y previsibilidad\"",
-      "volanta": "diputado correntino",
-      "date": "2026-11-27T22:04:59+00:00"
     }
   ]
 }
