@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T20:51:38+00:00",
+  "updated": "2026-12-02T20:52:48+00:00",
   "posts": [
+    {
+      "id": "f0e967b1",
+      "image": "img/f0e967b1.png",
+      "image_sha": "062a486231a23611c7de9a2e0ffedc23132d2b70",
+      "url": "https://www.radiodos.com.ar/218045-asi-funcionaran-los-servicios-municipales-para-el-7-y-8-de-diciembre",
+      "title": "Así funcionarán los servicios municipales para el 7 y 8 de diciembre",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-02T20:52:48+00:00"
+    },
     {
       "id": "0f4ae4d7",
       "image": "img/0f4ae4d7.png",
@@ -531,15 +540,6 @@
       "title": "Se confirmó bono para jubilados de Anses antes de Navidad",
       "volanta": "NOVEDAD",
       "date": "2026-11-30T12:48:30+00:00"
-    },
-    {
-      "id": "760e8e7c",
-      "image": "img/760e8e7c.png",
-      "image_sha": "933cc2459acdc256f8465a75bc12b38773901f42",
-      "url": "https://www.radiodos.com.ar/217872-increible-robo-en-una-iglesia-de-corrientes-lo-atrapo-la-policia-y-a-las-dos-horas-quedo-libre",
-      "title": "Increíble: robó en una iglesia de Corrientes, lo atrapó la Policía y a las dos horas quedó libre",
-      "volanta": "DE NO CREER",
-      "date": "2026-11-30T12:21:29+00:00"
     }
   ]
 }
