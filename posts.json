@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T22:51:18+00:00",
+  "updated": "2026-12-02T22:51:48+00:00",
   "posts": [
+    {
+      "id": "2d8ddc18",
+      "image": "img/2d8ddc18.png",
+      "image_sha": "fa586b8157f158a637503a6be518980afa0fe760",
+      "url": "https://www.radiodos.com.ar/218050-megatone-cerro-11-sucursales-y-busca-pagar-indemnizaciones-en-cuotas",
+      "title": "Megatone cerró 11 sucursales y busca pagar indemnizaciones en cuotas",
+      "volanta": "crisis",
+      "date": "2026-12-02T22:51:48+00:00"
+    },
     {
       "id": "014ebab7",
       "image": "img/014ebab7.png",
@@ -531,15 +540,6 @@
       "title": "Xuxa volverá a la Argentina en 2027: el anuncio que revolucionó las redes",
       "volanta": "¿CUÁNDO?",
       "date": "2026-11-30T14:44:25+00:00"
-    },
-    {
-      "id": "c702858e",
-      "image": "img/c702858e.png",
-      "image_sha": "54b049b0560fcff600eb7c7533e98ed2d6be8dcf",
-      "url": "https://www.radiodos.com.ar/217887-santa-fe-lo-despidieron-de-su-trabajo-y-murio-horas-despues-tras-sufrir-un-paro-cardiaco",
-      "title": "Santa Fe: lo despidieron de su trabajo y murió horas después tras sufrir un paro cardíaco",
-      "volanta": "CRISIS",
-      "date": "2026-11-30T14:31:40+00:00"
     }
   ]
 }
