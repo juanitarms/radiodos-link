@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T14:29:34+00:00",
+  "updated": "2026-12-02T15:03:16+00:00",
   "posts": [
+    {
+      "id": "d61ba6b4",
+      "image": "img/d61ba6b4.png",
+      "image_sha": "0cfd3c774e9b5e92af9dc97d1a4e7f2828a02b45",
+      "url": "https://www.radiodos.com.ar/218036-la-plata-un-hombre-con-sintomas-de-malaria-murio-y-otro-sigue-internado-en-grave-estado",
+      "title": "La Plata: un hombre con síntomas de malaria murió y otro sigue internado en grave estado",
+      "volanta": "ALERTA",
+      "date": "2026-12-02T15:03:16+00:00"
+    },
     {
       "id": "2d7631a3",
       "image": "img/2d7631a3.png",
@@ -531,15 +540,6 @@
       "title": "Informe de la UNNe muestra que la llegada del primer hijo amplía la brecha de ingresos entre mujeres y varones",
       "volanta": "NUEVOS CONOCIMIENTOS",
       "date": "2026-11-30T12:02:17+00:00"
-    },
-    {
-      "id": "1e92c86d",
-      "image": "img/1e92c86d.png",
-      "image_sha": "215966adcc5c4ee2b36b1f7121f50a8b40b4202a",
-      "url": "https://www.radiodos.com.ar/217871-corrientes-apunalo-a-su-concubino-por-pegarle-al-hijo",
-      "title": "Corrientes: apuñaló a su concubino por pegarle al hijo",
-      "volanta": "BARRIO RIO PARANA",
-      "date": "2026-11-30T11:35:51+00:00"
     }
   ]
 }
