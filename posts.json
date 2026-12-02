@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T22:50:37+00:00",
+  "updated": "2026-12-02T22:51:18+00:00",
   "posts": [
+    {
+      "id": "014ebab7",
+      "image": "img/014ebab7.png",
+      "image_sha": "8916d9937ee3bfbef32b304b65181d59b9e3221b",
+      "url": "https://www.radiodos.com.ar/218049-unne-docentes-y-companeros-contuvieron-a-una-estudiante-en-crisis",
+      "title": "Unne: docentes y compañeros contuvieron a una estudiante en crisis",
+      "volanta": "CHACO",
+      "date": "2026-12-02T22:51:18+00:00"
+    },
     {
       "id": "2a22235b",
       "image": "img/2a22235b.png",
@@ -531,15 +540,6 @@
       "title": "Santa Fe: lo despidieron de su trabajo y murió horas después tras sufrir un paro cardíaco",
       "volanta": "CRISIS",
       "date": "2026-11-30T14:31:40+00:00"
-    },
-    {
-      "id": "97357741",
-      "image": "img/97357741.png",
-      "image_sha": "9302f9e0ba8445eb2fee11ea2e9c246b67e2e40a",
-      "url": "https://www.radiodos.com.ar/217900-la-unne-premiada-a-nivel-nacional-por-la-integracion-de-ia-a-sus-procesos-institucionales",
-      "title": "La UNNE  premiada a nivel nacional por la integración de IA a sus procesos institucionales",
-      "volanta": "PREMIOS INARIA 2026",
-      "date": "2026-11-30T14:22:20+00:00"
     }
   ]
 }
