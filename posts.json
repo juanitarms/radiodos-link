@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T12:50:16+00:00",
+  "updated": "2026-12-02T13:11:56+00:00",
   "posts": [
+    {
+      "id": "2ee26a4f",
+      "image": "img/2ee26a4f.png",
+      "image_sha": "d8f17fcd5b879c107c46086201288f4aaa78a7e6",
+      "url": "https://www.radiodos.com.ar/218027-fentanilo-contaminado-la-camara-federal-confirmo-procesamiento-de-13-imputados-por-la-muerte-de-20-pacientes",
+      "title": "Fentanilo contaminado: la Cámara Federal confirmó procesamiento de 13 imputados por la muerte de 20 pacientes",
+      "volanta": "INVESTIGACIÓN",
+      "date": "2026-12-02T13:11:56+00:00"
+    },
     {
       "id": "0c2a2915",
       "image": "img/0c2a2915.png",
@@ -531,15 +540,6 @@
       "title": "TRFA: Brutal agresión al plantel de Municipal de Laishí en Goya previo a la final",
       "volanta": "Escándalo y violencia en el fútbol regional",
       "date": "2026-11-29T22:47:35+00:00"
-    },
-    {
-      "id": "5c71fe73",
-      "image": "img/5c71fe73.png",
-      "image_sha": "4bcf8a59956ad67220dae00cfdedd6cbcb18fc0a",
-      "url": "https://www.radiodos.com.ar/217854-virasoro-celebro-a-lo-grande-el-cierre-historico-de-la-1-fiesta-nacional-del-mate-y-la-amistad",
-      "title": "Virasoro celebró a lo grande el cierre histórico de la 1° Fiesta Nacional del Mate y la Amistad",
-      "volanta": "En el marco de su Centenario",
-      "date": "2026-11-29T22:46:54+00:00"
     }
   ]
 }
