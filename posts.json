@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T11:24:16+00:00",
+  "updated": "2026-12-02T11:54:54+00:00",
   "posts": [
+    {
+      "id": "49540fe6",
+      "image": "img/49540fe6.png",
+      "image_sha": "a9920252f6f2e98269b6a800785d02cd1566d1f5",
+      "url": "https://www.radiodos.com.ar/217999-choque-entre-una-camioneta-y-una-moto-murio-un-hombre-de-51-anos",
+      "title": "Choque entre una camioneta y una moto: murió un hombre de 51 años",
+      "volanta": "GOBERNADOR VIRASORO",
+      "date": "2026-12-02T11:54:54+00:00"
+    },
     {
       "id": "013a92c3",
       "image": "img/013a92c3.png",
@@ -531,15 +540,6 @@
       "title": "El Parque Industrial Santa Catalina ya cuenta con 53 empresas vinculadas y dos más por instalarse",
       "volanta": "CORRIENTES",
       "date": "2026-11-29T16:57:44+00:00"
-    },
-    {
-      "id": "10ee703c",
-      "image": "img/10ee703c.png",
-      "image_sha": "e89b5701073624932f6922cb43afb7fb00655d66",
-      "url": "https://www.radiodos.com.ar/217851-avanza-la-creacion-del-mural-mas-extenso-de-corrientes-y-proyectan-un-distrito-de-arte-diseno-y-cultura",
-      "title": "Avanza la creación del mural más extenso de Corrientes y proyectan un distrito de arte, diseño y cultura",
-      "volanta": "BARRIO BERÓN DE ASTRADA",
-      "date": "2026-11-29T16:56:49+00:00"
     }
   ]
 }
