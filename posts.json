@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T21:03:19+00:00",
+  "updated": "2026-12-02T21:03:52+00:00",
   "posts": [
+    {
+      "id": "aa047d20",
+      "image": "img/aa047d20.png",
+      "image_sha": "90bc568dd7a25e9f6c667dcc4b404781abdc5c40",
+      "url": "https://www.radiodos.com.ar/218046-el-intendente-polich-recorrio-una-obra-clave-para-mejorar-el-drenaje-en-el-barrio-laguna-soto",
+      "title": "El intendente Polich recorrió una obra clave para mejorar el drenaje en el barrio Laguna Soto",
+      "volanta": "MEJOR ESCURRIMIENTO",
+      "date": "2026-12-02T21:03:52+00:00"
+    },
     {
       "id": "6a0e0bff",
       "image": "img/6a0e0bff.png",
@@ -531,15 +540,6 @@
       "title": "Wanda Nara celebró el título de sus hijos con Excursionistas: el golazo que la emocionó",
       "volanta": "MAMÁ ORGULLOSA",
       "date": "2026-11-30T13:57:54+00:00"
-    },
-    {
-      "id": "cec52aa1",
-      "image": "img/cec52aa1.png",
-      "image_sha": "4cdd7da22c2f959862e41ac64245a45bca8b3791",
-      "url": "https://www.radiodos.com.ar/217891-en-diciembre-se-renueva-la-agenda-de-las-ferias-de-la-ciudad-en-distintos-barrios",
-      "title": "En diciembre, se renueva la agenda de las Ferias de la Ciudad en distintos barrios",
-      "volanta": "ITINERARIO EN LA CIUDAD",
-      "date": "2026-11-30T13:33:44+00:00"
     }
   ]
 }
