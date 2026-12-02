@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T12:33:17+00:00",
+  "updated": "2026-12-02T12:50:16+00:00",
   "posts": [
+    {
+      "id": "0c2a2915",
+      "image": "img/0c2a2915.png",
+      "image_sha": "ceb02756fb6200f46192bded154e84f3fe1f27eb",
+      "url": "https://www.radiodos.com.ar/218013-boca-va-por-la-copa-argentina-y-puede-clasificarse-a-otras-dos-finales-como-seria-el-camino",
+      "title": "Boca va por la Copa Argentina y puede clasificarse a otras dos finales: cómo sería el camino",
+      "volanta": "RACHA GANADORA",
+      "date": "2026-12-02T12:50:16+00:00"
+    },
     {
       "id": "ccd3a005",
       "image": "img/ccd3a005.png",
@@ -531,15 +540,6 @@
       "title": "Virasoro celebró a lo grande el cierre histórico de la 1° Fiesta Nacional del Mate y la Amistad",
       "volanta": "En el marco de su Centenario",
       "date": "2026-11-29T22:46:54+00:00"
-    },
-    {
-      "id": "6936fa99",
-      "image": "img/6936fa99.png",
-      "image_sha": "b79d9357965da4e50b50606f01a567e2e382b9f7",
-      "url": "https://www.radiodos.com.ar/217853-hallaron-mas-de-50-envoltorios-de-marihuana-en-una-plaza-frente-a-la-basilica-de-itati",
-      "title": "Hallaron más de 50 envoltorios de marihuana en una plaza frente a la Basílica de Itatí",
-      "volanta": "CORRIENTES",
-      "date": "2026-11-29T18:38:54+00:00"
     }
   ]
 }
