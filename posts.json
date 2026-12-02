@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T10:55:24+00:00",
+  "updated": "2026-12-02T11:24:16+00:00",
   "posts": [
+    {
+      "id": "013a92c3",
+      "image": "img/013a92c3.png",
+      "image_sha": "7be61f89f815064e27f8a6b67d271f3246c987d8",
+      "url": "https://www.radiodos.com.ar/217998-extraditan-a-la-argentina-al-cuatrero-brasileno-que-ataco-a-balazos-prefecturianos-en-monte-caseros",
+      "title": "Extraditan a la Argentina al cuatrero brasileño que atacó a balazos prefecturianos en Monte Caseros",
+      "volanta": "EL ATAQUE FUE EN 2022",
+      "date": "2026-12-02T11:24:16+00:00"
+    },
     {
       "id": "2d01fff5",
       "image": "img/2d01fff5.png",
@@ -531,15 +540,6 @@
       "title": "Avanza la creación del mural más extenso de Corrientes y proyectan un distrito de arte, diseño y cultura",
       "volanta": "BARRIO BERÓN DE ASTRADA",
       "date": "2026-11-29T16:56:49+00:00"
-    },
-    {
-      "id": "534fcae6",
-      "image": "img/534fcae6.png",
-      "image_sha": "706fe92a59b7d363e5a5672d30564b62c7f32d14",
-      "url": "https://www.radiodos.com.ar/217849-crece-el-rio-parana-y-en-itati-ya-supero-los-630-metros",
-      "title": "Crece el río Paraná y en Itatí ya superó los 6,30 metros",
-      "volanta": "CORRIENTES",
-      "date": "2026-11-29T15:24:27+00:00"
     }
   ]
 }
