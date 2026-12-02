@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T15:03:16+00:00",
+  "updated": "2026-12-02T20:51:38+00:00",
   "posts": [
+    {
+      "id": "0f4ae4d7",
+      "image": "img/0f4ae4d7.png",
+      "image_sha": "bbf3745a8064c328c986a0d5430be7d4b6a3ea3b",
+      "url": "https://www.radiodos.com.ar/218043-martin-menem-fue-reelecto-como-titular-de-la-camara-de-diputados",
+      "title": "Martín Menem fue reelecto como titular de la Cámara de Diputados",
+      "volanta": "por cuarta vez",
+      "date": "2026-12-02T20:51:38+00:00"
+    },
     {
       "id": "d61ba6b4",
       "image": "img/d61ba6b4.png",
@@ -531,15 +540,6 @@
       "title": "Increíble: robó en una iglesia de Corrientes, lo atrapó la Policía y a las dos horas quedó libre",
       "volanta": "DE NO CREER",
       "date": "2026-11-30T12:21:29+00:00"
-    },
-    {
-      "id": "cee60138",
-      "image": "img/cee60138.png",
-      "image_sha": "cf4069cf4cb7cead2f843b08e3db424486aed2ab",
-      "url": "https://www.radiodos.com.ar/217873-informe-de-la-unne-muestra-que-la-llegada-del-primer-hijo-amplia-la-brecha-de-ingresos-entre-mujeres-y-varones",
-      "title": "Informe de la UNNe muestra que la llegada del primer hijo amplía la brecha de ingresos entre mujeres y varones",
-      "volanta": "NUEVOS CONOCIMIENTOS",
-      "date": "2026-11-30T12:02:17+00:00"
     }
   ]
 }
