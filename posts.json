@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T13:11:56+00:00",
+  "updated": "2026-12-02T13:43:16+00:00",
   "posts": [
+    {
+      "id": "2d929ec7",
+      "image": "img/2d929ec7.png",
+      "image_sha": "0de537318150b4133bec580a03520d601e05873e",
+      "url": "https://www.radiodos.com.ar/218025-70-anos-de-inta-corrientes-se-avanza-en-tranformar-conocimiento-en-herramientas-para-la-produccion",
+      "title": "70 años de INTA:  Corrientes se avanza en tranformar conocimiento en herramientas para la producción",
+      "volanta": "PRODUCCIÓN",
+      "date": "2026-12-02T13:43:16+00:00"
+    },
     {
       "id": "2ee26a4f",
       "image": "img/2ee26a4f.png",
@@ -531,15 +540,6 @@
       "title": "Peajes en Corrientes y Chaco: falta de mantenimiento y demoras en el sistema de pago",
       "volanta": "CONCESIÓN DE RUTAS",
       "date": "2026-11-30T10:33:30+00:00"
-    },
-    {
-      "id": "07110324",
-      "image": "img/07110324.png",
-      "image_sha": "cde0a40255b217cd4fe3b292b8ce205e093f9120",
-      "url": "https://www.radiodos.com.ar/217855-trfa-brutal-agresion-al-plantel-de-municipal-de-laishi-en-goya-previo-a-la-final",
-      "title": "TRFA: Brutal agresión al plantel de Municipal de Laishí en Goya previo a la final",
-      "volanta": "Escándalo y violencia en el fútbol regional",
-      "date": "2026-11-29T22:47:35+00:00"
     }
   ]
 }
