@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T11:54:54+00:00",
+  "updated": "2026-12-02T12:33:17+00:00",
   "posts": [
+    {
+      "id": "ccd3a005",
+      "image": "img/ccd3a005.png",
+      "image_sha": "36bddf6786d5b38cd1fd53539fda9e377b15bd0a",
+      "url": "https://www.radiodos.com.ar/218019-chaco-investigaran-a-dos-adolescentes-por-la-presunta-instigacion-al-suicidio-de-denisse-aguero",
+      "title": "Chaco: investigarán a dos adolescentes por la presunta instigación al suicidio de Denisse Agüero",
+      "volanta": "CAUSA ABIERTA",
+      "date": "2026-12-02T12:33:17+00:00"
+    },
     {
       "id": "49540fe6",
       "image": "img/49540fe6.png",
@@ -531,15 +540,6 @@
       "title": "Hallaron más de 50 envoltorios de marihuana en una plaza frente a la Basílica de Itatí",
       "volanta": "CORRIENTES",
       "date": "2026-11-29T18:38:54+00:00"
-    },
-    {
-      "id": "2cfbfab8",
-      "image": "img/2cfbfab8.png",
-      "image_sha": "c76c278aab056f82ade50899cd6c366b0e122058",
-      "url": "https://www.radiodos.com.ar/217852-el-parque-industrial-santa-catalina-ya-cuenta-con-53-empresas-vinculadas-y-dos-mas-por-instalarse",
-      "title": "El Parque Industrial Santa Catalina ya cuenta con 53 empresas vinculadas y dos más por instalarse",
-      "volanta": "CORRIENTES",
-      "date": "2026-11-29T16:57:44+00:00"
     }
   ]
 }
