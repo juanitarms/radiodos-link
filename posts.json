@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T10:34:07+00:00",
+  "updated": "2026-12-03T11:03:51+00:00",
   "posts": [
+    {
+      "id": "d2bfea1d",
+      "image": "img/d2bfea1d.png",
+      "image_sha": "a762e01d169af5e4e0288c9349c7250b6d480c48",
+      "url": "https://www.radiodos.com.ar/218056-segun-la-uca-la-pobreza-afecta-al-38-de-los-argentinos",
+      "title": "Según la UCA la pobreza afecta al 38% de los argentinos",
+      "volanta": "CRUCES CON EL GOBIERNO",
+      "date": "2026-12-03T11:03:51+00:00"
+    },
     {
       "id": "0c98032c",
       "image": "img/0c98032c.png",
@@ -531,15 +540,6 @@
       "title": "Una raya hirió a un pescador en Esquina y le perforó una arteria",
       "volanta": "CORRIENTES",
       "date": "2026-11-30T16:32:07+00:00"
-    },
-    {
-      "id": "bb920a07",
-      "image": "img/bb920a07.png",
-      "image_sha": "edb55df6e69a2695827c6e66860618f84255200d",
-      "url": "https://www.radiodos.com.ar/217905-nacio-un-guacamayo-de-spix-especie-al-borde-de-la-extincion",
-      "title": "Nació un guacamayo de Spix, especie al borde de la extinción",
-      "volanta": "Brasil",
-      "date": "2026-11-30T16:31:20+00:00"
     }
   ]
 }
