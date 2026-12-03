@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T18:33:13+00:00",
+  "updated": "2026-12-03T18:34:01+00:00",
   "posts": [
+    {
+      "id": "fc0aa9de",
+      "image": "img/fc0aa9de.png",
+      "image_sha": "28db40fe51dd062f09acceaac284c10e4eccca8e",
+      "url": "https://www.radiodos.com.ar/218088-entregaron-a-la-unne-el-premio-inaria-2026-a-la-inteligencia-artificial-responsable-y-sostenible",
+      "title": "Entregaron a la UNNE el premio \"INARIA 2026\" a la Inteligencia Artificial responsable y sostenible",
+      "volanta": "TRANSFORMACIÓN DIGITAL",
+      "date": "2026-12-03T18:34:01+00:00"
+    },
     {
       "id": "b5b18364",
       "image": "img/b5b18364.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes registró 42 °C de sensación térmica en plena primavera",
       "volanta": "CALOR EXTREMO",
       "date": "2026-11-30T22:11:53+00:00"
-    },
-    {
-      "id": "df68f29f",
-      "image": "img/df68f29f.png",
-      "image_sha": "044f8aaa22af22983f6d153cb05e5cd190c1d935",
-      "url": "https://www.radiodos.com.ar/217922-celeste-itati-ely-reina-nacional-del-mate-y-la-amistad-me-quede-en-shock-no-podia-sonreir",
-      "title": "Celeste Itatí Ely, Reina Nacional del Mate y la Amistad: \"Me quedé en shock, no podía sonreír\"",
-      "volanta": "VIRASORO",
-      "date": "2026-11-30T22:11:06+00:00"
     }
   ]
 }
