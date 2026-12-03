@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T13:59:24+00:00",
+  "updated": "2026-12-03T14:33:47+00:00",
   "posts": [
+    {
+      "id": "30403012",
+      "image": "img/30403012.png",
+      "image_sha": "c809c9e4e0dd211e2c92b6d335b795b5d479b6a1",
+      "url": "https://www.radiodos.com.ar/218066-lucha-contra-el-narcomenudeo-secuestran-cocaina-y-un-auto-y-detienen-a-un-hombre",
+      "title": "Lucha contra el narcomenudeo: secuestran cocaína y un auto y detienen a un hombre",
+      "volanta": "MERCEDES",
+      "date": "2026-12-03T14:33:47+00:00"
+    },
     {
       "id": "40c4be5e",
       "image": "img/40c4be5e.png",
@@ -531,15 +540,6 @@
       "title": "El Gobierno nacional anunció descuentos en las tarifas de luz",
       "volanta": "ALIVIO PARA EL BOLSILLO",
       "date": "2026-11-30T21:01:02+00:00"
-    },
-    {
-      "id": "0faa2cb7",
-      "image": "img/0faa2cb7.png",
-      "image_sha": "cb6fa24fae1045af5fce13e5b64171defa353ec3",
-      "url": "https://www.radiodos.com.ar/217916-el-gobernador-valdes-superviso-una-obra-hidrica-clave-para-prevenir-inundaciones-en-san-luis-del-palmar",
-      "title": "El gobernador Valdés supervisó una obra hídrica clave para prevenir inundaciones en San Luis del Palmar",
-      "volanta": "INTERVENCIÓN ESTRATÉGICA",
-      "date": "2026-11-30T20:36:57+00:00"
     }
   ]
 }
