@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T17:37:32+00:00",
+  "updated": "2026-12-03T18:33:13+00:00",
   "posts": [
+    {
+      "id": "b5b18364",
+      "image": "img/b5b18364.png",
+      "image_sha": "588013792dbd88f39e25f86253facb12616ecc64",
+      "url": "https://www.radiodos.com.ar/218092-denuncian-que-un-hombre-abusaba-de-su-hija-de-8-anos-y-le-daba-vino-para-dormirla",
+      "title": "Denuncian que un hombre abusaba de su hija de 8 años y le daba vino para dormirla",
+      "volanta": "LAS BREÑAS, CHACO",
+      "date": "2026-12-03T18:33:13+00:00"
+    },
     {
       "id": "b27b9764",
       "image": "img/b27b9764.png",
@@ -531,15 +540,6 @@
       "title": "Celeste Itatí Ely, Reina Nacional del Mate y la Amistad: \"Me quedé en shock, no podía sonreír\"",
       "volanta": "VIRASORO",
       "date": "2026-11-30T22:11:06+00:00"
-    },
-    {
-      "id": "999498f9",
-      "image": "img/999498f9.png",
-      "image_sha": "9980c60813dd5bd547e9d20310da75f6be568a53",
-      "url": "https://www.radiodos.com.ar/217921-caso-loan-prorrogan-por-tres-meses-la-prision-preventiva-de-los-siete-acusados",
-      "title": "Caso Loan: prorrogan por tres meses la prisión preventiva de los siete acusados",
-      "volanta": "CORRIENTES",
-      "date": "2026-11-30T22:09:27+00:00"
     }
   ]
 }
