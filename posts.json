@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T11:27:29+00:00",
+  "updated": "2026-12-03T12:01:54+00:00",
   "posts": [
+    {
+      "id": "106dc9f7",
+      "image": "img/106dc9f7.png",
+      "image_sha": "1ca8bcfb5fefa125d0e52d6155f1bc2723e8a905",
+      "url": "https://www.radiodos.com.ar/218053-corrientes-un-anciano-barria-la-vereda-de-su-casa-y-fue-atacado-a-golpes-y-asaltado-por-un-delincuente",
+      "title": "Corrientes: un anciano barría la vereda de su casa y fue atacado a golpes y asaltado por un delincuente",
+      "volanta": "BARRIO SANTA LUCIA",
+      "date": "2026-12-03T12:01:54+00:00"
+    },
     {
       "id": "362b92a0",
       "image": "img/362b92a0.png",
@@ -531,15 +540,6 @@
       "title": "Recuperaron en una vivienda tres terneros robados",
       "volanta": "PERUGORRÍA",
       "date": "2026-11-30T17:19:50+00:00"
-    },
-    {
-      "id": "3c88fc69",
-      "image": "img/3c88fc69.png",
-      "image_sha": "07f458a7019a0ad0d49345ca0a17a5b27f20965e",
-      "url": "https://www.radiodos.com.ar/217908-argentina-lng-ypf-anuncio-una-inversion-de-51-mil-millones-de-dolares-para-exportar-gas-licuado",
-      "title": "Argentina LNG: YPF anunció una inversión de 51 mil millones de dólares para exportar gas licuado",
-      "volanta": "ECONOMÍA",
-      "date": "2026-11-30T17:19:13+00:00"
     }
   ]
 }
