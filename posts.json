@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:08:32+00:00",
+  "updated": "2026-12-03T22:10:14+00:00",
   "posts": [
+    {
+      "id": "2c38a325",
+      "image": "img/2c38a325.png",
+      "image_sha": "7cb7287523f66a6229127f9c774a897ff0d83040",
+      "url": "https://www.radiodos.com.ar/218108-una-balsa-que-transportaba-mercaderias-se-hundio-en-el-rio-parana-frente-a-la-isla-apipe",
+      "title": "Una balsa que transportaba mercaderías se hundió en el río Paraná frente a la Isla Apipé",
+      "volanta": "SIN VICTIMAS FATALES",
+      "date": "2026-12-03T22:10:14+00:00"
+    },
     {
       "id": "cce8de23",
       "image": "img/cce8de23.png",
@@ -531,15 +540,6 @@
       "title": "Flor Vigna terminó internada de urgencia tras someterse a un entrenamiento extremo en Estados Unidos",
       "volanta": "¿QUÉ PASÓ?",
       "date": "2026-12-01T14:38:44+00:00"
-    },
-    {
-      "id": "180c1a64",
-      "image": "img/180c1a64.png",
-      "image_sha": "b338a60c8aea69ed19d2d8f70eb07e740c0c14ec",
-      "url": "https://www.radiodos.com.ar/217948-repartiran-de-manera-gratuita-equipos-starlink-para-familias-de-anses",
-      "title": "Repartirán de manera gratuita equipos Starlink para familias de ANSES",
-      "volanta": "EN SALTA",
-      "date": "2026-12-01T14:05:25+00:00"
     }
   ]
 }
