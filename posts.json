@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T16:53:22+00:00",
+  "updated": "2026-12-03T16:54:01+00:00",
   "posts": [
+    {
+      "id": "7bfdccbd",
+      "image": "img/7bfdccbd.png",
+      "image_sha": "66bdebb29bb086c2de7dd30a2397479cad86c413",
+      "url": "https://www.radiodos.com.ar/218084-una-adolescente-sufrio-quemaduras-en-el-60-del-cuerpo-mientras-grababa-un-reto-para-redes-sociales",
+      "title": "Una adolescente sufrió quemaduras en el 60% del cuerpo mientras grababa un reto para redes sociales",
+      "volanta": "SAN JUAN",
+      "date": "2026-12-03T16:54:01+00:00"
+    },
     {
       "id": "0e781a3c",
       "image": "img/0e781a3c.png",
@@ -531,15 +540,6 @@
       "title": "Denuncia por presuntos apremios ilegales derivó en el relevo de una cúpula policial",
       "volanta": "CORRIENTES",
       "date": "2026-11-30T21:03:05+00:00"
-    },
-    {
-      "id": "3885b7eb",
-      "image": "img/3885b7eb.png",
-      "image_sha": "d0ebc54f493d53fa6a623794a10ef3ff9137fbb5",
-      "url": "https://www.radiodos.com.ar/217917-productos-correntinos-podran-llegar-a-todo-el-pais-con-un-30-de-descuento-en-envios",
-      "title": "Productos correntinos podrán llegar a todo el país con un 30% de descuento en envíos",
-      "volanta": "BENEFICIOS PARA EL SECTOR PRODUCTIVO",
-      "date": "2026-11-30T21:02:17+00:00"
     }
   ]
 }
