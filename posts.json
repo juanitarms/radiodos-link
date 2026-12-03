@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T12:01:54+00:00",
+  "updated": "2026-12-03T12:28:24+00:00",
   "posts": [
+    {
+      "id": "f6351c9a",
+      "image": "img/f6351c9a.png",
+      "image_sha": "7ba0692c7e37af8e9013b5814f9932812e941fa2",
+      "url": "https://www.radiodos.com.ar/218062-jakaru-pora-20-amplia-su-red-en-77-municipios-y-sella-acuerdos-interministeriales",
+      "title": "Jakaru Porã 2.0 amplía su red en 77 municipios y sella acuerdos interministeriales",
+      "volanta": "ENCUENTRO DE MESA EVALUADORA",
+      "date": "2026-12-03T12:28:24+00:00"
+    },
     {
       "id": "106dc9f7",
       "image": "img/106dc9f7.png",
@@ -531,15 +540,6 @@
       "title": "Femicidio de Micaela García: Néstor Pavón fue condenado a prisión perpetua",
       "volanta": "JUICIO",
       "date": "2026-11-30T17:20:31+00:00"
-    },
-    {
-      "id": "873ba532",
-      "image": "img/873ba532.png",
-      "image_sha": "88974f6772247226baab6b55809a0101bc250e91",
-      "url": "https://www.radiodos.com.ar/217909-recuperaron-en-una-vivienda-tres-terneros-robados",
-      "title": "Recuperaron en una vivienda tres terneros robados",
-      "volanta": "PERUGORRÍA",
-      "date": "2026-11-30T17:19:50+00:00"
     }
   ]
 }
