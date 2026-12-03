@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:02:39+00:00",
+  "updated": "2026-12-03T22:04:25+00:00",
   "posts": [
+    {
+      "id": "9c865248",
+      "image": "img/9c865248.png",
+      "image_sha": "b3e2d9a8a7cef92937902bd17f91da3ae36028a8",
+      "url": "https://www.radiodos.com.ar/218100-la-muni-en-tu-barrio-cerro-el-ano-con-mas-de-15000-atenciones-gratuitas-en-40-barrios",
+      "title": "La Muni en tu barrio cerró el año con más de 15.000 atenciones gratuitas en 40 barrios",
+      "volanta": "MÁS CERCA DE LOS VECINOS",
+      "date": "2026-12-03T22:04:25+00:00"
+    },
     {
       "id": "263f6b9d",
       "image": "img/263f6b9d.png",
@@ -531,15 +540,6 @@
       "title": "El río Uruguay alcanzó los 7,63 metros y se mantiene el estado de alerta",
       "volanta": "CRECIENTE",
       "date": "2026-12-01T10:46:20+00:00"
-    },
-    {
-      "id": "5b0d7727",
-      "image": "img/5b0d7727.png",
-      "image_sha": "666c3e8a9d5dd4012c0b72f38d62baa7e89c758a",
-      "url": "https://www.radiodos.com.ar/217928-corrientes-la-mesa-paritaria-municipal-acordo-aumento-del-10-en-haberes-remunerativos-con-impacto-en-el-aguinaldo",
-      "title": "Corrientes: la Mesa Paritaria municipal acordó aumento del 10% en haberes remunerativos con impacto en el aguinaldo",
-      "volanta": "ACUERDO",
-      "date": "2026-12-01T10:03:43+00:00"
     }
   ]
 }
