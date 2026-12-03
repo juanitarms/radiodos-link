@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:04:57+00:00",
+  "updated": "2026-12-03T22:06:10+00:00",
   "posts": [
+    {
+      "id": "4cac39ae",
+      "image": "img/4cac39ae.png",
+      "image_sha": "904e1b63282f6181c87ddbda1c5f89e82a6e90eb",
+      "url": "https://www.radiodos.com.ar/218105-denuncian-el-faltante-de-2100000-de-recaudacion-en-un-camion-repartidor-de-coca-cola",
+      "title": "Denuncian el faltante de $2.100.000 de recaudación en un camión repartidor de Coca-Cola",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-03T22:06:10+00:00"
+    },
     {
       "id": "a792b601",
       "image": "img/a792b601.png",
@@ -531,15 +540,6 @@
       "title": "Violento asalto en Goya: sorprendieron a un joven mientras dormía y le exigieron dólares",
       "volanta": "INVESTIGACIÓN",
       "date": "2026-12-01T11:53:44+00:00"
-    },
-    {
-      "id": "35578f65",
-      "image": "img/35578f65.png",
-      "image_sha": "facabaae80da1f69eb147e640527802840d8b9a4",
-      "url": "https://www.radiodos.com.ar/217929-prision-preventiva-a-seis-acusados-de-contrabando-que-tenian-pick-up-robadas",
-      "title": "Prisión preventiva a seis acusados de contrabando que tenían pick up robadas",
-      "volanta": "INVESTIGACIÓN",
-      "date": "2026-12-01T11:19:57+00:00"
     }
   ]
 }
