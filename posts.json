@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-02T22:51:48+00:00",
+  "updated": "2026-12-03T10:19:23+00:00",
   "posts": [
+    {
+      "id": "b5c5834b",
+      "image": "img/b5c5834b.png",
+      "image_sha": "5c0281a42877c6f2c5b004a31beb67ad78e718eb",
+      "url": "https://www.radiodos.com.ar/218054-jp-valdes-presenta-el-distrito-i-unidad-de-innovacion",
+      "title": "JP Valdés presenta el Distrito I, Unidad de Innovación",
+      "volanta": "A LAS 9",
+      "date": "2026-12-03T10:19:23+00:00"
+    },
     {
       "id": "2d8ddc18",
       "image": "img/2d8ddc18.png",
@@ -531,15 +540,6 @@
       "title": "Investigan la muerte de una joven en una comisaría",
       "volanta": "Barracas",
       "date": "2026-11-30T15:17:44+00:00"
-    },
-    {
-      "id": "a9b305dd",
-      "image": "img/a9b305dd.png",
-      "image_sha": "0a0d7c72e6f824159860843b7160295bcfc1e759",
-      "url": "https://www.radiodos.com.ar/217898-xuxa-volvera-a-la-argentina-en-2027-el-anuncio-que-revoluciono-las-redes",
-      "title": "Xuxa volverá a la Argentina en 2027: el anuncio que revolucionó las redes",
-      "volanta": "¿CUÁNDO?",
-      "date": "2026-11-30T14:44:25+00:00"
     }
   ]
 }
