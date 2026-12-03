@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:06:51+00:00",
+  "updated": "2026-12-03T22:07:27+00:00",
   "posts": [
+    {
+      "id": "6960df55",
+      "image": "img/6960df55.png",
+      "image_sha": "5a212bfafe8c4215459e745de7aa44dc64814715",
+      "url": "https://www.radiodos.com.ar/218104-el-banco-de-corrientes-presento-pharo-su-plataforma-de-innovacion-en-distrito-i",
+      "title": "El Banco de Corrientes presentó Pharo, su plataforma de innovación en Distrito I",
+      "volanta": "DESARROLLO PROVINCIAL",
+      "date": "2026-12-03T22:07:27+00:00"
+    },
     {
       "id": "cc74f44b",
       "image": "img/cc74f44b.png",
@@ -531,15 +540,6 @@
       "title": "Javier Milei presentó su libro y aseguró: \"En 30 meses hicimos más que en 100 años de historia argentina\"",
       "volanta": "ECONOMÍA",
       "date": "2026-12-01T13:13:08+00:00"
-    },
-    {
-      "id": "136ed8f3",
-      "image": "img/136ed8f3.png",
-      "image_sha": "927bc3698a81db6ca13d6f3e0e65123dad5d1540",
-      "url": "https://www.radiodos.com.ar/217938-cruz-roja-realizara-testeos-gratuitos-en-el-dia-mundial-de-respuesta-al-vih-sida",
-      "title": "Cruz Roja realizará testeos gratuitos en el Día Mundial de Respuesta al VIH/Sida",
-      "volanta": "Dirigido a toda la comunidad",
-      "date": "2026-12-01T12:54:51+00:00"
     }
   ]
 }
