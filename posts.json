@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T21:55:15+00:00",
+  "updated": "2026-12-03T22:02:39+00:00",
   "posts": [
+    {
+      "id": "263f6b9d",
+      "image": "img/263f6b9d.png",
+      "image_sha": "bf367ed5a33815b1f76ff0bd60a5954abe87faa3",
+      "url": "https://www.radiodos.com.ar/218101-detuvieron-a-un-hombre-acusado-de-abusar-de-una-joven-en-un-colectivo-de-larga-distancia",
+      "title": "Detuvieron a un hombre acusado de abusar de una joven en un colectivo de larga distancia",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-03T22:02:39+00:00"
+    },
     {
       "id": "e25c884d",
       "image": "img/e25c884d.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: la Mesa Paritaria municipal acordó aumento del 10% en haberes remunerativos con impacto en el aguinaldo",
       "volanta": "ACUERDO",
       "date": "2026-12-01T10:03:43+00:00"
-    },
-    {
-      "id": "c285ae75",
-      "image": "img/c285ae75.png",
-      "image_sha": "29208e430ea3972798ec73991374b0d9fa24dabb",
-      "url": "https://www.radiodos.com.ar/217923-corrientes-un-hombre-agredio-a-su-pareja-y-se-atrinchero-con-su-hija",
-      "title": "Corrientes: un hombre agredió a su pareja y se atrincheró con su hija",
-      "volanta": "VIOLENCIA FAMILIAR",
-      "date": "2026-11-30T22:12:27+00:00"
     }
   ]
 }
