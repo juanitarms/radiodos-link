@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:08:00+00:00",
+  "updated": "2026-12-03T22:08:32+00:00",
   "posts": [
+    {
+      "id": "cce8de23",
+      "image": "img/cce8de23.png",
+      "image_sha": "ab5dd46aae62d785ac1bb93abf50c2020e401a53",
+      "url": "https://www.radiodos.com.ar/218109-hay-lista-de-nominados-en-busca-del-regatas-de-oro",
+      "title": "Hay lista de nominados en busca del Regatas de Oro",
+      "volanta": "Institucional",
+      "date": "2026-12-03T22:08:32+00:00"
+    },
     {
       "id": "10993bca",
       "image": "img/10993bca.png",
@@ -531,15 +540,6 @@
       "title": "Repartirán de manera gratuita equipos Starlink para familias de ANSES",
       "volanta": "EN SALTA",
       "date": "2026-12-01T14:05:25+00:00"
-    },
-    {
-      "id": "7e05c582",
-      "image": "img/7e05c582.png",
-      "image_sha": "41647b608d62ec622d12edde2cbc067aa890a805",
-      "url": "https://www.radiodos.com.ar/217951-anses-el-gobierno-oficializo-la-suba-en-diciembre-del-217-en-jubilaciones-y-asignaciones-no-contributivas",
-      "title": "ANSES: el Gobierno oficializó la suba en diciembre del 2,17% en jubilaciones y asignaciones no contributivas",
-      "volanta": "BUENA NOTICIA",
-      "date": "2026-12-01T13:38:44+00:00"
     }
   ]
 }
