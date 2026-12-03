@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T17:37:00+00:00",
+  "updated": "2026-12-03T17:37:32+00:00",
   "posts": [
+    {
+      "id": "b27b9764",
+      "image": "img/b27b9764.png",
+      "image_sha": "150a44c3403f4acd16fd3ed3dc9d141948cfab3a",
+      "url": "https://www.radiodos.com.ar/218090-preocupacion-por-amaia-montero-sufrio-un-principio-de-neumonia-y-se-recupera-en-su-casa",
+      "title": "Preocupación por Amaia Montero: sufrió un principio de neumonía y se recupera en su casa",
+      "volanta": "A CUIDARSE",
+      "date": "2026-12-03T17:37:32+00:00"
+    },
     {
       "id": "649d3ae9",
       "image": "img/649d3ae9.png",
@@ -531,15 +540,6 @@
       "title": "Caso Loan: prorrogan por tres meses la prisión preventiva de los siete acusados",
       "volanta": "CORRIENTES",
       "date": "2026-11-30T22:09:27+00:00"
-    },
-    {
-      "id": "f787ccca",
-      "image": "img/f787ccca.png",
-      "image_sha": "70d7ff2954e1ab351160990411815948a1874bbc",
-      "url": "https://www.radiodos.com.ar/217920-aguinaldo-para-jubilados-anses-confirmo-el-calendario-de-pagos-de-diciembre",
-      "title": "Aguinaldo para jubilados: ANSES confirmó el calendario de pagos de diciembre",
-      "volanta": "cronograma",
-      "date": "2026-11-30T22:08:48+00:00"
     }
   ]
 }
