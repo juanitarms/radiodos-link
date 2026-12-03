@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T10:19:23+00:00",
+  "updated": "2026-12-03T10:34:07+00:00",
   "posts": [
+    {
+      "id": "0c98032c",
+      "image": "img/0c98032c.png",
+      "image_sha": "f59d0193bb54aaaaa2b09e33d7b203e68b764460",
+      "url": "https://www.radiodos.com.ar/218057-juicio-por-loan-este-jueves-declara-la-policia-que-alojo-a-laudelina-tras-su-declaracion-por-el-accidente",
+      "title": "Juicio por Loan: este jueves declara la policía que alojó a Laudelina tras su declaración por el accidente",
+      "volanta": "EN CORRIENTES",
+      "date": "2026-12-03T10:34:07+00:00"
+    },
     {
       "id": "b5c5834b",
       "image": "img/b5c5834b.png",
@@ -531,15 +540,6 @@
       "title": "Nació un guacamayo de Spix, especie al borde de la extinción",
       "volanta": "Brasil",
       "date": "2026-11-30T16:31:20+00:00"
-    },
-    {
-      "id": "9094c9d3",
-      "image": "img/9094c9d3.png",
-      "image_sha": "63257045373de7aaf5801925f801ba33bf20d400",
-      "url": "https://www.radiodos.com.ar/217903-investigan-la-muerte-de-una-joven-en-una-comisaria",
-      "title": "Investigan la muerte de una joven en una comisaría",
-      "volanta": "Barracas",
-      "date": "2026-11-30T15:17:44+00:00"
     }
   ]
 }
