@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T14:33:47+00:00",
+  "updated": "2026-12-03T14:59:10+00:00",
   "posts": [
+    {
+      "id": "35adcbb2",
+      "image": "img/35adcbb2.png",
+      "image_sha": "df2b1fcdf99a492724ee89147f13475f5145c9b7",
+      "url": "https://www.radiodos.com.ar/218072-aguas-de-corrientes-ejecuta-una-obra-para-optimizar-el-servicio-de-agua-potable-en-el-barrio-esperanza",
+      "title": "Aguas de Corrientes ejecuta una obra para optimizar el servicio de agua potable en el Barrio Esperanza",
+      "volanta": "MEJORAS",
+      "date": "2026-12-03T14:59:10+00:00"
+    },
     {
       "id": "30403012",
       "image": "img/30403012.png",
@@ -531,15 +540,6 @@
       "title": "Cómo sumarse al Servicio Penitenciario: requisitos y dónde inscribirse",
       "volanta": "convocatoria abierta",
       "date": "2026-11-30T21:01:42+00:00"
-    },
-    {
-      "id": "04eb4e41",
-      "image": "img/04eb4e41.png",
-      "image_sha": "fa1db3c157100c033ccfc7eacb6a5b042368ada6",
-      "url": "https://www.radiodos.com.ar/217915-el-gobierno-nacional-anuncio-descuentos-en-las-tarifas-de-luz",
-      "title": "El Gobierno nacional anunció descuentos en las tarifas de luz",
-      "volanta": "ALIVIO PARA EL BOLSILLO",
-      "date": "2026-11-30T21:01:02+00:00"
     }
   ]
 }
