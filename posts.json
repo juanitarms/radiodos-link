@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:06:10+00:00",
+  "updated": "2026-12-03T22:06:51+00:00",
   "posts": [
+    {
+      "id": "cc74f44b",
+      "image": "img/cc74f44b.png",
+      "image_sha": "b6281f7d17122024d6ebd36bd88a48abf885ad58",
+      "url": "https://www.radiodos.com.ar/218103-las-guardias-en-los-centros-de-salud-funcionaran-normalmente-en-corrientes",
+      "title": "Las guardias en los centros de salud funcionarán normalmente en Corrientes",
+      "volanta": "SALUD PÚBLICA",
+      "date": "2026-12-03T22:06:51+00:00"
+    },
     {
       "id": "4cac39ae",
       "image": "img/4cac39ae.png",
@@ -531,15 +540,6 @@
       "title": "Cruz Roja realizará testeos gratuitos en el Día Mundial de Respuesta al VIH/Sida",
       "volanta": "Dirigido a toda la comunidad",
       "date": "2026-12-01T12:54:51+00:00"
-    },
-    {
-      "id": "196c9368",
-      "image": "img/196c9368.png",
-      "image_sha": "778e31ceca3cf88c497166646759d5faeb38ff63",
-      "url": "https://www.radiodos.com.ar/217931-violento-asalto-en-goya-sorprendieron-a-un-joven-mientras-dormia-y-le-exigieron-dolares",
-      "title": "Violento asalto en Goya: sorprendieron a un joven mientras dormía y le exigieron dólares",
-      "volanta": "INVESTIGACIÓN",
-      "date": "2026-12-01T11:53:44+00:00"
     }
   ]
 }
