@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T18:34:01+00:00",
+  "updated": "2026-12-03T21:55:15+00:00",
   "posts": [
+    {
+      "id": "e25c884d",
+      "image": "img/e25c884d.png",
+      "image_sha": "49875cd6fc91404b3cdc80bf9eab2fbfa80ae6df",
+      "url": "https://www.radiodos.com.ar/218102-el-miercoles-9-de-diciembre-iniciara-el-pago-del-plus-municipal-en-capital",
+      "title": "El miércoles 9 de diciembre iniciará el pago del plus municipal en Capital",
+      "volanta": "DE INTERÉS",
+      "date": "2026-12-03T21:55:15+00:00"
+    },
     {
       "id": "fc0aa9de",
       "image": "img/fc0aa9de.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: un hombre agredió a su pareja y se atrincheró con su hija",
       "volanta": "VIOLENCIA FAMILIAR",
       "date": "2026-11-30T22:12:27+00:00"
-    },
-    {
-      "id": "0c11a712",
-      "image": "img/0c11a712.png",
-      "image_sha": "0c054ed61f965ec27d6aea2bdddc4fff1302d315",
-      "url": "https://www.radiodos.com.ar/217924-corrientes-registro-42-c-de-sensacion-termica-en-plena-primavera",
-      "title": "Corrientes registró 42 °C de sensación térmica en plena primavera",
-      "volanta": "CALOR EXTREMO",
-      "date": "2026-11-30T22:11:53+00:00"
     }
   ]
 }
