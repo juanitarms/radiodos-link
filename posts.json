@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T22:04:25+00:00",
+  "updated": "2026-12-03T22:04:57+00:00",
   "posts": [
+    {
+      "id": "a792b601",
+      "image": "img/a792b601.png",
+      "image_sha": "139eed622525558ca8ba6800d4daef6e1062abdb",
+      "url": "https://www.radiodos.com.ar/218099-la-cgt-confirmo-un-paro-para-el-21-de-diciembre-como-sera-y-por-cuantas-horas",
+      "title": "La CGT confirmó un paro para el 21 de diciembre: cómo será y por cuántas horas",
+      "volanta": "medida de fuerza",
+      "date": "2026-12-03T22:04:57+00:00"
+    },
     {
       "id": "9c865248",
       "image": "img/9c865248.png",
@@ -531,15 +540,6 @@
       "title": "Prisión preventiva a seis acusados de contrabando que tenían pick up robadas",
       "volanta": "INVESTIGACIÓN",
       "date": "2026-12-01T11:19:57+00:00"
-    },
-    {
-      "id": "6307e4bf",
-      "image": "img/6307e4bf.png",
-      "image_sha": "a3e2c5af0b4d56a5305f46dadc0c9ece62ca12e8",
-      "url": "https://www.radiodos.com.ar/217930-el-rio-uruguay-alcanzo-los-763-metros-y-se-mantiene-el-estado-de-alerta",
-      "title": "El río Uruguay alcanzó los 7,63 metros y se mantiene el estado de alerta",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-01T10:46:20+00:00"
     }
   ]
 }
