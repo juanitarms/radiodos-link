@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-03T13:11:42+00:00",
+  "updated": "2026-12-03T13:41:21+00:00",
   "posts": [
+    {
+      "id": "bef92fb8",
+      "image": "img/bef92fb8.png",
+      "image_sha": "68858eeba1cd556c073802e1b6608c3528dcaba5",
+      "url": "https://www.radiodos.com.ar/218069-alarmante-los-niveles-de-morosidad-entre-las-empresas-se-duplicaron-en-apenas-un-ano",
+      "title": "Alarmante: los niveles de morosidad entre las empresas se duplicaron en apenas un año",
+      "volanta": "ECONOMÍA",
+      "date": "2026-12-03T13:41:21+00:00"
+    },
     {
       "id": "2190a0c9",
       "image": "img/2190a0c9.png",
@@ -531,15 +540,6 @@
       "title": "Anses: Pensión No Contributiva para Madre de 7 hijos cobrarán  más de $900 mil",
       "volanta": "INFO ÚTIL",
       "date": "2026-11-30T17:58:36+00:00"
-    },
-    {
-      "id": "ae163c32",
-      "image": "img/ae163c32.png",
-      "image_sha": "a6514b8d9bbc5c5d0cee909aec42997ba11b0477",
-      "url": "https://www.radiodos.com.ar/217906-de-la-tierra-correntina-gano-el-exitoso-primer-festival-nueva-cancion",
-      "title": "\"De la Tierra Correntina\" ganó el exitoso primer Festival Nueva Canción",
-      "volanta": "CULTURA EN LA CIUDAD",
-      "date": "2026-11-30T17:57:57+00:00"
     }
   ]
 }
