@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T14:35:35+00:00",
+  "updated": "2026-12-04T14:48:58+00:00",
   "posts": [
+    {
+      "id": "dd4a9fd2",
+      "image": "img/dd4a9fd2.png",
+      "image_sha": "d5d06a3786dfa41488846ef96b01ad7eea30cc48",
+      "url": "https://www.radiodos.com.ar/218134-internaron-de-urgencia-a-meme-bouquet-el-esposo-de-mery-del-cerro-que-tiene-y-como-esta",
+      "title": "Internaron de urgencia a Meme Bouquet, el esposo de Mery del Cerro: qué tiene y cómo está",
+      "volanta": "¿QUÉ PASÓ?",
+      "date": "2026-12-04T14:48:58+00:00"
+    },
     {
       "id": "80712763",
       "image": "img/80712763.png",
@@ -531,15 +540,6 @@
       "title": "Salió de la cárcel y ahora lo investigan por cuatro robos en una semana",
       "volanta": "INSEGURIDAD",
       "date": "2026-12-02T10:26:04+00:00"
-    },
-    {
-      "id": "f0e17157",
-      "image": "img/f0e17157.png",
-      "image_sha": "9a846e4dcd1bae4686c92592bc94672a764a3d9d",
-      "url": "https://www.radiodos.com.ar/217987-corrientes-le-robo-la-bicicleta-a-una-nena-y-quedo-grabado-por-las-camaras",
-      "title": "Corrientes: le robó la bicicleta a una nena y quedó grabado por las cámaras",
-      "volanta": "BARRIO CHIQUITA",
-      "date": "2026-12-01T23:07:15+00:00"
     }
   ]
 }
