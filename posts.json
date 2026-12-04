@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T16:26:38+00:00",
+  "updated": "2026-12-04T16:27:11+00:00",
   "posts": [
+    {
+      "id": "2553ff4c",
+      "image": "img/2553ff4c.png",
+      "image_sha": "bfffacc6f36d6b68150c6eff8c9fa4397cd069e7",
+      "url": "https://www.radiodos.com.ar/218151-secuestraron-mas-de-14-millones-de-pesos-dinero-en-moneda-extranjera-municiones-y-detuvieron-a-un-hombre",
+      "title": "Secuestraron más de 14 millones de pesos, dinero en moneda extranjera, municiones y detuvieron a un hombre",
+      "volanta": "LUCHA CONTRA EL NARCOMENUDEO",
+      "date": "2026-12-04T16:27:11+00:00"
+    },
     {
       "id": "97a28651",
       "image": "img/97a28651.png",
@@ -531,15 +540,6 @@
       "title": "Chaco: investigarán a dos adolescentes por la presunta instigación al suicidio de Denisse Agüero",
       "volanta": "CAUSA ABIERTA",
       "date": "2026-12-02T12:33:17+00:00"
-    },
-    {
-      "id": "49540fe6",
-      "image": "img/49540fe6.png",
-      "image_sha": "a9920252f6f2e98269b6a800785d02cd1566d1f5",
-      "url": "https://www.radiodos.com.ar/217999-choque-entre-una-camioneta-y-una-moto-murio-un-hombre-de-51-anos",
-      "title": "Choque entre una camioneta y una moto: murió un hombre de 51 años",
-      "volanta": "GOBERNADOR VIRASORO",
-      "date": "2026-12-02T11:54:54+00:00"
     }
   ]
 }
