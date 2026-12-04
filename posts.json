@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T11:19:19+00:00",
+  "updated": "2026-12-04T11:48:28+00:00",
   "posts": [
+    {
+      "id": "ee467ce8",
+      "image": "img/ee467ce8.png",
+      "image_sha": "00af7107b379dc1898cf31ba3f510223d22ecd04",
+      "url": "https://www.radiodos.com.ar/218119-distrito-i-corrientes-avanza-en-la-creacion-de-un-polo-de-innovacion-y-desarrollo-tecnologico",
+      "title": "Distrito I: Corrientes avanza en la creación de un polo de innovación y desarrollo tecnológico",
+      "volanta": "ECONOMÍA DEL CONOCIMIENTO",
+      "date": "2026-12-04T11:48:28+00:00"
+    },
     {
       "id": "18dac10c",
       "image": "img/18dac10c.png",
@@ -531,15 +540,6 @@
       "title": "La imagen peregrina de la Virgen de Itatí ya está en Paraguay y avanza hacia Caacupé",
       "volanta": "DEVOCIÓN",
       "date": "2026-12-01T18:32:12+00:00"
-    },
-    {
-      "id": "a13cccc3",
-      "image": "img/a13cccc3.png",
-      "image_sha": "b749f0220fc39fedfc5870f5b38cf4b196592247",
-      "url": "https://www.radiodos.com.ar/217964-caso-denisse-aguero-denuncian-meses-de-bullying-y-amenazas-de-muerte",
-      "title": "Caso Denisse Agüero: denuncian meses de bullying y amenazas de muerte",
-      "volanta": "CHACO",
-      "date": "2026-12-01T18:31:32+00:00"
     }
   ]
 }
