@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T13:43:19+00:00",
+  "updated": "2026-12-04T13:57:07+00:00",
   "posts": [
+    {
+      "id": "467e9d36",
+      "image": "img/467e9d36.png",
+      "image_sha": "5caf8cea503899dd6706cf2d33c908cd1757c88e",
+      "url": "https://www.radiodos.com.ar/218136-el-polaco-se-lesiono-y-no-podra-participar-de-parense-de-manos-iv-que-le-paso",
+      "title": "El Polaco se lesionó y no podrá participar de Párense de Manos IV: qué le pasó",
+      "volanta": "DE BAJA",
+      "date": "2026-12-04T13:57:07+00:00"
+    },
     {
       "id": "c31b9d4c",
       "image": "img/c31b9d4c.png",
@@ -531,15 +540,6 @@
       "title": "El Gobierno cerró con el BID un financiamiento por u$s6.000 millones para 2027",
       "volanta": "Anunció oficial",
       "date": "2026-12-01T22:14:11+00:00"
-    },
-    {
-      "id": "df32b5c2",
-      "image": "img/df32b5c2.png",
-      "image_sha": "a670cc12d822c024af991480d4e9d527c3837004",
-      "url": "https://www.radiodos.com.ar/217980-un-hombre-de-75-anos-fue-golpeado-con-una-cadena-y-denuncian-que-la-policia-no-le-tomo-la-denuncia",
-      "title": "Un hombre de 75 años fue golpeado con una cadena y denuncian que la Policía no le tomó la denuncia",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-01T22:13:31+00:00"
     }
   ]
 }
