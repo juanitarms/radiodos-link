@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T16:25:52+00:00",
+  "updated": "2026-12-04T16:26:38+00:00",
   "posts": [
+    {
+      "id": "97a28651",
+      "image": "img/97a28651.png",
+      "image_sha": "cff506d22bc5f1021514e7b3710da84e130fbcaf",
+      "url": "https://www.radiodos.com.ar/218150-nande-week-comercios-con-promos-de-hasta-el-50-de-descuento",
+      "title": "Ñande Week: Comercios con promos de hasta el 50% de descuento",
+      "volanta": "Hasta el domingo",
+      "date": "2026-12-04T16:26:38+00:00"
+    },
     {
       "id": "3cb57bb8",
       "image": "img/3cb57bb8.png",
@@ -531,15 +540,6 @@
       "title": "Choque entre una camioneta y una moto: murió un hombre de 51 años",
       "volanta": "GOBERNADOR VIRASORO",
       "date": "2026-12-02T11:54:54+00:00"
-    },
-    {
-      "id": "013a92c3",
-      "image": "img/013a92c3.png",
-      "image_sha": "7be61f89f815064e27f8a6b67d271f3246c987d8",
-      "url": "https://www.radiodos.com.ar/217998-extraditan-a-la-argentina-al-cuatrero-brasileno-que-ataco-a-balazos-prefecturianos-en-monte-caseros",
-      "title": "Extraditan a la Argentina al cuatrero brasileño que atacó a balazos prefecturianos en Monte Caseros",
-      "volanta": "EL ATAQUE FUE EN 2022",
-      "date": "2026-12-02T11:24:16+00:00"
     }
   ]
 }
