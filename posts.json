@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T13:57:07+00:00",
+  "updated": "2026-12-04T14:14:35+00:00",
   "posts": [
+    {
+      "id": "8ba7bd87",
+      "image": "img/8ba7bd87.png",
+      "image_sha": "bd300279ee39c9cd350653549c3f2677ac7bd300",
+      "url": "https://www.radiodos.com.ar/218137-principio-de-incendio-en-un-local-de-comidas-los-trabajadores-controlaron-el-fuego",
+      "title": "Principio de incendio en un local de comidas: los trabajadores controlaron el fuego",
+      "volanta": "ESTA MAÑANA",
+      "date": "2026-12-04T14:14:35+00:00"
+    },
     {
       "id": "467e9d36",
       "image": "img/467e9d36.png",
@@ -531,15 +540,6 @@
       "title": "Copa Davis 2027: Argentina conoce a su rival para los Qualifiers",
       "volanta": "Debut de local",
       "date": "2026-12-01T22:14:50+00:00"
-    },
-    {
-      "id": "2f511223",
-      "image": "img/2f511223.png",
-      "image_sha": "d4d7bf3e2f0abc04090b002e4adbfd40afe792cd",
-      "url": "https://www.radiodos.com.ar/217981-el-gobierno-cerro-con-el-bid-un-financiamiento-por-us6000-millones-para-2027",
-      "title": "El Gobierno cerró con el BID un financiamiento por u$s6.000 millones para 2027",
-      "volanta": "Anunció oficial",
-      "date": "2026-12-01T22:14:11+00:00"
     }
   ]
 }
