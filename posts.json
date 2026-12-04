@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T10:29:05+00:00",
+  "updated": "2026-12-04T10:38:26+00:00",
   "posts": [
+    {
+      "id": "cd5b7c08",
+      "image": "img/cd5b7c08.png",
+      "image_sha": "db702d21649b77ace9f440fed097ca42c8a62c84",
+      "url": "https://www.radiodos.com.ar/218113-corrientes-una-mujer-le-dio-trabajo-a-un-hombre-que-termino-robandole",
+      "title": "Corrientes: una mujer le dio trabajo a un hombre que terminó robándole",
+      "volanta": "SINVERGUENZA",
+      "date": "2026-12-04T10:38:26+00:00"
+    },
     {
       "id": "5aa0a6e6",
       "image": "img/5aa0a6e6.png",
@@ -531,15 +540,6 @@
       "title": "Violento robo en un kiosco: asaltaron a tres clientes, quisieron llevarse una camioneta y la balearon",
       "volanta": "Almirante Brown",
       "date": "2026-12-01T16:59:20+00:00"
-    },
-    {
-      "id": "4dab2983",
-      "image": "img/4dab2983.png",
-      "image_sha": "fbb9d976c3f23cbba62aca4a0a71c40e7adf8422",
-      "url": "https://www.radiodos.com.ar/217969-audiencia-publica-por-la-ordenanza-tarifaria-2027",
-      "title": "Audiencia Pública por la ordenanza Tarifaria 2027",
-      "volanta": "CONCEJO",
-      "date": "2026-12-01T16:58:38+00:00"
     }
   ]
 }
