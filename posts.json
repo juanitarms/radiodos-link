@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T01:50:26+00:00",
+  "updated": "2026-12-04T10:29:05+00:00",
   "posts": [
+    {
+      "id": "5aa0a6e6",
+      "image": "img/5aa0a6e6.png",
+      "image_sha": "d3439b07e236eb83fcd11eb0a453126d76c28175",
+      "url": "https://www.radiodos.com.ar/218114-cumplio-condena-por-un-asesinato-y-ahora-cayo-trasladando-cocaina-en-ruta-de-corrientes",
+      "title": "Cumplió condena por un asesinato, y ahora cayó trasladando cocaína en ruta de Corrientes",
+      "volanta": "PARA REVENDER",
+      "date": "2026-12-04T10:29:05+00:00"
+    },
     {
       "id": "6464db5d",
       "image": "img/6464db5d.png",
@@ -531,15 +540,6 @@
       "title": "Audiencia Pública por la ordenanza Tarifaria 2027",
       "volanta": "CONCEJO",
       "date": "2026-12-01T16:58:38+00:00"
-    },
-    {
-      "id": "f73cde33",
-      "image": "img/f73cde33.png",
-      "image_sha": "e940814ef67d52c45e69a728c6774d2b7a5d5d52",
-      "url": "https://www.radiodos.com.ar/217961-plus-unificado-el-jueves-inicia-el-pago-a-la-administracion-publica",
-      "title": "Plus Unificado: El jueves inicia el pago a la administración pública",
-      "volanta": "POLÍTICA SALARIAL",
-      "date": "2026-12-01T14:57:45+00:00"
     }
   ]
 }
