@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T16:27:11+00:00",
+  "updated": "2026-12-04T17:38:48+00:00",
   "posts": [
+    {
+      "id": "5edfb8c6",
+      "image": "img/5edfb8c6.png",
+      "image_sha": "4e7079a17747c5d22929482eed9aff95432efc23",
+      "url": "https://www.radiodos.com.ar/218148-corrientes-un-nino-de-11-anos-espera-la-oportunidad-de-crecer-en-familia",
+      "title": "Corrientes: un niño de 11 años espera la oportunidad de crecer en familia",
+      "volanta": "CONVOCATORIA PÚBLICA",
+      "date": "2026-12-04T17:38:48+00:00"
+    },
     {
       "id": "2553ff4c",
       "image": "img/2553ff4c.png",
@@ -531,15 +540,6 @@
       "title": "Boca va por la Copa Argentina y puede clasificarse a otras dos finales: cómo sería el camino",
       "volanta": "RACHA GANADORA",
       "date": "2026-12-02T12:50:16+00:00"
-    },
-    {
-      "id": "ccd3a005",
-      "image": "img/ccd3a005.png",
-      "image_sha": "36bddf6786d5b38cd1fd53539fda9e377b15bd0a",
-      "url": "https://www.radiodos.com.ar/218019-chaco-investigaran-a-dos-adolescentes-por-la-presunta-instigacion-al-suicidio-de-denisse-aguero",
-      "title": "Chaco: investigarán a dos adolescentes por la presunta instigación al suicidio de Denisse Agüero",
-      "volanta": "CAUSA ABIERTA",
-      "date": "2026-12-02T12:33:17+00:00"
     }
   ]
 }
