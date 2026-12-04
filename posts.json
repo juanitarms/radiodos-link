@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T11:48:28+00:00",
+  "updated": "2026-12-04T12:24:56+00:00",
   "posts": [
+    {
+      "id": "5e880866",
+      "image": "img/5e880866.png",
+      "image_sha": "df3fc47c8a72198ad8ab3efd9398e37bbb12cf1e",
+      "url": "https://www.radiodos.com.ar/218117-orresta-estamos-en-busca-de-encontrar-nuestra-regularidad",
+      "title": "Orresta: \"Estamos en busca de encontrar nuestra regularidad\"",
+      "volanta": "Liga Nacional de Básquet",
+      "date": "2026-12-04T12:24:56+00:00"
+    },
     {
       "id": "ee467ce8",
       "image": "img/ee467ce8.png",
@@ -531,15 +540,6 @@
       "title": "Malvinas: Chile le respondió a Argentina y negó una violación del espacio aéreo",
       "volanta": "DEFENSA",
       "date": "2026-12-01T20:33:28+00:00"
-    },
-    {
-      "id": "12c8658e",
-      "image": "img/12c8658e.png",
-      "image_sha": "e9ec34be07e8ef9ba899c78d7e2731be33f9baca",
-      "url": "https://www.radiodos.com.ar/217965-la-imagen-peregrina-de-la-virgen-de-itati-ya-esta-en-paraguay-y-avanza-hacia-caacupe",
-      "title": "La imagen peregrina de la Virgen de Itatí ya está en Paraguay y avanza hacia Caacupé",
-      "volanta": "DEVOCIÓN",
-      "date": "2026-12-01T18:32:12+00:00"
     }
   ]
 }
