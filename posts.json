@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T22:36:48+00:00",
+  "updated": "2026-12-04T22:37:59+00:00",
   "posts": [
+    {
+      "id": "3c346419",
+      "image": "img/3c346419.png",
+      "image_sha": "1047b783151085636be8f9aa64bc7624a2b93b8a",
+      "url": "https://www.radiodos.com.ar/218159-el-particular-retrato-de-ander-herrera-sobre-riquelme-como-presidente-de-boca-es-un-futbolista-mas",
+      "title": "El particular retrato de Ander Herrera sobre Riquelme como presidente de Boca: \"Es un futbolista más\"",
+      "volanta": "A seis meses de su salida",
+      "date": "2026-12-04T22:37:59+00:00"
+    },
     {
       "id": "2cf4602a",
       "image": "img/2cf4602a.png",
@@ -531,15 +540,6 @@
       "title": "Así funcionarán los servicios municipales para el 7 y 8 de diciembre",
       "volanta": "CORRIENTES",
       "date": "2026-12-02T20:52:48+00:00"
-    },
-    {
-      "id": "0f4ae4d7",
-      "image": "img/0f4ae4d7.png",
-      "image_sha": "bbf3745a8064c328c986a0d5430be7d4b6a3ea3b",
-      "url": "https://www.radiodos.com.ar/218043-martin-menem-fue-reelecto-como-titular-de-la-camara-de-diputados",
-      "title": "Martín Menem fue reelecto como titular de la Cámara de Diputados",
-      "volanta": "por cuarta vez",
-      "date": "2026-12-02T20:51:38+00:00"
     }
   ]
 }
