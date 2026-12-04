@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T12:35:41+00:00",
+  "updated": "2026-12-04T13:10:02+00:00",
   "posts": [
+    {
+      "id": "4e1a6f10",
+      "image": "img/4e1a6f10.png",
+      "image_sha": "70b12d9247447e102acf06807b05cab3d11fcced",
+      "url": "https://www.radiodos.com.ar/218130-canasta-navidena-mas-cara-productos-tipicos-subieron-hasta-55-en-un-ano",
+      "title": "Canasta navideña más cara: productos típicos subieron hasta 55% en un año",
+      "volanta": "CONSUMO",
+      "date": "2026-12-04T13:10:02+00:00"
+    },
     {
       "id": "5602b1e1",
       "image": "img/5602b1e1.png",
@@ -531,15 +540,6 @@
       "title": "\"Primero está el club, hoy Racing es lo más importante y los necesita todos más unidos que nunca\"",
       "volanta": "Gustavo Costas. Personalidad destacada del deporte porteño",
       "date": "2026-12-01T20:35:34+00:00"
-    },
-    {
-      "id": "21f9e830",
-      "image": "img/21f9e830.png",
-      "image_sha": "314d41e7e22e1aaddfa5372037646afc8c59beb4",
-      "url": "https://www.radiodos.com.ar/217978-internet-en-casa-como-conectar-trabajo-entretenimiento-y-vida-familiar-en-simultaneo",
-      "title": "Internet en casa: cómo conectar trabajo, entretenimiento y vida familiar en simultáneo",
-      "volanta": "Tecnología",
-      "date": "2026-12-01T20:34:12+00:00"
     }
   ]
 }
