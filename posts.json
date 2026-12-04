@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T17:38:48+00:00",
+  "updated": "2026-12-04T20:35:26+00:00",
   "posts": [
+    {
+      "id": "0da15ca7",
+      "image": "img/0da15ca7.png",
+      "image_sha": "11c4d5fd9f06aa95a79ff1b27882d2bda38f39e3",
+      "url": "https://www.radiodos.com.ar/218154-la-sole-lanza-la-version-de-estudio-de-alma-misionera-con-un-fin-solidario",
+      "title": "La Sole lanza la versión de estudio de \"Alma Misionera\" con un fin solidario",
+      "volanta": "Ayuda a afectados de las inundaciones",
+      "date": "2026-12-04T20:35:26+00:00"
+    },
     {
       "id": "5edfb8c6",
       "image": "img/5edfb8c6.png",
@@ -531,15 +540,6 @@
       "title": "Fentanilo contaminado: la Cámara Federal confirmó procesamiento de 13 imputados por la muerte de 20 pacientes",
       "volanta": "INVESTIGACIÓN",
       "date": "2026-12-02T13:11:56+00:00"
-    },
-    {
-      "id": "0c2a2915",
-      "image": "img/0c2a2915.png",
-      "image_sha": "ceb02756fb6200f46192bded154e84f3fe1f27eb",
-      "url": "https://www.radiodos.com.ar/218013-boca-va-por-la-copa-argentina-y-puede-clasificarse-a-otras-dos-finales-como-seria-el-camino",
-      "title": "Boca va por la Copa Argentina y puede clasificarse a otras dos finales: cómo sería el camino",
-      "volanta": "RACHA GANADORA",
-      "date": "2026-12-02T12:50:16+00:00"
     }
   ]
 }
