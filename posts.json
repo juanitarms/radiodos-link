@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T10:38:26+00:00",
+  "updated": "2026-12-04T11:03:50+00:00",
   "posts": [
+    {
+      "id": "61dbc652",
+      "image": "img/61dbc652.png",
+      "image_sha": "7085f21c99140663d48e4f0f6df13ca9b984e3b0",
+      "url": "https://www.radiodos.com.ar/218118-prefectura-en-misiones-secuestraron-mas-de-dos-toneladas-de-droga",
+      "title": "Prefectura en Misiones: Secuestraron más de dos toneladas de droga",
+      "volanta": "Impresionante operativo",
+      "date": "2026-12-04T11:03:50+00:00"
+    },
     {
       "id": "cd5b7c08",
       "image": "img/cd5b7c08.png",
@@ -531,15 +540,6 @@
       "title": "Quedó inaugurado el Período Extraordinario de Sesiones Legislativas 2026",
       "volanta": "EN ASAMBLEA LEGISLATIVA",
       "date": "2026-12-01T16:59:54+00:00"
-    },
-    {
-      "id": "b3d2ebe2",
-      "image": "img/b3d2ebe2.png",
-      "image_sha": "05d12e17ba079c917e41672bffb644a312f94d6e",
-      "url": "https://www.radiodos.com.ar/217968-violento-robo-en-un-kiosco-asaltaron-a-tres-clientes-quisieron-llevarse-una-camioneta-y-la-balearon",
-      "title": "Violento robo en un kiosco: asaltaron a tres clientes, quisieron llevarse una camioneta y la balearon",
-      "volanta": "Almirante Brown",
-      "date": "2026-12-01T16:59:20+00:00"
     }
   ]
 }
