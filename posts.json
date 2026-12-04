@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T20:53:34+00:00",
+  "updated": "2026-12-04T21:43:34+00:00",
   "posts": [
+    {
+      "id": "afcef885",
+      "image": "img/afcef885.png",
+      "image_sha": "85ae38507e154b3440deee2dd3c3f3e30be602f9",
+      "url": "https://www.radiodos.com.ar/218157-el-intendente-polich-superviso-el-avance-de-una-importante-obra-pluvial-para-mejorar-el-escurrimiento-en-un-barrio-de-corrientes",
+      "title": "El intendente Polich supervisó el avance de una importante obra pluvial para mejorar el escurrimiento en un barrio de Corrientes",
+      "volanta": "OBRA PÚBLICA",
+      "date": "2026-12-04T21:43:34+00:00"
+    },
     {
       "id": "e91509d0",
       "image": "img/e91509d0.png",
@@ -531,15 +540,6 @@
       "title": "De qué murió Michael Caine, la leyenda del cine británico",
       "volanta": "LUTO EN EL ARTE",
       "date": "2026-12-02T14:18:35+00:00"
-    },
-    {
-      "id": "2d929ec7",
-      "image": "img/2d929ec7.png",
-      "image_sha": "0de537318150b4133bec580a03520d601e05873e",
-      "url": "https://www.radiodos.com.ar/218025-70-anos-de-inta-corrientes-se-avanza-en-tranformar-conocimiento-en-herramientas-para-la-produccion",
-      "title": "70 años de INTA:  Corrientes se avanza en tranformar conocimiento en herramientas para la producción",
-      "volanta": "PRODUCCIÓN",
-      "date": "2026-12-02T13:43:16+00:00"
     }
   ]
 }
