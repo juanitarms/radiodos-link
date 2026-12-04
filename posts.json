@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T15:09:50+00:00",
+  "updated": "2026-12-04T16:25:52+00:00",
   "posts": [
+    {
+      "id": "3cb57bb8",
+      "image": "img/3cb57bb8.png",
+      "image_sha": "d97574da096bcaac456fd31a1d596e22a886230c",
+      "url": "https://www.radiodos.com.ar/218152-recuperaron-una-yegua-denunciada-como-robada-y-detuvieron-a-un-hombre",
+      "title": "Recuperaron una yegua denunciada como robada y detuvieron a un hombre",
+      "volanta": "SEGURIDAD RURAL Y ECOLÓGICA",
+      "date": "2026-12-04T16:25:52+00:00"
+    },
     {
       "id": "245170ce",
       "image": "img/245170ce.png",
@@ -531,15 +540,6 @@
       "title": "Extraditan a la Argentina al cuatrero brasileño que atacó a balazos prefecturianos en Monte Caseros",
       "volanta": "EL ATAQUE FUE EN 2022",
       "date": "2026-12-02T11:24:16+00:00"
-    },
-    {
-      "id": "2d01fff5",
-      "image": "img/2d01fff5.png",
-      "image_sha": "0efdbbccf7099b720dfab3faa4b238f65cddc54f",
-      "url": "https://www.radiodos.com.ar/217997-corrientes-sustrajo-un-bolso-cargado-con-casi-dos-millones-de-pesos-de-una-camioneta",
-      "title": "Corrientes: sustrajo un bolso cargado con casi dos millones de pesos de una camioneta",
-      "volanta": "MORENO AL 700",
-      "date": "2026-12-02T10:55:24+00:00"
     }
   ]
 }
