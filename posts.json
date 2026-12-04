@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T20:35:26+00:00",
+  "updated": "2026-12-04T20:53:34+00:00",
   "posts": [
+    {
+      "id": "e91509d0",
+      "image": "img/e91509d0.png",
+      "image_sha": "8fd01d50dd7c431ee41b60fe0f0d8e5c3869ed45",
+      "url": "https://www.radiodos.com.ar/218155-vacaciones-en-brasil-pagar-directamente-con-pesos-a-traves-de-pix-puede-resultar-mas-caro",
+      "title": "Vacaciones en Brasil: pagar directamente con pesos a través de Pix puede resultar más caro",
+      "volanta": "INFORME",
+      "date": "2026-12-04T20:53:34+00:00"
+    },
     {
       "id": "0da15ca7",
       "image": "img/0da15ca7.png",
@@ -531,15 +540,6 @@
       "title": "70 años de INTA:  Corrientes se avanza en tranformar conocimiento en herramientas para la producción",
       "volanta": "PRODUCCIÓN",
       "date": "2026-12-02T13:43:16+00:00"
-    },
-    {
-      "id": "2ee26a4f",
-      "image": "img/2ee26a4f.png",
-      "image_sha": "d8f17fcd5b879c107c46086201288f4aaa78a7e6",
-      "url": "https://www.radiodos.com.ar/218027-fentanilo-contaminado-la-camara-federal-confirmo-procesamiento-de-13-imputados-por-la-muerte-de-20-pacientes",
-      "title": "Fentanilo contaminado: la Cámara Federal confirmó procesamiento de 13 imputados por la muerte de 20 pacientes",
-      "volanta": "INVESTIGACIÓN",
-      "date": "2026-12-02T13:11:56+00:00"
     }
   ]
 }
