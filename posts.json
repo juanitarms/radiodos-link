@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-04T22:38:34+00:00",
+  "updated": "2026-12-04T22:50:04+00:00",
   "posts": [
+    {
+      "id": "5c4693b6",
+      "image": "img/5c4693b6.png",
+      "image_sha": "e52815369c618d7f3e51f0356002780ab8674d31",
+      "url": "https://www.radiodos.com.ar/218162-avanza-una-importante-obra-pluvial-para-mejorar-el-escurrimiento-en-el-barrio-irupe",
+      "title": "Avanza una importante obra pluvial para mejorar el escurrimiento en el barrio Irupé",
+      "volanta": "OBRA PÚBLICA",
+      "date": "2026-12-04T22:50:04+00:00"
+    },
     {
       "id": "a0f9e930",
       "image": "img/a0f9e930.png",
@@ -531,15 +540,6 @@
       "title": "Le robó el celular a un operario de la DPEC mientras realizaba tareas en un barrio de Corrientes",
       "volanta": "COMISARIA OCTAVA",
       "date": "2026-12-02T21:03:19+00:00"
-    },
-    {
-      "id": "7e3e0982",
-      "image": "img/7e3e0982.png",
-      "image_sha": "fbcc56e961bb68e0587fb6a26282fa5a3a9cef58",
-      "url": "https://www.radiodos.com.ar/218044-corrientes-liberaron-a-los-dos-motochorros-que-habian-atacado-violentamente-contra-mujeres",
-      "title": "Corrientes: liberaron a los dos motochorros que habían atacado violentamente contra mujeres",
-      "volanta": "SIN JUSTICIA",
-      "date": "2026-12-02T20:53:19+00:00"
     }
   ]
 }
