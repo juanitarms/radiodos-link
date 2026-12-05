@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T13:34:17+00:00",
+  "updated": "2026-12-05T14:12:08+00:00",
   "posts": [
+    {
+      "id": "09f12120",
+      "image": "img/09f12120.png",
+      "image_sha": "cdbae1ee667ae949612c5126570f630d0d41b2f0",
+      "url": "https://www.radiodos.com.ar/218167-forestadora-tapebicua-pidio-su-propia-quiebra-al-reconocer-millonaria-deuda",
+      "title": "Forestadora Tapebicuá pidió su propia quiebra al reconocer millonaria deuda",
+      "volanta": "CRISIS",
+      "date": "2026-12-05T14:12:08+00:00"
+    },
     {
       "id": "013c9efa",
       "image": "img/013c9efa.png",
@@ -531,15 +540,6 @@
       "title": "Provincia entregó insumos clave para fortalecer la producción apícola",
       "volanta": "RESPALDO A LAS ECONOMÍAS REGIONALES",
       "date": "2026-12-02T22:50:37+00:00"
-    },
-    {
-      "id": "aa047d20",
-      "image": "img/aa047d20.png",
-      "image_sha": "90bc568dd7a25e9f6c667dcc4b404781abdc5c40",
-      "url": "https://www.radiodos.com.ar/218046-el-intendente-polich-recorrio-una-obra-clave-para-mejorar-el-drenaje-en-el-barrio-laguna-soto",
-      "title": "El intendente Polich recorrió una obra clave para mejorar el drenaje en el barrio Laguna Soto",
-      "volanta": "MEJOR ESCURRIMIENTO",
-      "date": "2026-12-02T21:03:52+00:00"
     }
   ]
 }
