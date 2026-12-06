@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T13:54:48+00:00",
+  "updated": "2026-12-06T14:55:27+00:00",
   "posts": [
+    {
+      "id": "a2d40262",
+      "image": "img/a2d40262.png",
+      "image_sha": "39ad5443be4b9cbf15179a90dfe1f2824f9fc99d",
+      "url": "https://www.radiodos.com.ar/218201-river-e-independiente-definen-al-primer-finalista-del-torneo-clausura",
+      "title": "River e Independiente definen al primer finalista del Torneo Clausura",
+      "volanta": "FÚTBOL",
+      "date": "2026-12-06T14:55:27+00:00"
+    },
     {
       "id": "7a91344e",
       "image": "img/7a91344e.png",
@@ -531,15 +540,6 @@
       "title": "Juicio por Loan: este jueves declara la policía que alojó a Laudelina tras su declaración por el accidente",
       "volanta": "EN CORRIENTES",
       "date": "2026-12-03T10:34:07+00:00"
-    },
-    {
-      "id": "b5c5834b",
-      "image": "img/b5c5834b.png",
-      "image_sha": "5c0281a42877c6f2c5b004a31beb67ad78e718eb",
-      "url": "https://www.radiodos.com.ar/218054-jp-valdes-presenta-el-distrito-i-unidad-de-innovacion",
-      "title": "JP Valdés presenta el Distrito I, Unidad de Innovación",
-      "volanta": "A LAS 9",
-      "date": "2026-12-03T10:19:23+00:00"
     }
   ]
 }
