@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-05T14:12:08+00:00",
+  "updated": "2026-12-06T13:08:45+00:00",
   "posts": [
+    {
+      "id": "053737bf",
+      "image": "img/053737bf.png",
+      "image_sha": "40b94811b1af40c8aacb71c435c5d367ae74a585",
+      "url": "https://www.radiodos.com.ar/218198-abcc-regatas-se-quedo-con-un-triunfazo-y-pego-primero-en-la-final-del-oficial",
+      "title": "ABCC: Regatas se quedó con un triunfazo  y pegó primero en la final del Oficial",
+      "volanta": "Fue 81 a 79",
+      "date": "2026-12-06T13:08:45+00:00"
+    },
     {
       "id": "09f12120",
       "image": "img/09f12120.png",
@@ -531,15 +540,6 @@
       "title": "Unne: docentes y compañeros contuvieron a una estudiante en crisis",
       "volanta": "CHACO",
       "date": "2026-12-02T22:51:18+00:00"
-    },
-    {
-      "id": "2a22235b",
-      "image": "img/2a22235b.png",
-      "image_sha": "9dfcb60e16b1cf2b83b960e16b2974cf521f7d6f",
-      "url": "https://www.radiodos.com.ar/218048-provincia-entrego-insumos-clave-para-fortalecer-la-produccion-apicola",
-      "title": "Provincia entregó insumos clave para fortalecer la producción apícola",
-      "volanta": "RESPALDO A LAS ECONOMÍAS REGIONALES",
-      "date": "2026-12-02T22:50:37+00:00"
     }
   ]
 }
