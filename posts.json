@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T13:42:44+00:00",
+  "updated": "2026-12-06T13:54:48+00:00",
   "posts": [
+    {
+      "id": "7a91344e",
+      "image": "img/7a91344e.png",
+      "image_sha": "cab43a1d200677cacfa1bc8fca905d03b5599764",
+      "url": "https://www.radiodos.com.ar/218199-super-nino-especialistas-alertan-ante-el-riesgo-de-la-propagacion-del-dengue",
+      "title": "Súper Niño: especialistas alertan ante el riesgo de la propagación del dengue",
+      "volanta": "SALUD",
+      "date": "2026-12-06T13:54:48+00:00"
+    },
     {
       "id": "2fbe4960",
       "image": "img/2fbe4960.png",
@@ -531,15 +540,6 @@
       "title": "JP Valdés presenta el Distrito I, Unidad de Innovación",
       "volanta": "A LAS 9",
       "date": "2026-12-03T10:19:23+00:00"
-    },
-    {
-      "id": "2d8ddc18",
-      "image": "img/2d8ddc18.png",
-      "image_sha": "fa586b8157f158a637503a6be518980afa0fe760",
-      "url": "https://www.radiodos.com.ar/218050-megatone-cerro-11-sucursales-y-busca-pagar-indemnizaciones-en-cuotas",
-      "title": "Megatone cerró 11 sucursales y busca pagar indemnizaciones en cuotas",
-      "volanta": "crisis",
-      "date": "2026-12-02T22:51:48+00:00"
     }
   ]
 }
