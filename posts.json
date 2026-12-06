@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T13:08:45+00:00",
+  "updated": "2026-12-06T13:42:44+00:00",
   "posts": [
+    {
+      "id": "2fbe4960",
+      "image": "img/2fbe4960.png",
+      "image_sha": "bdc626b9052248f332371233abe74f5fc3e464ab",
+      "url": "https://www.radiodos.com.ar/218200-murio-un-cabo-primero-de-la-policia-de-corrientes-en-un-siniestro-vial",
+      "title": "Murió un cabo primero de la Policía de Corrientes en un siniestro vial",
+      "volanta": "TRAGEDIA EN RUTA 5",
+      "date": "2026-12-06T13:42:44+00:00"
+    },
     {
       "id": "053737bf",
       "image": "img/053737bf.png",
@@ -531,15 +540,6 @@
       "title": "Megatone cerró 11 sucursales y busca pagar indemnizaciones en cuotas",
       "volanta": "crisis",
       "date": "2026-12-02T22:51:48+00:00"
-    },
-    {
-      "id": "014ebab7",
-      "image": "img/014ebab7.png",
-      "image_sha": "8916d9937ee3bfbef32b304b65181d59b9e3221b",
-      "url": "https://www.radiodos.com.ar/218049-unne-docentes-y-companeros-contuvieron-a-una-estudiante-en-crisis",
-      "title": "Unne: docentes y compañeros contuvieron a una estudiante en crisis",
-      "volanta": "CHACO",
-      "date": "2026-12-02T22:51:18+00:00"
     }
   ]
 }
