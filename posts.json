@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T14:55:27+00:00",
+  "updated": "2026-12-06T18:22:37+00:00",
   "posts": [
+    {
+      "id": "839285c9",
+      "image": "img/839285c9.png",
+      "image_sha": "2500174eee86e5b3f23585140e5615367b965923",
+      "url": "https://www.radiodos.com.ar/218202-el-gobernador-acompano-la-primera-noche-de-la-fiesta-nacional-del-folklore-correntino",
+      "title": "El Gobernador acompañó la primera noche de la Fiesta Nacional del Folklore Correntino",
+      "volanta": "en Santo Tomé",
+      "date": "2026-12-06T18:22:37+00:00"
+    },
     {
       "id": "a2d40262",
       "image": "img/a2d40262.png",
@@ -531,15 +540,6 @@
       "title": "Según la UCA la pobreza afecta al 38% de los argentinos",
       "volanta": "CRUCES CON EL GOBIERNO",
       "date": "2026-12-03T11:03:51+00:00"
-    },
-    {
-      "id": "0c98032c",
-      "image": "img/0c98032c.png",
-      "image_sha": "f59d0193bb54aaaaa2b09e33d7b203e68b764460",
-      "url": "https://www.radiodos.com.ar/218057-juicio-por-loan-este-jueves-declara-la-policia-que-alojo-a-laudelina-tras-su-declaracion-por-el-accidente",
-      "title": "Juicio por Loan: este jueves declara la policía que alojó a Laudelina tras su declaración por el accidente",
-      "volanta": "EN CORRIENTES",
-      "date": "2026-12-03T10:34:07+00:00"
     }
   ]
 }
