@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T11:09:29+00:00",
+  "updated": "2026-12-07T11:35:25+00:00",
   "posts": [
+    {
+      "id": "06720458",
+      "image": "img/06720458.png",
+      "image_sha": "68cf08c9926250bfcef35b6a30b9b1e68702c58e",
+      "url": "https://www.radiodos.com.ar/218222-la-legislatura-de-corrientes-tendra-una-semana-de-actividad-en-el-marco-del-periodo-extraordinario",
+      "title": "La Legislatura de Corrientes tendrá una semana de actividad en el marco del período extraordinario",
+      "volanta": "AGENDA LEGISLATIVA",
+      "date": "2026-12-07T11:35:25+00:00"
+    },
     {
       "id": "e0e81525",
       "image": "img/e0e81525.png",
@@ -531,15 +540,6 @@
       "title": "Lucha contra el narcomenudeo: secuestran cocaína y un auto y detienen a un hombre",
       "volanta": "MERCEDES",
       "date": "2026-12-03T14:33:47+00:00"
-    },
-    {
-      "id": "40c4be5e",
-      "image": "img/40c4be5e.png",
-      "image_sha": "75223074edc7b8901491c6a37b7811dc72c9fb85",
-      "url": "https://www.radiodos.com.ar/218067-tres-menores-iban-en-moto-y-fueron-demorados-les-secuestraron-gomeras-piedras-y-otros-elementos",
-      "title": "Tres menores iban en moto y fueron demorados: les secuestraron gomeras, piedras y otros elementos",
-      "volanta": "G.R.I.M. II",
-      "date": "2026-12-03T13:59:24+00:00"
     }
   ]
 }
