@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T20:34:27+00:00",
+  "updated": "2026-12-07T22:09:58+00:00",
   "posts": [
+    {
+      "id": "1843a568",
+      "image": "img/1843a568.png",
+      "image_sha": "1358f2e8071b1067f3061fe9da19e455f85772fb",
+      "url": "https://www.radiodos.com.ar/218240-corrientes-choco-a-un-motociclista-y-se-fugo-del-lugar",
+      "title": "Corrientes: chocó a un motociclista y se fugó del lugar",
+      "volanta": "HERIDO GRAVE",
+      "date": "2026-12-07T22:09:58+00:00"
+    },
     {
       "id": "f33d2ca4",
       "image": "img/f33d2ca4.png",
@@ -531,15 +540,6 @@
       "title": "Denuncian el faltante de $2.100.000 de recaudación en un camión repartidor de Coca-Cola",
       "volanta": "CORRIENTES",
       "date": "2026-12-03T22:06:10+00:00"
-    },
-    {
-      "id": "a792b601",
-      "image": "img/a792b601.png",
-      "image_sha": "139eed622525558ca8ba6800d4daef6e1062abdb",
-      "url": "https://www.radiodos.com.ar/218099-la-cgt-confirmo-un-paro-para-el-21-de-diciembre-como-sera-y-por-cuantas-horas",
-      "title": "La CGT confirmó un paro para el 21 de diciembre: cómo será y por cuántas horas",
-      "volanta": "medida de fuerza",
-      "date": "2026-12-03T22:04:57+00:00"
     }
   ]
 }
