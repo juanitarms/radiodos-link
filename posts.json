@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T10:46:29+00:00",
+  "updated": "2026-12-07T10:56:53+00:00",
   "posts": [
+    {
+      "id": "bb453813",
+      "image": "img/bb453813.png",
+      "image_sha": "2b7c131af070fbd0785c351c1406bb05e4cba72e",
+      "url": "https://www.radiodos.com.ar/218217-santa-rosa-desarticularon-otro-bunker-narco-y-atraparon-al-cabecilla",
+      "title": "Santa Rosa: desarticularon otro \"búnker narco\" y atraparon al cabecilla",
+      "volanta": "INVESTIGACIÓN",
+      "date": "2026-12-07T10:56:53+00:00"
+    },
     {
       "id": "f8179274",
       "image": "img/f8179274.png",
@@ -531,15 +540,6 @@
       "title": "Alarmante: los niveles de morosidad entre las empresas se duplicaron en apenas un año",
       "volanta": "ECONOMÍA",
       "date": "2026-12-03T13:41:21+00:00"
-    },
-    {
-      "id": "2190a0c9",
-      "image": "img/2190a0c9.png",
-      "image_sha": "163ec9f7842a0e31a1486ab097f6fe33907cb9a1",
-      "url": "https://www.radiodos.com.ar/218064-demoran-a-tres-hombres-con-antecedentes-policiales",
-      "title": "Demoran a tres hombres con antecedentes policiales",
-      "volanta": "GRUPO DE RESPUESTA INMEDIATA MOTORIZADA",
-      "date": "2026-12-03T13:11:42+00:00"
     }
   ]
 }
