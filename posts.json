@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T16:26:12+00:00",
+  "updated": "2026-12-07T20:34:27+00:00",
   "posts": [
+    {
+      "id": "f33d2ca4",
+      "image": "img/f33d2ca4.png",
+      "image_sha": "6af3eb82a1e12ed63844d60336d2fe1336e97819",
+      "url": "https://www.radiodos.com.ar/218237-una-funcionaria-britanica-califico-como-un-fracaso-para-la-argentina-el-fallo-del-tribunal-del-mar",
+      "title": "Una funcionaria británica calificó como un \"fracaso\" para la Argentina el fallo del Tribunal del Mar",
+      "volanta": "Duras palabras",
+      "date": "2026-12-07T20:34:27+00:00"
+    },
     {
       "id": "34541c2f",
       "image": "img/34541c2f.png",
@@ -531,15 +540,6 @@
       "title": "La CGT confirmó un paro para el 21 de diciembre: cómo será y por cuántas horas",
       "volanta": "medida de fuerza",
       "date": "2026-12-03T22:04:57+00:00"
-    },
-    {
-      "id": "9c865248",
-      "image": "img/9c865248.png",
-      "image_sha": "b3e2d9a8a7cef92937902bd17f91da3ae36028a8",
-      "url": "https://www.radiodos.com.ar/218100-la-muni-en-tu-barrio-cerro-el-ano-con-mas-de-15000-atenciones-gratuitas-en-40-barrios",
-      "title": "La Muni en tu barrio cerró el año con más de 15.000 atenciones gratuitas en 40 barrios",
-      "volanta": "MÁS CERCA DE LOS VECINOS",
-      "date": "2026-12-03T22:04:25+00:00"
     }
   ]
 }
