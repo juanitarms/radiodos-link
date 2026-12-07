@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T12:19:49+00:00",
+  "updated": "2026-12-07T12:41:20+00:00",
   "posts": [
+    {
+      "id": "2b058a47",
+      "image": "img/2b058a47.png",
+      "image_sha": "c8393723cd151c8abb7aede2179802ceb75015bd",
+      "url": "https://www.radiodos.com.ar/218224-feriados-como-seran-los-servicios-municipales-hoy-y-manana",
+      "title": "Feriados: cómo serán los servicios municipales hoy y mañana",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-07T12:41:20+00:00"
+    },
     {
       "id": "09f56f82",
       "image": "img/09f56f82.png",
@@ -531,15 +540,6 @@
       "title": "Una adolescente sufrió quemaduras en el 60% del cuerpo mientras grababa un reto para redes sociales",
       "volanta": "SAN JUAN",
       "date": "2026-12-03T16:54:01+00:00"
-    },
-    {
-      "id": "0e781a3c",
-      "image": "img/0e781a3c.png",
-      "image_sha": "ba8ef981dcbd31b42595945553ee3640268e90c0",
-      "url": "https://www.radiodos.com.ar/218083-allanaron-una-cantera-ladrillera-por-presunta-explotacion-laboral-de-seis-adultos-y-una-menor",
-      "title": "Allanaron una cantera ladrillera por presunta explotación laboral de seis adultos y una menor",
-      "volanta": "Batán",
-      "date": "2026-12-03T16:53:22+00:00"
     }
   ]
 }
