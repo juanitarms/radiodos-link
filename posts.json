@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T22:12:08+00:00",
+  "updated": "2026-12-07T22:22:31+00:00",
   "posts": [
+    {
+      "id": "f08fa095",
+      "image": "img/f08fa095.png",
+      "image_sha": "5fd669b3b1fb47c4dda395953c1804e086f0a129",
+      "url": "https://www.radiodos.com.ar/218241-el-trece-confirmo-la-fecha-del-esperado-regreso-de-mirtha-legrand-con-una-mesa-muy-especial",
+      "title": "El Trece confirmó la fecha del esperado regreso de Mirtha Legrand con una mesa muy especial",
+      "volanta": "¡Vuelve la Chiqui!",
+      "date": "2026-12-07T22:22:31+00:00"
+    },
     {
       "id": "f99503ee",
       "image": "img/f99503ee.png",
@@ -531,15 +540,6 @@
       "title": "Hay lista de nominados en busca del Regatas de Oro",
       "volanta": "Institucional",
       "date": "2026-12-03T22:08:32+00:00"
-    },
-    {
-      "id": "10993bca",
-      "image": "img/10993bca.png",
-      "image_sha": "20312b45b9633fd78d18e16fd761c330dbc1a9c1",
-      "url": "https://www.radiodos.com.ar/218106-pami-aseguro-que-no-habra-cortes-en-los-tratamientos-de-dialisis",
-      "title": "PAMI aseguró que no habrá cortes en los tratamientos de diálisis",
-      "volanta": "salud",
-      "date": "2026-12-03T22:08:00+00:00"
     }
   ]
 }
