@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T14:27:42+00:00",
+  "updated": "2026-12-07T14:40:00+00:00",
   "posts": [
+    {
+      "id": "08c7e7a8",
+      "image": "img/08c7e7a8.png",
+      "image_sha": "1752a9e030c0ab0a36f7e9ae68b272a018b23c76",
+      "url": "https://www.radiodos.com.ar/218231-tucuman-internaron-a-un-bebe-de-11-meses-por-intoxicacion-con-cocaina",
+      "title": "Tucumán: internaron a un bebé de 11 meses por intoxicación con cocaína",
+      "volanta": "INVESTIGACIÓN",
+      "date": "2026-12-07T14:40:00+00:00"
+    },
     {
       "id": "3366ccb4",
       "image": "img/3366ccb4.png",
@@ -531,15 +540,6 @@
       "title": "El miércoles 9 de diciembre iniciará el pago del plus municipal en Capital",
       "volanta": "DE INTERÉS",
       "date": "2026-12-03T21:55:15+00:00"
-    },
-    {
-      "id": "fc0aa9de",
-      "image": "img/fc0aa9de.png",
-      "image_sha": "28db40fe51dd062f09acceaac284c10e4eccca8e",
-      "url": "https://www.radiodos.com.ar/218088-entregaron-a-la-unne-el-premio-inaria-2026-a-la-inteligencia-artificial-responsable-y-sostenible",
-      "title": "Entregaron a la UNNE el premio \"INARIA 2026\" a la Inteligencia Artificial responsable y sostenible",
-      "volanta": "TRANSFORMACIÓN DIGITAL",
-      "date": "2026-12-03T18:34:01+00:00"
     }
   ]
 }
