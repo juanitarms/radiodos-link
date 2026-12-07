@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T15:04:33+00:00",
+  "updated": "2026-12-07T16:26:12+00:00",
   "posts": [
+    {
+      "id": "34541c2f",
+      "image": "img/34541c2f.png",
+      "image_sha": "1c60f9d2894a12904a96295cc9660f861dd27c1b",
+      "url": "https://www.radiodos.com.ar/218235-informe-de-la-represa-yacyreta-se-anuncia-creciente-de-rios-para-esta-semana",
+      "title": "Informe de la represa Yacyretá:  se anuncia creciente de ríos para esta semana",
+      "volanta": "INFORME HIDROLÓGICO",
+      "date": "2026-12-07T16:26:12+00:00"
+    },
     {
       "id": "3393ecbd",
       "image": "img/3393ecbd.png",
@@ -531,15 +540,6 @@
       "title": "La Muni en tu barrio cerró el año con más de 15.000 atenciones gratuitas en 40 barrios",
       "volanta": "MÁS CERCA DE LOS VECINOS",
       "date": "2026-12-03T22:04:25+00:00"
-    },
-    {
-      "id": "263f6b9d",
-      "image": "img/263f6b9d.png",
-      "image_sha": "bf367ed5a33815b1f76ff0bd60a5954abe87faa3",
-      "url": "https://www.radiodos.com.ar/218101-detuvieron-a-un-hombre-acusado-de-abusar-de-una-joven-en-un-colectivo-de-larga-distancia",
-      "title": "Detuvieron a un hombre acusado de abusar de una joven en un colectivo de larga distancia",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-03T22:02:39+00:00"
     }
   ]
 }
