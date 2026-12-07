@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T12:01:38+00:00",
+  "updated": "2026-12-07T12:19:49+00:00",
   "posts": [
+    {
+      "id": "09f56f82",
+      "image": "img/09f56f82.png",
+      "image_sha": "ea1a5cc0170b113d49f87c0b1e07a495d277374b",
+      "url": "https://www.radiodos.com.ar/218223-en-corrientes-inquilinos-buscan-avanzar-con-una-nueva-ley-de-alquileres",
+      "title": "En Corrientes, inquilinos buscan avanzar con una nueva Ley de Alquileres",
+      "volanta": "Proyecto",
+      "date": "2026-12-07T12:19:49+00:00"
+    },
     {
       "id": "02ec4115",
       "image": "img/02ec4115.png",
@@ -531,15 +540,6 @@
       "title": "Allanaron una cantera ladrillera por presunta explotación laboral de seis adultos y una menor",
       "volanta": "Batán",
       "date": "2026-12-03T16:53:22+00:00"
-    },
-    {
-      "id": "35adcbb2",
-      "image": "img/35adcbb2.png",
-      "image_sha": "df2b1fcdf99a492724ee89147f13475f5145c9b7",
-      "url": "https://www.radiodos.com.ar/218072-aguas-de-corrientes-ejecuta-una-obra-para-optimizar-el-servicio-de-agua-potable-en-el-barrio-esperanza",
-      "title": "Aguas de Corrientes ejecuta una obra para optimizar el servicio de agua potable en el Barrio Esperanza",
-      "volanta": "MEJORAS",
-      "date": "2026-12-03T14:59:10+00:00"
     }
   ]
 }
