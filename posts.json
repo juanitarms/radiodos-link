@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T22:10:40+00:00",
+  "updated": "2026-12-07T22:11:28+00:00",
   "posts": [
+    {
+      "id": "b2449119",
+      "image": "img/b2449119.png",
+      "image_sha": "7599dc387fda6d3fae4506cc7e2102c6b854c2c2",
+      "url": "https://www.radiodos.com.ar/218238-con-camaras-y-megafonos-el-municipio-refuerza-el-cuidado-de-plazas-y-espacios-publicos-de-corrientes",
+      "title": "Con cámaras y megáfonos, el Municipio refuerza el cuidado de plazas y espacios públicos de Corrientes",
+      "volanta": "CONVIVENCIA",
+      "date": "2026-12-07T22:11:28+00:00"
+    },
     {
       "id": "3a29f969",
       "image": "img/3a29f969.png",
@@ -531,15 +540,6 @@
       "title": "El Banco de Corrientes presentó Pharo, su plataforma de innovación en Distrito I",
       "volanta": "DESARROLLO PROVINCIAL",
       "date": "2026-12-03T22:07:27+00:00"
-    },
-    {
-      "id": "cc74f44b",
-      "image": "img/cc74f44b.png",
-      "image_sha": "b6281f7d17122024d6ebd36bd88a48abf885ad58",
-      "url": "https://www.radiodos.com.ar/218103-las-guardias-en-los-centros-de-salud-funcionaran-normalmente-en-corrientes",
-      "title": "Las guardias en los centros de salud funcionarán normalmente en Corrientes",
-      "volanta": "SALUD PÚBLICA",
-      "date": "2026-12-03T22:06:51+00:00"
     }
   ]
 }
