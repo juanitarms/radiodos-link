@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T10:56:53+00:00",
+  "updated": "2026-12-07T11:09:29+00:00",
   "posts": [
+    {
+      "id": "e0e81525",
+      "image": "img/e0e81525.png",
+      "image_sha": "b49eaf346f0c30e8bfdd1ecbe38e6c36c8d47ff1",
+      "url": "https://www.radiodos.com.ar/218218-una-mujer-de-81-anos-murio-atropellada-por-un-motociclista-menor-de-edad",
+      "title": "Una mujer de 81 años murió atropellada por un motociclista menor de edad",
+      "volanta": "EMPEDRADO",
+      "date": "2026-12-07T11:09:29+00:00"
+    },
     {
       "id": "bb453813",
       "image": "img/bb453813.png",
@@ -531,15 +540,6 @@
       "title": "Tres menores iban en moto y fueron demorados: les secuestraron gomeras, piedras y otros elementos",
       "volanta": "G.R.I.M. II",
       "date": "2026-12-03T13:59:24+00:00"
-    },
-    {
-      "id": "bef92fb8",
-      "image": "img/bef92fb8.png",
-      "image_sha": "68858eeba1cd556c073802e1b6608c3528dcaba5",
-      "url": "https://www.radiodos.com.ar/218069-alarmante-los-niveles-de-morosidad-entre-las-empresas-se-duplicaron-en-apenas-un-ano",
-      "title": "Alarmante: los niveles de morosidad entre las empresas se duplicaron en apenas un año",
-      "volanta": "ECONOMÍA",
-      "date": "2026-12-03T13:41:21+00:00"
     }
   ]
 }
