@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T14:10:22+00:00",
+  "updated": "2026-12-07T14:27:42+00:00",
   "posts": [
+    {
+      "id": "3366ccb4",
+      "image": "img/3366ccb4.png",
+      "image_sha": "d59ae4415febf87da59d99de8b68afcdc61ace8a",
+      "url": "https://www.radiodos.com.ar/218225-desaparicion-en-el-calafate-revelan-la-principal-hipotesis-y-que-buscan-los-investigadores",
+      "title": "Desaparición en El Calafate: revelan la principal hipótesis y qué buscan los investigadores",
+      "volanta": "LA JOVEN TURISTA ES DE TIGRE",
+      "date": "2026-12-07T14:27:42+00:00"
+    },
     {
       "id": "df4af930",
       "image": "img/df4af930.png",
@@ -531,15 +540,6 @@
       "title": "Entregaron a la UNNE el premio \"INARIA 2026\" a la Inteligencia Artificial responsable y sostenible",
       "volanta": "TRANSFORMACIÓN DIGITAL",
       "date": "2026-12-03T18:34:01+00:00"
-    },
-    {
-      "id": "b5b18364",
-      "image": "img/b5b18364.png",
-      "image_sha": "588013792dbd88f39e25f86253facb12616ecc64",
-      "url": "https://www.radiodos.com.ar/218092-denuncian-que-un-hombre-abusaba-de-su-hija-de-8-anos-y-le-daba-vino-para-dormirla",
-      "title": "Denuncian que un hombre abusaba de su hija de 8 años y le daba vino para dormirla",
-      "volanta": "LAS BREÑAS, CHACO",
-      "date": "2026-12-03T18:33:13+00:00"
     }
   ]
 }
