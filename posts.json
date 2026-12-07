@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T22:09:58+00:00",
+  "updated": "2026-12-07T22:10:40+00:00",
   "posts": [
+    {
+      "id": "3a29f969",
+      "image": "img/3a29f969.png",
+      "image_sha": "2cfbfb3d6508c3ed2f4fa23ee203800b357290ea",
+      "url": "https://www.radiodos.com.ar/218239-construccion-corrientes-acumula-dos-meses-consecutivos-en-la-recuperacion-de-empleos",
+      "title": "Construcción: Corrientes acumula dos meses consecutivos en la recuperación de empleos",
+      "volanta": "Informe",
+      "date": "2026-12-07T22:10:40+00:00"
+    },
     {
       "id": "1843a568",
       "image": "img/1843a568.png",
@@ -531,15 +540,6 @@
       "title": "Las guardias en los centros de salud funcionarán normalmente en Corrientes",
       "volanta": "SALUD PÚBLICA",
       "date": "2026-12-03T22:06:51+00:00"
-    },
-    {
-      "id": "4cac39ae",
-      "image": "img/4cac39ae.png",
-      "image_sha": "904e1b63282f6181c87ddbda1c5f89e82a6e90eb",
-      "url": "https://www.radiodos.com.ar/218105-denuncian-el-faltante-de-2100000-de-recaudacion-en-un-camion-repartidor-de-coca-cola",
-      "title": "Denuncian el faltante de $2.100.000 de recaudación en un camión repartidor de Coca-Cola",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-03T22:06:10+00:00"
     }
   ]
 }
