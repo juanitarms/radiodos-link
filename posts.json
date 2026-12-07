@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-06T21:08:58+00:00",
+  "updated": "2026-12-07T10:46:29+00:00",
   "posts": [
+    {
+      "id": "f8179274",
+      "image": "img/f8179274.png",
+      "image_sha": "82aaa57a13afde6f0468b19051044d5ea02d9f51",
+      "url": "https://www.radiodos.com.ar/218216-fue-denunciado-por-abusar-de-la-amiga-de-su-novia-esta-profugo",
+      "title": "Fue denunciado por abusar de la amiga de su novia: está prófugo",
+      "volanta": "BERÓN DE ASTRADA",
+      "date": "2026-12-07T10:46:29+00:00"
+    },
     {
       "id": "87e5aff3",
       "image": "img/87e5aff3.png",
@@ -531,15 +540,6 @@
       "title": "Demoran a tres hombres con antecedentes policiales",
       "volanta": "GRUPO DE RESPUESTA INMEDIATA MOTORIZADA",
       "date": "2026-12-03T13:11:42+00:00"
-    },
-    {
-      "id": "f6351c9a",
-      "image": "img/f6351c9a.png",
-      "image_sha": "7ba0692c7e37af8e9013b5814f9932812e941fa2",
-      "url": "https://www.radiodos.com.ar/218062-jakaru-pora-20-amplia-su-red-en-77-municipios-y-sella-acuerdos-interministeriales",
-      "title": "Jakaru Porã 2.0 amplía su red en 77 municipios y sella acuerdos interministeriales",
-      "volanta": "ENCUENTRO DE MESA EVALUADORA",
-      "date": "2026-12-03T12:28:24+00:00"
     }
   ]
 }
