@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T22:11:28+00:00",
+  "updated": "2026-12-07T22:12:08+00:00",
   "posts": [
+    {
+      "id": "f99503ee",
+      "image": "img/f99503ee.png",
+      "image_sha": "638a5db781c847f9dfd00d755d7499142c80caa4",
+      "url": "https://www.radiodos.com.ar/218242-detuvieron-a-un-hombre-acusado-de-estafar-a-ganaderos-por-mas-de-1000-millones",
+      "title": "Detuvieron a un hombre acusado de estafar a ganaderos por más de $1.000 millones",
+      "volanta": "La Cruz",
+      "date": "2026-12-07T22:12:08+00:00"
+    },
     {
       "id": "b2449119",
       "image": "img/b2449119.png",
@@ -531,15 +540,6 @@
       "title": "PAMI aseguró que no habrá cortes en los tratamientos de diálisis",
       "volanta": "salud",
       "date": "2026-12-03T22:08:00+00:00"
-    },
-    {
-      "id": "6960df55",
-      "image": "img/6960df55.png",
-      "image_sha": "5a212bfafe8c4215459e745de7aa44dc64814715",
-      "url": "https://www.radiodos.com.ar/218104-el-banco-de-corrientes-presento-pharo-su-plataforma-de-innovacion-en-distrito-i",
-      "title": "El Banco de Corrientes presentó Pharo, su plataforma de innovación en Distrito I",
-      "volanta": "DESARROLLO PROVINCIAL",
-      "date": "2026-12-03T22:07:27+00:00"
     }
   ]
 }
