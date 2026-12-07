@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-07T11:35:25+00:00",
+  "updated": "2026-12-07T12:01:38+00:00",
   "posts": [
+    {
+      "id": "02ec4115",
+      "image": "img/02ec4115.png",
+      "image_sha": "dd4423b03c23bb6de083a9b2035dd33a159cda12",
+      "url": "https://www.radiodos.com.ar/218220-murio-al-caer-al-vacio-en-una-estancia-del-interior-de-corrientes",
+      "title": "Murió al caer al vacío en una estancia del interior de Corrientes",
+      "volanta": "LOMAS DE VALLEJOS",
+      "date": "2026-12-07T12:01:38+00:00"
+    },
     {
       "id": "06720458",
       "image": "img/06720458.png",
@@ -531,15 +540,6 @@
       "title": "Aguas de Corrientes ejecuta una obra para optimizar el servicio de agua potable en el Barrio Esperanza",
       "volanta": "MEJORAS",
       "date": "2026-12-03T14:59:10+00:00"
-    },
-    {
-      "id": "30403012",
-      "image": "img/30403012.png",
-      "image_sha": "c809c9e4e0dd211e2c92b6d335b795b5d479b6a1",
-      "url": "https://www.radiodos.com.ar/218066-lucha-contra-el-narcomenudeo-secuestran-cocaina-y-un-auto-y-detienen-a-un-hombre",
-      "title": "Lucha contra el narcomenudeo: secuestran cocaína y un auto y detienen a un hombre",
-      "volanta": "MERCEDES",
-      "date": "2026-12-03T14:33:47+00:00"
     }
   ]
 }
