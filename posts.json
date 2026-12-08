@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T16:26:51+00:00",
+  "updated": "2026-12-08T17:29:18+00:00",
   "posts": [
+    {
+      "id": "6beab41a",
+      "image": "img/6beab41a.png",
+      "image_sha": "f5d201076af4a297d032dc2104083ed2aeb4f251",
+      "url": "https://www.radiodos.com.ar/218286-una-escuela-de-gimnasia-cierra-el-ano-con-un-show-inspirado-en-los-videojuegos-de-los-90",
+      "title": "Una escuela de gimnasia cierra el año con un show inspirado en los videojuegos de los 90",
+      "volanta": "Nostalgia gamer y acrobacias",
+      "date": "2026-12-08T17:29:18+00:00"
+    },
     {
       "id": "8e9f890a",
       "image": "img/8e9f890a.png",
@@ -531,15 +540,6 @@
       "title": "El Polaco se lesionó y no podrá participar de Párense de Manos IV: qué le pasó",
       "volanta": "DE BAJA",
       "date": "2026-12-04T13:57:07+00:00"
-    },
-    {
-      "id": "c31b9d4c",
-      "image": "img/c31b9d4c.png",
-      "image_sha": "af93041413720e7d9da567c7657af6e45103c72c",
-      "url": "https://www.radiodos.com.ar/218135-el-tierno-mensaje-de-camila-galante-para-leandro-paredes-tras-la-consagracion-de-boca-sos-lo-maximo",
-      "title": "El tierno mensaje de Camila Galante para Leandro Paredes tras la consagración de Boca: \"Sos lo máximo\"",
-      "volanta": "GRAN COMPAÑERA",
-      "date": "2026-12-04T13:43:19+00:00"
     }
   ]
 }
