@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T21:13:35+00:00",
+  "updated": "2026-12-08T21:14:13+00:00",
   "posts": [
+    {
+      "id": "e6c08c1f",
+      "image": "img/e6c08c1f.png",
+      "image_sha": "a3961af50b7cdf829503b9567e2c638f358ff26a",
+      "url": "https://www.radiodos.com.ar/218289-corrientes-intento-prender-fuego-su-moto-para-evitar-que-se-la-secuestren",
+      "title": "Corrientes: intentó prender fuego su moto para evitar que se la secuestren",
+      "volanta": "ESTA MAÑANA",
+      "date": "2026-12-08T21:14:13+00:00"
+    },
     {
       "id": "eb7ddc89",
       "image": "img/eb7ddc89.png",
@@ -531,15 +540,6 @@
       "title": "Recuperaron una yegua denunciada como robada y detuvieron a un hombre",
       "volanta": "SEGURIDAD RURAL Y ECOLÓGICA",
       "date": "2026-12-04T16:25:52+00:00"
-    },
-    {
-      "id": "245170ce",
-      "image": "img/245170ce.png",
-      "image_sha": "1c6510871376470c8ce645e87ec790ee20540848",
-      "url": "https://www.radiodos.com.ar/218146-el-papa-leon-xiv-agradecio-el-recibimiento-en-su-paso-por-la-argentina",
-      "title": "El papa León XIV agradeció el recibimiento en su paso por la Argentina",
-      "volanta": "VATICANO",
-      "date": "2026-12-04T15:09:50+00:00"
     }
   ]
 }
