@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T17:29:18+00:00",
+  "updated": "2026-12-08T17:30:00+00:00",
   "posts": [
+    {
+      "id": "ab326c8a",
+      "image": "img/ab326c8a.png",
+      "image_sha": "c64133473f783db310655873c0c2536fcd354f53",
+      "url": "https://www.radiodos.com.ar/218280-trabajadores-de-anses-cobraran-un-bono-de-navidad-de-300000",
+      "title": "Trabajadores de Anses cobrarán un bono de Navidad de $300.000",
+      "volanta": "POR ÚNICA VEZ",
+      "date": "2026-12-08T17:30:00+00:00"
+    },
     {
       "id": "6beab41a",
       "image": "img/6beab41a.png",
@@ -531,15 +540,6 @@
       "title": "Principio de incendio en un local de comidas: los trabajadores controlaron el fuego",
       "volanta": "ESTA MAÑANA",
       "date": "2026-12-04T14:14:35+00:00"
-    },
-    {
-      "id": "467e9d36",
-      "image": "img/467e9d36.png",
-      "image_sha": "5caf8cea503899dd6706cf2d33c908cd1757c88e",
-      "url": "https://www.radiodos.com.ar/218136-el-polaco-se-lesiono-y-no-podra-participar-de-parense-de-manos-iv-que-le-paso",
-      "title": "El Polaco se lesionó y no podrá participar de Párense de Manos IV: qué le pasó",
-      "volanta": "DE BAJA",
-      "date": "2026-12-04T13:57:07+00:00"
     }
   ]
 }
