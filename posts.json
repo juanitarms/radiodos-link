@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T21:52:50+00:00",
+  "updated": "2026-12-08T21:53:51+00:00",
   "posts": [
+    {
+      "id": "f3abe225",
+      "image": "img/f3abe225.png",
+      "image_sha": "03f4332284644fef928455eef6bca943b29a1966",
+      "url": "https://www.radiodos.com.ar/218294-corrientes-lidero-los-indicadores-de-seguridad-del-pais-en-2025-con-las-tasas-mas-bajas-de-homicidios-y-robos",
+      "title": "Corrientes lideró los indicadores de seguridad del país en 2025 con las tasas más bajas de homicidios y robos",
+      "volanta": "Datos oficiales",
+      "date": "2026-12-08T21:53:51+00:00"
+    },
     {
       "id": "548b5067",
       "image": "img/548b5067.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: un niño de 11 años espera la oportunidad de crecer en familia",
       "volanta": "CONVOCATORIA PÚBLICA",
       "date": "2026-12-04T17:38:48+00:00"
-    },
-    {
-      "id": "2553ff4c",
-      "image": "img/2553ff4c.png",
-      "image_sha": "bfffacc6f36d6b68150c6eff8c9fa4397cd069e7",
-      "url": "https://www.radiodos.com.ar/218151-secuestraron-mas-de-14-millones-de-pesos-dinero-en-moneda-extranjera-municiones-y-detuvieron-a-un-hombre",
-      "title": "Secuestraron más de 14 millones de pesos, dinero en moneda extranjera, municiones y detuvieron a un hombre",
-      "volanta": "LUCHA CONTRA EL NARCOMENUDEO",
-      "date": "2026-12-04T16:27:11+00:00"
     }
   ]
 }
