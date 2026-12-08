@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T14:06:56+00:00",
+  "updated": "2026-12-08T14:26:57+00:00",
   "posts": [
+    {
+      "id": "01083f08",
+      "image": "img/01083f08.png",
+      "image_sha": "bdf973de7847ebe108c8fefc87ea69086867d04e",
+      "url": "https://www.radiodos.com.ar/218279-cambio-la-prevision-y-la-omm-advierte-que-el-nino-convertira-al-planeta-en-una-olla-hasta-marzo-de-2027",
+      "title": "Cambió la previsión y la OMM advierte que El Niño convertirá al planeta en una olla hasta marzo de 2027",
+      "volanta": "PREVENCIÓN",
+      "date": "2026-12-08T14:26:57+00:00"
+    },
     {
       "id": "55e87f3b",
       "image": "img/55e87f3b.png",
@@ -531,15 +540,6 @@
       "title": "Distrito I: Corrientes avanza en la creación de un polo de innovación y desarrollo tecnológico",
       "volanta": "ECONOMÍA DEL CONOCIMIENTO",
       "date": "2026-12-04T11:48:28+00:00"
-    },
-    {
-      "id": "18dac10c",
-      "image": "img/18dac10c.png",
-      "image_sha": "a0901d85bea9685ad3fd3a4a648391ef80db2ea2",
-      "url": "https://www.radiodos.com.ar/218115-jp-valdes-anuncio-el-ensanchamiento-de-la-ruta-43-y-confirmo-que-el-plus-extraordinario-impactara-en-diciembre",
-      "title": "JP Valdés anunció el ensanchamiento de la Ruta 43 y confirmó que el plus extraordinario impactará en diciembre",
-      "volanta": "289° ANIVERSARIO",
-      "date": "2026-12-04T11:19:19+00:00"
     }
   ]
 }
