@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T21:53:51+00:00",
+  "updated": "2026-12-08T21:54:24+00:00",
   "posts": [
+    {
+      "id": "107762df",
+      "image": "img/107762df.png",
+      "image_sha": "111358bfb814270d0b2a2f4070508422f4a63b38",
+      "url": "https://www.radiodos.com.ar/218293-el-extitular-del-indec-respaldo-el-ultimo-informe-de-pobreza-de-la-uca",
+      "title": "El extitular del INDEC respaldó el último informe de pobreza de la UCA",
+      "volanta": "En medio de las críticas de Javier Milei",
+      "date": "2026-12-08T21:54:24+00:00"
+    },
     {
       "id": "f3abe225",
       "image": "img/f3abe225.png",
@@ -531,15 +540,6 @@
       "title": "La Sole lanza la versión de estudio de \"Alma Misionera\" con un fin solidario",
       "volanta": "Ayuda a afectados de las inundaciones",
       "date": "2026-12-04T20:35:26+00:00"
-    },
-    {
-      "id": "5edfb8c6",
-      "image": "img/5edfb8c6.png",
-      "image_sha": "4e7079a17747c5d22929482eed9aff95432efc23",
-      "url": "https://www.radiodos.com.ar/218148-corrientes-un-nino-de-11-anos-espera-la-oportunidad-de-crecer-en-familia",
-      "title": "Corrientes: un niño de 11 años espera la oportunidad de crecer en familia",
-      "volanta": "CONVOCATORIA PÚBLICA",
-      "date": "2026-12-04T17:38:48+00:00"
     }
   ]
 }
