@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T13:44:52+00:00",
+  "updated": "2026-12-08T13:52:47+00:00",
   "posts": [
+    {
+      "id": "0f767c27",
+      "image": "img/0f767c27.png",
+      "image_sha": "6778fa9069c5fcf618873ed8b5e4487b06dd7cc6",
+      "url": "https://www.radiodos.com.ar/218273-luis-miguel-vuelve-a-la-argentina-en-diciembre-2027-cuando-y-donde-comprar-las-entradas",
+      "title": "Luis Miguel vuelve a la Argentina en diciembre 2027: cuándo y dónde comprar las entradas",
+      "volanta": "MÚSICA",
+      "date": "2026-12-08T13:52:47+00:00"
+    },
     {
       "id": "9ed57ca6",
       "image": "img/9ed57ca6.png",
@@ -531,15 +540,6 @@
       "title": "Prefectura en Misiones: Secuestraron más de dos toneladas de droga",
       "volanta": "Impresionante operativo",
       "date": "2026-12-04T11:03:50+00:00"
-    },
-    {
-      "id": "cd5b7c08",
-      "image": "img/cd5b7c08.png",
-      "image_sha": "db702d21649b77ace9f440fed097ca42c8a62c84",
-      "url": "https://www.radiodos.com.ar/218113-corrientes-una-mujer-le-dio-trabajo-a-un-hombre-que-termino-robandole",
-      "title": "Corrientes: una mujer le dio trabajo a un hombre que terminó robándole",
-      "volanta": "SINVERGUENZA",
-      "date": "2026-12-04T10:38:26+00:00"
     }
   ]
 }
