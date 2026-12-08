@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T21:23:27+00:00",
+  "updated": "2026-12-08T21:52:50+00:00",
   "posts": [
+    {
+      "id": "548b5067",
+      "image": "img/548b5067.png",
+      "image_sha": "532d2596c4d438bf31b912795694517ce4bb3345",
+      "url": "https://www.radiodos.com.ar/218292-un-alumno-sufrio-una-lesion-tras-una-agresion-en-la-escuela-y-su-familia-pide-respuestas",
+      "title": "Un alumno sufrió una lesión tras una agresión en la escuela y su familia pide respuestas",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-08T21:52:50+00:00"
+    },
     {
       "id": "08aa00b4",
       "image": "img/08aa00b4.png",
@@ -531,15 +540,6 @@
       "title": "Secuestraron más de 14 millones de pesos, dinero en moneda extranjera, municiones y detuvieron a un hombre",
       "volanta": "LUCHA CONTRA EL NARCOMENUDEO",
       "date": "2026-12-04T16:27:11+00:00"
-    },
-    {
-      "id": "97a28651",
-      "image": "img/97a28651.png",
-      "image_sha": "cff506d22bc5f1021514e7b3710da84e130fbcaf",
-      "url": "https://www.radiodos.com.ar/218150-nande-week-comercios-con-promos-de-hasta-el-50-de-descuento",
-      "title": "Ñande Week: Comercios con promos de hasta el 50% de descuento",
-      "volanta": "Hasta el domingo",
-      "date": "2026-12-04T16:26:38+00:00"
     }
   ]
 }
