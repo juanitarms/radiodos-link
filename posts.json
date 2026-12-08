@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T14:26:57+00:00",
+  "updated": "2026-12-08T14:44:47+00:00",
   "posts": [
+    {
+      "id": "4ccd7ae8",
+      "image": "img/4ccd7ae8.png",
+      "image_sha": "ff00ac9c90e9626e6412871db293ab7e4473ac7e",
+      "url": "https://www.radiodos.com.ar/218274-avenida-brasil-2-tiene-fecha-de-estreno-confirmada-cuando-sale-y-que-pasa-con-la-transmision-en-argentina",
+      "title": "Avenida Brasil 2 tiene fecha de estreno confirmada: cuándo sale y qué pasa con la transmisión en Argentina",
+      "volanta": "MUY ESPERADO",
+      "date": "2026-12-08T14:44:47+00:00"
+    },
     {
       "id": "01083f08",
       "image": "img/01083f08.png",
@@ -531,15 +540,6 @@
       "title": "Orresta: \"Estamos en busca de encontrar nuestra regularidad\"",
       "volanta": "Liga Nacional de Básquet",
       "date": "2026-12-04T12:24:56+00:00"
-    },
-    {
-      "id": "ee467ce8",
-      "image": "img/ee467ce8.png",
-      "image_sha": "00af7107b379dc1898cf31ba3f510223d22ecd04",
-      "url": "https://www.radiodos.com.ar/218119-distrito-i-corrientes-avanza-en-la-creacion-de-un-polo-de-innovacion-y-desarrollo-tecnologico",
-      "title": "Distrito I: Corrientes avanza en la creación de un polo de innovación y desarrollo tecnológico",
-      "volanta": "ECONOMÍA DEL CONOCIMIENTO",
-      "date": "2026-12-04T11:48:28+00:00"
     }
   ]
 }
