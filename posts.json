@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T15:03:49+00:00",
+  "updated": "2026-12-08T16:26:18+00:00",
   "posts": [
+    {
+      "id": "a7a57dc7",
+      "image": "img/a7a57dc7.png",
+      "image_sha": "0ab6afcac09a65a98ddacfb4644c593df6fc5c52",
+      "url": "https://www.radiodos.com.ar/218284-dos-docentes-argentinos-quedaron-entre-los-50-mejores-del-mundo-y-disputan-un-premio-de-un-millon-de-dolares",
+      "title": "Dos docentes argentinos quedaron entre los 50 mejores del mundo y disputan un premio de un millón de dólares",
+      "volanta": "RECONOCIMIENTO",
+      "date": "2026-12-08T16:26:18+00:00"
+    },
     {
       "id": "f60d7d47",
       "image": "img/f60d7d47.png",
@@ -531,15 +540,6 @@
       "title": "Canasta navideña más cara: productos típicos subieron hasta 55% en un año",
       "volanta": "CONSUMO",
       "date": "2026-12-04T13:10:02+00:00"
-    },
-    {
-      "id": "5602b1e1",
-      "image": "img/5602b1e1.png",
-      "image_sha": "283debcb9f48d5f31d1de88ed8b2e762a84ec8ce",
-      "url": "https://www.radiodos.com.ar/218124-tras-la-reconversion-con-telepase-comenzo-a-cobrarse-el-peaje-en-la-estacion-de-riachuelo",
-      "title": "Tras la reconversión con Telepase, comenzó a cobrarse el peaje en la estación de Riachuelo",
-      "volanta": "DESDE TEMPRANO",
-      "date": "2026-12-04T12:35:41+00:00"
     }
   ]
 }
