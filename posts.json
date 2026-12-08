@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T21:14:13+00:00",
+  "updated": "2026-12-08T21:23:27+00:00",
   "posts": [
+    {
+      "id": "08aa00b4",
+      "image": "img/08aa00b4.png",
+      "image_sha": "7cd00bca003de0849535d4f08e159787db668bd3",
+      "url": "https://www.radiodos.com.ar/218290-encontraron-muerta-a-la-turista-desaparecida-hace-ocho-dias",
+      "title": "Encontraron muerta a la turista desaparecida hace ocho días",
+      "volanta": "Lame",
+      "date": "2026-12-08T21:23:27+00:00"
+    },
     {
       "id": "e6c08c1f",
       "image": "img/e6c08c1f.png",
@@ -531,15 +540,6 @@
       "title": "Ñande Week: Comercios con promos de hasta el 50% de descuento",
       "volanta": "Hasta el domingo",
       "date": "2026-12-04T16:26:38+00:00"
-    },
-    {
-      "id": "3cb57bb8",
-      "image": "img/3cb57bb8.png",
-      "image_sha": "d97574da096bcaac456fd31a1d596e22a886230c",
-      "url": "https://www.radiodos.com.ar/218152-recuperaron-una-yegua-denunciada-como-robada-y-detuvieron-a-un-hombre",
-      "title": "Recuperaron una yegua denunciada como robada y detuvieron a un hombre",
-      "volanta": "SEGURIDAD RURAL Y ECOLÓGICA",
-      "date": "2026-12-04T16:25:52+00:00"
     }
   ]
 }
