@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T14:44:47+00:00",
+  "updated": "2026-12-08T15:03:49+00:00",
   "posts": [
+    {
+      "id": "f60d7d47",
+      "image": "img/f60d7d47.png",
+      "image_sha": "add9376b283ff05519fb09c083a398751a5d1ab5",
+      "url": "https://www.radiodos.com.ar/218283-san-luis-del-palmar-presento-su-temporada-de-verano-en-el-complejo-la-unidad",
+      "title": "San Luis del Palmar presentó su temporada de verano en el complejo La Unidad",
+      "volanta": "PROPUESTA TURÍSTICA",
+      "date": "2026-12-08T15:03:49+00:00"
+    },
     {
       "id": "4ccd7ae8",
       "image": "img/4ccd7ae8.png",
@@ -531,15 +540,6 @@
       "title": "Tras la reconversión con Telepase, comenzó a cobrarse el peaje en la estación de Riachuelo",
       "volanta": "DESDE TEMPRANO",
       "date": "2026-12-04T12:35:41+00:00"
-    },
-    {
-      "id": "5e880866",
-      "image": "img/5e880866.png",
-      "image_sha": "df3fc47c8a72198ad8ab3efd9398e37bbb12cf1e",
-      "url": "https://www.radiodos.com.ar/218117-orresta-estamos-en-busca-de-encontrar-nuestra-regularidad",
-      "title": "Orresta: \"Estamos en busca de encontrar nuestra regularidad\"",
-      "volanta": "Liga Nacional de Básquet",
-      "date": "2026-12-04T12:24:56+00:00"
     }
   ]
 }
