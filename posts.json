@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-08T21:54:24+00:00",
+  "updated": "2026-12-09T10:16:01+00:00",
   "posts": [
+    {
+      "id": "6d89f3b3",
+      "image": "img/6d89f3b3.png",
+      "image_sha": "d5f9f58fdb8e9b30a6901db43520e2d36e6930ea",
+      "url": "https://www.radiodos.com.ar/218300-el-bid-aprobo-100-millones-de-dolares-para-las-rutas-27-y-68-en-corrientes",
+      "title": "El BID aprobó 100 millones de dólares para las rutas 27 y 68 en Corrientes",
+      "volanta": "HISTORICO",
+      "date": "2026-12-09T10:16:01+00:00"
+    },
     {
       "id": "107762df",
       "image": "img/107762df.png",
@@ -531,15 +540,6 @@
       "title": "Vacaciones en Brasil: pagar directamente con pesos a través de Pix puede resultar más caro",
       "volanta": "INFORME",
       "date": "2026-12-04T20:53:34+00:00"
-    },
-    {
-      "id": "0da15ca7",
-      "image": "img/0da15ca7.png",
-      "image_sha": "11c4d5fd9f06aa95a79ff1b27882d2bda38f39e3",
-      "url": "https://www.radiodos.com.ar/218154-la-sole-lanza-la-version-de-estudio-de-alma-misionera-con-un-fin-solidario",
-      "title": "La Sole lanza la versión de estudio de \"Alma Misionera\" con un fin solidario",
-      "volanta": "Ayuda a afectados de las inundaciones",
-      "date": "2026-12-04T20:35:26+00:00"
     }
   ]
 }
