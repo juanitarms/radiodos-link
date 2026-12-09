@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T11:23:19+00:00",
+  "updated": "2026-12-09T11:55:00+00:00",
   "posts": [
+    {
+      "id": "23c9ab5d",
+      "image": "img/23c9ab5d.png",
+      "image_sha": "48d768aefb511767395e82466ceb3e211a56a2d4",
+      "url": "https://www.radiodos.com.ar/218306-en-busca-del-regatas-de-oro-nuevos-nominados",
+      "title": "En busca del Regatas de Oro: nuevos nominados",
+      "volanta": "Institucional",
+      "date": "2026-12-09T11:55:00+00:00"
+    },
     {
       "id": "ec34d825",
       "image": "img/ec34d825.png",
@@ -531,15 +540,6 @@
       "title": "MLS: ¿Cómo se jugará la fase regular y qué pasará con los playoffs con el nuevo formato para 2027?",
       "volanta": "Divisiones de seis equipos",
       "date": "2026-12-04T21:44:41+00:00"
-    },
-    {
-      "id": "81424f8d",
-      "image": "img/81424f8d.png",
-      "image_sha": "7d41ee63e5c577dc0ecec595205e64689dd3a4ff",
-      "url": "https://www.radiodos.com.ar/218158-la-ocde-volvio-a-recortar-las-proyecciones-de-crecimiento-de-la-argentina-para-2026-y-2027",
-      "title": "La OCDE volvió a recortar las proyecciones de crecimiento de la Argentina para 2026 y 2027",
-      "volanta": "Con advertencias",
-      "date": "2026-12-04T21:44:12+00:00"
     }
   ]
 }
