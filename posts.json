@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T17:17:46+00:00",
+  "updated": "2026-12-09T17:18:23+00:00",
   "posts": [
+    {
+      "id": "36586a92",
+      "image": "img/36586a92.png",
+      "image_sha": "dadab524f620f0246d5a6403f1955caf5e6b0755",
+      "url": "https://www.radiodos.com.ar/218347-demoraron-a-10-personas-en-distintos-controles",
+      "title": "Demoraron a 10 personas en distintos controles",
+      "volanta": "OPERATIVOS DE PREVENCIÓN Y SEGURIDAD",
+      "date": "2026-12-09T17:18:23+00:00"
+    },
     {
       "id": "7bd98049",
       "image": "img/7bd98049.png",
@@ -531,15 +540,6 @@
       "title": "River e Independiente definen al primer finalista del Torneo Clausura",
       "volanta": "FÚTBOL",
       "date": "2026-12-06T14:55:27+00:00"
-    },
-    {
-      "id": "7a91344e",
-      "image": "img/7a91344e.png",
-      "image_sha": "cab43a1d200677cacfa1bc8fca905d03b5599764",
-      "url": "https://www.radiodos.com.ar/218199-super-nino-especialistas-alertan-ante-el-riesgo-de-la-propagacion-del-dengue",
-      "title": "Súper Niño: especialistas alertan ante el riesgo de la propagación del dengue",
-      "volanta": "SALUD",
-      "date": "2026-12-06T13:54:48+00:00"
     }
   ]
 }
