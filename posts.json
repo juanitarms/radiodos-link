@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T10:46:54+00:00",
+  "updated": "2026-12-09T11:23:19+00:00",
   "posts": [
+    {
+      "id": "ec34d825",
+      "image": "img/ec34d825.png",
+      "image_sha": "1f397ebc15c9c69344eadadbb751f1cc87516c32",
+      "url": "https://www.radiodos.com.ar/218302-corrientes-en-alerta-de-nivel-amarillo-por-tormentas-fuertes",
+      "title": "Corrientes en alerta de nivel amarillo por tormentas fuertes",
+      "volanta": "PRONÓSTICO",
+      "date": "2026-12-09T11:23:19+00:00"
+    },
     {
       "id": "b8b79532",
       "image": "img/b8b79532.png",
@@ -531,15 +540,6 @@
       "title": "La OCDE volvió a recortar las proyecciones de crecimiento de la Argentina para 2026 y 2027",
       "volanta": "Con advertencias",
       "date": "2026-12-04T21:44:12+00:00"
-    },
-    {
-      "id": "afcef885",
-      "image": "img/afcef885.png",
-      "image_sha": "85ae38507e154b3440deee2dd3c3f3e30be602f9",
-      "url": "https://www.radiodos.com.ar/218157-el-intendente-polich-superviso-el-avance-de-una-importante-obra-pluvial-para-mejorar-el-escurrimiento-en-un-barrio-de-corrientes",
-      "title": "El intendente Polich supervisó el avance de una importante obra pluvial para mejorar el escurrimiento en un barrio de Corrientes",
-      "volanta": "OBRA PÚBLICA",
-      "date": "2026-12-04T21:43:34+00:00"
     }
   ]
 }
