@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T20:34:00+00:00",
+  "updated": "2026-12-09T20:34:34+00:00",
   "posts": [
+    {
+      "id": "1d710939",
+      "image": "img/1d710939.png",
+      "image_sha": "eff54b181b48117d4b772ce8f5e9a6227956808e",
+      "url": "https://www.radiodos.com.ar/218358-la-camara-de-diputados-de-corrientes-sanciono-la-ley-del-presupuesto-provincial-2027",
+      "title": "La Cámara de Diputados de Corrientes sancionó la ley del Presupuesto Provincial 2027",
+      "volanta": "APOYO INSTITUCIONAL",
+      "date": "2026-12-09T20:34:34+00:00"
+    },
     {
       "id": "c1afda60",
       "image": "img/c1afda60.png",
@@ -531,15 +540,6 @@
       "title": "En Corrientes, inquilinos buscan avanzar con una nueva Ley de Alquileres",
       "volanta": "Proyecto",
       "date": "2026-12-07T12:19:49+00:00"
-    },
-    {
-      "id": "02ec4115",
-      "image": "img/02ec4115.png",
-      "image_sha": "dd4423b03c23bb6de083a9b2035dd33a159cda12",
-      "url": "https://www.radiodos.com.ar/218220-murio-al-caer-al-vacio-en-una-estancia-del-interior-de-corrientes",
-      "title": "Murió al caer al vacío en una estancia del interior de Corrientes",
-      "volanta": "LOMAS DE VALLEJOS",
-      "date": "2026-12-07T12:01:38+00:00"
     }
   ]
 }
