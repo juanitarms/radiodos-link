@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T19:27:08+00:00",
+  "updated": "2026-12-09T20:08:32+00:00",
   "posts": [
+    {
+      "id": "266238d4",
+      "image": "img/266238d4.png",
+      "image_sha": "c8f731340bd36658d46a8f5168ecbf994e6f54ed",
+      "url": "https://www.radiodos.com.ar/218356-reprochable-exabrupto-de-un-abogado-en-pleno-debate-en-el-juicio-por-loan-pena",
+      "title": "Reprochable exabrupto de un abogado en pleno debate en el juicio por Loan Peña",
+      "volanta": "INCONCEBIBLE",
+      "date": "2026-12-09T20:08:32+00:00"
+    },
     {
       "id": "f1dda7e0",
       "image": "img/f1dda7e0.png",
@@ -531,15 +540,6 @@
       "title": "Santa Rosa: desarticularon otro \"búnker narco\" y atraparon al cabecilla",
       "volanta": "INVESTIGACIÓN",
       "date": "2026-12-07T10:56:53+00:00"
-    },
-    {
-      "id": "f8179274",
-      "image": "img/f8179274.png",
-      "image_sha": "82aaa57a13afde6f0468b19051044d5ea02d9f51",
-      "url": "https://www.radiodos.com.ar/218216-fue-denunciado-por-abusar-de-la-amiga-de-su-novia-esta-profugo",
-      "title": "Fue denunciado por abusar de la amiga de su novia: está prófugo",
-      "volanta": "BERÓN DE ASTRADA",
-      "date": "2026-12-07T10:46:29+00:00"
     }
   ]
 }
