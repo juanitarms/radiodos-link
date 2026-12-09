@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T18:21:33+00:00",
+  "updated": "2026-12-09T19:27:08+00:00",
   "posts": [
+    {
+      "id": "f1dda7e0",
+      "image": "img/f1dda7e0.png",
+      "image_sha": "8b1deb2a79eb8ed2b6985e820ede787981cec0f3",
+      "url": "https://www.radiodos.com.ar/218351-dpec-incorpora-alertas-climaticas-a-su-asistente-virtual",
+      "title": "DPEC incorpora alertas climáticas a su Asistente Virtual",
+      "volanta": "Novedad",
+      "date": "2026-12-09T19:27:08+00:00"
+    },
     {
       "id": "236b983f",
       "image": "img/236b983f.png",
@@ -531,15 +540,6 @@
       "title": "Fue denunciado por abusar de la amiga de su novia: está prófugo",
       "volanta": "BERÓN DE ASTRADA",
       "date": "2026-12-07T10:46:29+00:00"
-    },
-    {
-      "id": "87e5aff3",
-      "image": "img/87e5aff3.png",
-      "image_sha": "d450fab888d4cf3f06e4b5586a54a4afdc57a4da",
-      "url": "https://www.radiodos.com.ar/218206-el-sector-textil-cae-un-186-en-el-ano-y-las-importaciones-de-indumentaria-alcanzan-un-record",
-      "title": "El sector textil cae un 18,6% en el año y las importaciones de indumentaria alcanzan un récord",
-      "volanta": "Economía libertaria",
-      "date": "2026-12-06T21:08:58+00:00"
     }
   ]
 }
