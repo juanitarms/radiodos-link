@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T22:30:16+00:00",
+  "updated": "2026-12-09T23:06:51+00:00",
   "posts": [
+    {
+      "id": "c12f5287",
+      "image": "img/c12f5287.png",
+      "image_sha": "3335ced50699df518ad123aede03918e9fcebf0e",
+      "url": "https://www.radiodos.com.ar/218369-el-gobernador-jp-valdes-confirmo-el-bono-extraordinario-de-600-mil-pesos",
+      "title": "El gobernador JP Valdés confirmó el bono extraordinario de 600 mil pesos",
+      "volanta": "ADELANTO",
+      "date": "2026-12-09T23:06:51+00:00"
+    },
     {
       "id": "b4df8469",
       "image": "img/b4df8469.png",
@@ -531,15 +540,6 @@
       "title": "Tucumán: internaron a un bebé de 11 meses por intoxicación con cocaína",
       "volanta": "INVESTIGACIÓN",
       "date": "2026-12-07T14:40:00+00:00"
-    },
-    {
-      "id": "3366ccb4",
-      "image": "img/3366ccb4.png",
-      "image_sha": "d59ae4415febf87da59d99de8b68afcdc61ace8a",
-      "url": "https://www.radiodos.com.ar/218225-desaparicion-en-el-calafate-revelan-la-principal-hipotesis-y-que-buscan-los-investigadores",
-      "title": "Desaparición en El Calafate: revelan la principal hipótesis y qué buscan los investigadores",
-      "volanta": "LA JOVEN TURISTA ES DE TIGRE",
-      "date": "2026-12-07T14:27:42+00:00"
     }
   ]
 }
