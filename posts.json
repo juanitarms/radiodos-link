@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T21:04:30+00:00",
+  "updated": "2026-12-09T21:07:46+00:00",
   "posts": [
+    {
+      "id": "3ae2e160",
+      "image": "img/3ae2e160.png",
+      "image_sha": "4e6fac16bb0f50f5e5fd66dfa6574206a8600ba6",
+      "url": "https://www.radiodos.com.ar/218352-ganarle-a-la-pantalla-la-gimnasia-ritmica-como-aliada-para-alejar-a-los-chicos-del-celular-y-tablet",
+      "title": "Ganarle a la pantalla: La gimnasia rítmica como aliada para alejar a los chicos del celular y tablet",
+      "volanta": "Un flagelo moderno",
+      "date": "2026-12-09T21:07:46+00:00"
+    },
     {
       "id": "2d5663e9",
       "image": "img/2d5663e9.png",
@@ -531,15 +540,6 @@
       "title": "Chaco: salió de un boliche, se descompensó y murió",
       "volanta": "TENIA 58 AÑOS",
       "date": "2026-12-07T13:49:27+00:00"
-    },
-    {
-      "id": "296cfe4f",
-      "image": "img/296cfe4f.png",
-      "image_sha": "f4e8824496049608bac5c52dbed0d06d7711be3e",
-      "url": "https://www.radiodos.com.ar/218229-otra-vez-fentanilo-contaminado-la-anmat-ordeno-inmovilizar-un-lote-en-mal-estado",
-      "title": "¿Otra vez fentanilo contaminado?: la Anmat ordenó inmovilizar un lote en mal estado",
-      "volanta": "INVESTIGACIÓN",
-      "date": "2026-12-07T13:07:59+00:00"
     }
   ]
 }
