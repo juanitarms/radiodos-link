@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T10:16:01+00:00",
+  "updated": "2026-12-09T10:46:54+00:00",
   "posts": [
+    {
+      "id": "b8b79532",
+      "image": "img/b8b79532.png",
+      "image_sha": "f1e73555f2f5f9da8984ff61f3e3fa92afd52e7c",
+      "url": "https://www.radiodos.com.ar/218301-juicio-por-la-desaparicion-de-loan-hoy-declaran-siete-testigos",
+      "title": "Juicio por la desaparición de Loan: hoy declaran siete testigos",
+      "volanta": "AUDIENCIA",
+      "date": "2026-12-09T10:46:54+00:00"
+    },
     {
       "id": "6d89f3b3",
       "image": "img/6d89f3b3.png",
@@ -531,15 +540,6 @@
       "title": "El intendente Polich supervisó el avance de una importante obra pluvial para mejorar el escurrimiento en un barrio de Corrientes",
       "volanta": "OBRA PÚBLICA",
       "date": "2026-12-04T21:43:34+00:00"
-    },
-    {
-      "id": "e91509d0",
-      "image": "img/e91509d0.png",
-      "image_sha": "8fd01d50dd7c431ee41b60fe0f0d8e5c3869ed45",
-      "url": "https://www.radiodos.com.ar/218155-vacaciones-en-brasil-pagar-directamente-con-pesos-a-traves-de-pix-puede-resultar-mas-caro",
-      "title": "Vacaciones en Brasil: pagar directamente con pesos a través de Pix puede resultar más caro",
-      "volanta": "INFORME",
-      "date": "2026-12-04T20:53:34+00:00"
     }
   ]
 }
