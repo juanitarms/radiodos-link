@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T15:18:18+00:00",
+  "updated": "2026-12-09T17:17:46+00:00",
   "posts": [
+    {
+      "id": "7bd98049",
+      "image": "img/7bd98049.png",
+      "image_sha": "5c99b12ae978143bc2fb08d0898fa54b1ec7390c",
+      "url": "https://www.radiodos.com.ar/218346-corrientes-registro-un-impacto-economico-cercano-a-los-7-mil-millones-por-la-actividad-turistica",
+      "title": "Corrientes registró un impacto económico cercano a los $7 mil millones por la actividad turística",
+      "volanta": "FIN DE SEMANA LARGO",
+      "date": "2026-12-09T17:17:46+00:00"
+    },
     {
       "id": "a01d6774",
       "image": "img/a01d6774.png",
@@ -531,15 +540,6 @@
       "title": "Súper Niño: especialistas alertan ante el riesgo de la propagación del dengue",
       "volanta": "SALUD",
       "date": "2026-12-06T13:54:48+00:00"
-    },
-    {
-      "id": "2fbe4960",
-      "image": "img/2fbe4960.png",
-      "image_sha": "bdc626b9052248f332371233abe74f5fc3e464ab",
-      "url": "https://www.radiodos.com.ar/218200-murio-un-cabo-primero-de-la-policia-de-corrientes-en-un-siniestro-vial",
-      "title": "Murió un cabo primero de la Policía de Corrientes en un siniestro vial",
-      "volanta": "TRAGEDIA EN RUTA 5",
-      "date": "2026-12-06T13:42:44+00:00"
     }
   ]
 }
