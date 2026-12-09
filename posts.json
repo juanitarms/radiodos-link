@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T21:07:46+00:00",
+  "updated": "2026-12-09T22:29:41+00:00",
   "posts": [
+    {
+      "id": "0e1f60a3",
+      "image": "img/0e1f60a3.png",
+      "image_sha": "1289d7a8eeca7bdbc81c4d9115b99dca95f08bd2",
+      "url": "https://www.radiodos.com.ar/218363-jueces-de-garantias-reclaman-al-superior-tribunal-equiparacion-legal-y-presupuestaria",
+      "title": "Jueces de Garantías reclaman al Superior Tribunal equiparación legal y presupuestaria",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-09T22:29:41+00:00"
+    },
     {
       "id": "3ae2e160",
       "image": "img/3ae2e160.png",
@@ -531,15 +540,6 @@
       "title": "Milei celebra tres años de gestión: inaugura un polo en Mar del Plata y viaja al G20 en Miami",
       "volanta": "PRESIDENTE",
       "date": "2026-12-07T14:10:22+00:00"
-    },
-    {
-      "id": "85aea82e",
-      "image": "img/85aea82e.png",
-      "image_sha": "4ab35fafa0ffda2d8fafdfa5a38ce7f50e40c6ba",
-      "url": "https://www.radiodos.com.ar/218233-chaco-salio-de-un-boliche-se-descompenso-y-murio",
-      "title": "Chaco: salió de un boliche, se descompensó y murió",
-      "volanta": "TENIA 58 AÑOS",
-      "date": "2026-12-07T13:49:27+00:00"
     }
   ]
 }
