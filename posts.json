@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T23:06:51+00:00",
+  "updated": "2026-12-09T23:13:35+00:00",
   "posts": [
+    {
+      "id": "0ea47db4",
+      "image": "img/0ea47db4.png",
+      "image_sha": "340bccb353c16a901e0085c2c88854594576fab6",
+      "url": "https://www.radiodos.com.ar/218371-una-motociclista-embistio-a-un-hombre-que-debio-ser-hospitalizado-de-urgencia",
+      "title": "Una motociclista embistió a un hombre, que debió ser hospitalizado de urgencia",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-09T23:13:35+00:00"
+    },
     {
       "id": "c12f5287",
       "image": "img/c12f5287.png",
@@ -531,15 +540,6 @@
       "title": "Alerta amarilla para mañana: se esperan tormentas fuertes en casi toda la provincia",
       "volanta": "PRONÓSTICO",
       "date": "2026-12-07T15:04:33+00:00"
-    },
-    {
-      "id": "08c7e7a8",
-      "image": "img/08c7e7a8.png",
-      "image_sha": "1752a9e030c0ab0a36f7e9ae68b272a018b23c76",
-      "url": "https://www.radiodos.com.ar/218231-tucuman-internaron-a-un-bebe-de-11-meses-por-intoxicacion-con-cocaina",
-      "title": "Tucumán: internaron a un bebé de 11 meses por intoxicación con cocaína",
-      "volanta": "INVESTIGACIÓN",
-      "date": "2026-12-07T14:40:00+00:00"
     }
   ]
 }
