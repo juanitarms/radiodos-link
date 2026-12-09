@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T18:20:54+00:00",
+  "updated": "2026-12-09T18:21:33+00:00",
   "posts": [
+    {
+      "id": "236b983f",
+      "image": "img/236b983f.png",
+      "image_sha": "e8f35bc0aa140445fa3106ca1031086d39343425",
+      "url": "https://www.radiodos.com.ar/218345-cruz-roja-argentina-se-suma-a-latinoamerica-unida-dona-sangre",
+      "title": "Cruz Roja Argentina se suma a \"Latinoamérica Unida Dona Sangre\"",
+      "volanta": "Filial Corrientes",
+      "date": "2026-12-09T18:21:33+00:00"
+    },
     {
       "id": "3ed31fae",
       "image": "img/3ed31fae.png",
@@ -531,15 +540,6 @@
       "title": "El sector textil cae un 18,6% en el año y las importaciones de indumentaria alcanzan un récord",
       "volanta": "Economía libertaria",
       "date": "2026-12-06T21:08:58+00:00"
-    },
-    {
-      "id": "52e8f49a",
-      "image": "img/52e8f49a.png",
-      "image_sha": "2e4b9b08261abe119797560134874edc517bdc03",
-      "url": "https://www.radiodos.com.ar/218204-apunalaron-a-un-joven-de-22-anos-a-la-salida-de-un-boliche-y-detuvieron-a-tres-sospechosos",
-      "title": "Apuñalaron a un joven de 22 años a la salida de un boliche y detuvieron a tres sospechosos",
-      "volanta": "Violencia en Corrientes",
-      "date": "2026-12-06T21:08:11+00:00"
     }
   ]
 }
