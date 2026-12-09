@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T20:33:25+00:00",
+  "updated": "2026-12-09T20:34:00+00:00",
   "posts": [
+    {
+      "id": "c1afda60",
+      "image": "img/c1afda60.png",
+      "image_sha": "acb1361b6b3ef8f821704316b772c275dccfa71d",
+      "url": "https://www.radiodos.com.ar/218359-el-cin-rechazo-negociar-por-fuera-de-la-ley-y-exigio-11-billones-para-el-presupuesto-universitario-2027",
+      "title": "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para el presupuesto universitario 2027",
+      "volanta": "Continúa el reclamo",
+      "date": "2026-12-09T20:34:00+00:00"
+    },
     {
       "id": "96026a53",
       "image": "img/96026a53.png",
@@ -531,15 +540,6 @@
       "title": "Murió al caer al vacío en una estancia del interior de Corrientes",
       "volanta": "LOMAS DE VALLEJOS",
       "date": "2026-12-07T12:01:38+00:00"
-    },
-    {
-      "id": "06720458",
-      "image": "img/06720458.png",
-      "image_sha": "68cf08c9926250bfcef35b6a30b9b1e68702c58e",
-      "url": "https://www.radiodos.com.ar/218222-la-legislatura-de-corrientes-tendra-una-semana-de-actividad-en-el-marco-del-periodo-extraordinario",
-      "title": "La Legislatura de Corrientes tendrá una semana de actividad en el marco del período extraordinario",
-      "volanta": "AGENDA LEGISLATIVA",
-      "date": "2026-12-07T11:35:25+00:00"
     }
   ]
 }
