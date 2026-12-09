@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T17:18:55+00:00",
+  "updated": "2026-12-09T18:20:23+00:00",
   "posts": [
+    {
+      "id": "9664867e",
+      "image": "img/9664867e.png",
+      "image_sha": "63f5cb7c61a2cc77413d3a17e2be2ad640a0c840",
+      "url": "https://www.radiodos.com.ar/218349-este-miercoles-9-de-diciembre-abrieron-las-inscripciones-en-idiomas-unne",
+      "title": "Este miércoles 9 de diciembre abrieron las inscripciones en Idiomas UNNE",
+      "volanta": "EXTENSIÓN",
+      "date": "2026-12-09T18:20:23+00:00"
+    },
     {
       "id": "58ce7aa4",
       "image": "img/58ce7aa4.png",
@@ -531,15 +540,6 @@
       "title": "Las ventas minoristas bajaron 1,2% interanual en noviembre, pero sumaron otra suba mensual",
       "volanta": "economía",
       "date": "2026-12-06T18:23:15+00:00"
-    },
-    {
-      "id": "839285c9",
-      "image": "img/839285c9.png",
-      "image_sha": "2500174eee86e5b3f23585140e5615367b965923",
-      "url": "https://www.radiodos.com.ar/218202-el-gobernador-acompano-la-primera-noche-de-la-fiesta-nacional-del-folklore-correntino",
-      "title": "El Gobernador acompañó la primera noche de la Fiesta Nacional del Folklore Correntino",
-      "volanta": "en Santo Tomé",
-      "date": "2026-12-06T18:22:37+00:00"
     }
   ]
 }
