@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T20:08:32+00:00",
+  "updated": "2026-12-09T20:09:03+00:00",
   "posts": [
+    {
+      "id": "56dc1382",
+      "image": "img/56dc1382.png",
+      "image_sha": "27dd040837973cdbde81dd60503364c64561ba3f",
+      "url": "https://www.radiodos.com.ar/218354-copa-intercontinental-con-gol-del-correntino-lopez-palmeiras-gano-y-logro-el-derbi-de-las-americas",
+      "title": "Copa Intercontinental: Con gol del correntino López, Palmeiras ganó y logró el Derbi de Las Américas",
+      "volanta": "Fue 2 a 1",
+      "date": "2026-12-09T20:09:03+00:00"
+    },
     {
       "id": "266238d4",
       "image": "img/266238d4.png",
@@ -531,15 +540,6 @@
       "title": "Una mujer de 81 años murió atropellada por un motociclista menor de edad",
       "volanta": "EMPEDRADO",
       "date": "2026-12-07T11:09:29+00:00"
-    },
-    {
-      "id": "bb453813",
-      "image": "img/bb453813.png",
-      "image_sha": "2b7c131af070fbd0785c351c1406bb05e4cba72e",
-      "url": "https://www.radiodos.com.ar/218217-santa-rosa-desarticularon-otro-bunker-narco-y-atraparon-al-cabecilla",
-      "title": "Santa Rosa: desarticularon otro \"búnker narco\" y atraparon al cabecilla",
-      "volanta": "INVESTIGACIÓN",
-      "date": "2026-12-07T10:56:53+00:00"
     }
   ]
 }
