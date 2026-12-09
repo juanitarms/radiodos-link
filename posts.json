@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T23:13:35+00:00",
+  "updated": "2026-12-09T23:24:59+00:00",
   "posts": [
+    {
+      "id": "9d34f262",
+      "image": "img/9d34f262.png",
+      "image_sha": "5f195db4e51cab27e111cc536d8c94dc67251bf3",
+      "url": "https://www.radiodos.com.ar/218370-el-eternauta-revelaron-nuevos-detalles-sobre-la-segunda-temporada-de-la-serie",
+      "title": "El Eternauta: revelaron nuevos detalles sobre la segunda temporada de la serie",
+      "volanta": "ENTRETENIMIENTO",
+      "date": "2026-12-09T23:24:59+00:00"
+    },
     {
       "id": "0ea47db4",
       "image": "img/0ea47db4.png",
@@ -531,15 +540,6 @@
       "title": "Informe de la represa Yacyretá:  se anuncia creciente de ríos para esta semana",
       "volanta": "INFORME HIDROLÓGICO",
       "date": "2026-12-07T16:26:12+00:00"
-    },
-    {
-      "id": "3393ecbd",
-      "image": "img/3393ecbd.png",
-      "image_sha": "84d9fc8ff652eb1f12fa4ec8874b90d6c6fa0e92",
-      "url": "https://www.radiodos.com.ar/218234-alerta-amarilla-para-manana-se-esperan-tormentas-fuertes-en-casi-toda-la-provincia",
-      "title": "Alerta amarilla para mañana: se esperan tormentas fuertes en casi toda la provincia",
-      "volanta": "PRONÓSTICO",
-      "date": "2026-12-07T15:04:33+00:00"
     }
   ]
 }
