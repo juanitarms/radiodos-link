@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T22:29:41+00:00",
+  "updated": "2026-12-09T22:30:16+00:00",
   "posts": [
+    {
+      "id": "b4df8469",
+      "image": "img/b4df8469.png",
+      "image_sha": "eb50e42d1e0c67717d974c4018f05352f133e254",
+      "url": "https://www.radiodos.com.ar/218365-serios-inconvenientes-por-rafagas-de-viento-de-cerca-90-km-por-hora-en-localidad-de-corrientes",
+      "title": "Serios inconvenientes por ráfagas de viento de cerca 90 km por hora en localidad de Corrientes",
+      "volanta": "DAÑOS",
+      "date": "2026-12-09T22:30:16+00:00"
+    },
     {
       "id": "0e1f60a3",
       "image": "img/0e1f60a3.png",
@@ -531,15 +540,6 @@
       "title": "Desaparición en El Calafate: revelan la principal hipótesis y qué buscan los investigadores",
       "volanta": "LA JOVEN TURISTA ES DE TIGRE",
       "date": "2026-12-07T14:27:42+00:00"
-    },
-    {
-      "id": "df4af930",
-      "image": "img/df4af930.png",
-      "image_sha": "24e958afc7e2f89fcb6d1cf8df56c028bd616d8b",
-      "url": "https://www.radiodos.com.ar/218228-milei-celebra-tres-anos-de-gestion-inaugura-un-polo-en-mar-del-plata-y-viaja-al-g20-en-miami",
-      "title": "Milei celebra tres años de gestión: inaugura un polo en Mar del Plata y viaja al G20 en Miami",
-      "volanta": "PRESIDENTE",
-      "date": "2026-12-07T14:10:22+00:00"
     }
   ]
 }
