@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T12:22:39+00:00",
+  "updated": "2026-12-09T12:49:13+00:00",
   "posts": [
+    {
+      "id": "d8ad2943",
+      "image": "img/d8ad2943.png",
+      "image_sha": "51ebcf588e4d51a88e967b96daa95fc8600d17b3",
+      "url": "https://www.radiodos.com.ar/218318-el-gobierno-nacional-establecio-un-aumento-del-salario-minimo-vital-y-movil-para-enero-de-2027",
+      "title": "El Gobierno Nacional estableció un aumento del Salario Mínimo Vital y Móvil para enero de 2027",
+      "volanta": "POR DECRETO",
+      "date": "2026-12-09T12:49:13+00:00"
+    },
     {
       "id": "1797146f",
       "image": "img/1797146f.png",
@@ -531,15 +540,6 @@
       "title": "El particular retrato de Ander Herrera sobre Riquelme como presidente de Boca: \"Es un futbolista más\"",
       "volanta": "A seis meses de su salida",
       "date": "2026-12-04T22:37:59+00:00"
-    },
-    {
-      "id": "2cf4602a",
-      "image": "img/2cf4602a.png",
-      "image_sha": "755b207a2c13692f2a650c4ade4e6b4509e1c9b0",
-      "url": "https://www.radiodos.com.ar/218160-condenaron-a-una-mujer-por-manosear-a-una-mujer-en-un-colectivo",
-      "title": "Condenaron a una mujer por manosear a una mujer en un colectivo",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-04T22:36:48+00:00"
     }
   ]
 }
