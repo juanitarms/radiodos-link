@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T20:34:34+00:00",
+  "updated": "2026-12-09T21:03:22+00:00",
   "posts": [
+    {
+      "id": "fedc8c53",
+      "image": "img/fedc8c53.png",
+      "image_sha": "8d6a24ae343ba1e6791e29036cd67a0a8d272ebf",
+      "url": "https://www.radiodos.com.ar/218361-brasil-un-hombre-encapuchado-acribillo-a-un-alcalde-derechista-en-plena-calle",
+      "title": "Brasil: un hombre encapuchado acribilló a un alcalde derechista en plena calle",
+      "volanta": "Conmoción",
+      "date": "2026-12-09T21:03:22+00:00"
+    },
     {
       "id": "1d710939",
       "image": "img/1d710939.png",
@@ -531,15 +540,6 @@
       "title": "Feriados: cómo serán los servicios municipales hoy y mañana",
       "volanta": "CORRIENTES",
       "date": "2026-12-07T12:41:20+00:00"
-    },
-    {
-      "id": "09f56f82",
-      "image": "img/09f56f82.png",
-      "image_sha": "ea1a5cc0170b113d49f87c0b1e07a495d277374b",
-      "url": "https://www.radiodos.com.ar/218223-en-corrientes-inquilinos-buscan-avanzar-con-una-nueva-ley-de-alquileres",
-      "title": "En Corrientes, inquilinos buscan avanzar con una nueva Ley de Alquileres",
-      "volanta": "Proyecto",
-      "date": "2026-12-07T12:19:49+00:00"
     }
   ]
 }
