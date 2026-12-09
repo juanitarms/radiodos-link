@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T13:23:23+00:00",
+  "updated": "2026-12-09T13:48:19+00:00",
   "posts": [
+    {
+      "id": "ec312e03",
+      "image": "img/ec312e03.png",
+      "image_sha": "b0ca814861ff81b21cc629138d11613b559e67c1",
+      "url": "https://www.radiodos.com.ar/218322-paraguay-un-empresario-argentino-murio-durante-el-fuerte-temporal",
+      "title": "Paraguay: un empresario argentino murió durante el fuerte temporal",
+      "volanta": "TRAGEDIA",
+      "date": "2026-12-09T13:48:19+00:00"
+    },
     {
       "id": "8cd3dbe7",
       "image": "img/8cd3dbe7.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: conocé las propuestas de La Muni para disfrutar del fin de semana largo",
       "volanta": "DE TODO",
       "date": "2026-12-05T13:34:17+00:00"
-    },
-    {
-      "id": "5c4693b6",
-      "image": "img/5c4693b6.png",
-      "image_sha": "e52815369c618d7f3e51f0356002780ab8674d31",
-      "url": "https://www.radiodos.com.ar/218162-avanza-una-importante-obra-pluvial-para-mejorar-el-escurrimiento-en-el-barrio-irupe",
-      "title": "Avanza una importante obra pluvial para mejorar el escurrimiento en el barrio Irupé",
-      "volanta": "OBRA PÚBLICA",
-      "date": "2026-12-04T22:50:04+00:00"
     }
   ]
 }
