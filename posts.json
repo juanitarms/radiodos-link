@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T20:09:03+00:00",
+  "updated": "2026-12-09T20:33:25+00:00",
   "posts": [
+    {
+      "id": "96026a53",
+      "image": "img/96026a53.png",
+      "image_sha": "93798063d72d0913de909b6454d5a74179345ff4",
+      "url": "https://www.radiodos.com.ar/218357-caso-loan-que-declaro-la-joven-que-viajo-con-carlos-perez-y-victoria-caillava-entre-corrientes-y-9-de-julio",
+      "title": "Caso Loan: Qué declaró la joven que viajó con Carlos Pérez y Victoria Caillava entre Corrientes y 9 de Julio",
+      "volanta": "Nueva audiencia",
+      "date": "2026-12-09T20:33:25+00:00"
+    },
     {
       "id": "56dc1382",
       "image": "img/56dc1382.png",
@@ -531,15 +540,6 @@
       "title": "La Legislatura de Corrientes tendrá una semana de actividad en el marco del período extraordinario",
       "volanta": "AGENDA LEGISLATIVA",
       "date": "2026-12-07T11:35:25+00:00"
-    },
-    {
-      "id": "e0e81525",
-      "image": "img/e0e81525.png",
-      "image_sha": "b49eaf346f0c30e8bfdd1ecbe38e6c36c8d47ff1",
-      "url": "https://www.radiodos.com.ar/218218-una-mujer-de-81-anos-murio-atropellada-por-un-motociclista-menor-de-edad",
-      "title": "Una mujer de 81 años murió atropellada por un motociclista menor de edad",
-      "volanta": "EMPEDRADO",
-      "date": "2026-12-07T11:09:29+00:00"
     }
   ]
 }
