@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T14:26:58+00:00",
+  "updated": "2026-12-09T15:18:18+00:00",
   "posts": [
+    {
+      "id": "a01d6774",
+      "image": "img/a01d6774.png",
+      "image_sha": "3cee3abaf69fd200f744a2a7160c411d382662a2",
+      "url": "https://www.radiodos.com.ar/218337-soledad-pastorutti-lanzo-alma-misionera-y-donara-todas-las-regalias-a-causas-solidarias",
+      "title": "Soledad Pastorutti lanzó \"Alma Misionera\" y donará todas las regalías a causas solidarias",
+      "volanta": "TEMAZO",
+      "date": "2026-12-09T15:18:18+00:00"
+    },
     {
       "id": "60a86a37",
       "image": "img/60a86a37.png",
@@ -531,15 +540,6 @@
       "title": "Murió un cabo primero de la Policía de Corrientes en un siniestro vial",
       "volanta": "TRAGEDIA EN RUTA 5",
       "date": "2026-12-06T13:42:44+00:00"
-    },
-    {
-      "id": "053737bf",
-      "image": "img/053737bf.png",
-      "image_sha": "40b94811b1af40c8aacb71c435c5d367ae74a585",
-      "url": "https://www.radiodos.com.ar/218198-abcc-regatas-se-quedo-con-un-triunfazo-y-pego-primero-en-la-final-del-oficial",
-      "title": "ABCC: Regatas se quedó con un triunfazo  y pegó primero en la final del Oficial",
-      "volanta": "Fue 81 a 79",
-      "date": "2026-12-06T13:08:45+00:00"
     }
   ]
 }
