@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T11:55:00+00:00",
+  "updated": "2026-12-09T12:22:39+00:00",
   "posts": [
+    {
+      "id": "1797146f",
+      "image": "img/1797146f.png",
+      "image_sha": "fe0683bec1ba5a2860884b52ba4cce633b041c6b",
+      "url": "https://www.radiodos.com.ar/218312-javier-milei-encabeza-en-el-banco-central-la-promulgacion-de-la-reforma-de-su-carta-organica",
+      "title": "Javier Milei encabeza en el Banco Central la promulgación de la reforma de su Carta Orgánica",
+      "volanta": "Acto",
+      "date": "2026-12-09T12:22:39+00:00"
+    },
     {
       "id": "23c9ab5d",
       "image": "img/23c9ab5d.png",
@@ -531,15 +540,6 @@
       "title": "Condenaron a una mujer por manosear a una mujer en un colectivo",
       "volanta": "CORRIENTES",
       "date": "2026-12-04T22:36:48+00:00"
-    },
-    {
-      "id": "a2c7470e",
-      "image": "img/a2c7470e.png",
-      "image_sha": "b642152fe77f4f68df676f3c25cbc846fd53db7b",
-      "url": "https://www.radiodos.com.ar/218156-mls-como-se-jugara-la-fase-regular-y-que-pasara-con-los-playoffs-con-el-nuevo-formato-para-2027",
-      "title": "MLS: ¿Cómo se jugará la fase regular y qué pasará con los playoffs con el nuevo formato para 2027?",
-      "volanta": "Divisiones de seis equipos",
-      "date": "2026-12-04T21:44:41+00:00"
     }
   ]
 }
