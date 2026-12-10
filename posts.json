@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T21:59:58+00:00",
+  "updated": "2026-12-10T22:00:37+00:00",
   "posts": [
+    {
+      "id": "04a6a6da",
+      "image": "img/04a6a6da.png",
+      "image_sha": "d74aaf9a2033c82bfbb32e6735417890f38a1361",
+      "url": "https://www.radiodos.com.ar/218435-el-senado-de-corrientes-aprobo-el-pliego-de-ortega-para-el-stj-y-acordo-la-llegada-del-nuevo-fiscal-de-estado",
+      "title": "El Senado de Corrientes aprobó el pliego de Ortega para el STJ y acordó la llegada del nuevo Fiscal de Estado",
+      "volanta": "ADELANTO",
+      "date": "2026-12-10T22:00:37+00:00"
+    },
     {
       "id": "0742eeec",
       "image": "img/0742eeec.png",
@@ -531,15 +540,6 @@
       "title": "Un alumno sufrió una lesión tras una agresión en la escuela y su familia pide respuestas",
       "volanta": "CORRIENTES",
       "date": "2026-12-08T21:52:50+00:00"
-    },
-    {
-      "id": "08aa00b4",
-      "image": "img/08aa00b4.png",
-      "image_sha": "7cd00bca003de0849535d4f08e159787db668bd3",
-      "url": "https://www.radiodos.com.ar/218290-encontraron-muerta-a-la-turista-desaparecida-hace-ocho-dias",
-      "title": "Encontraron muerta a la turista desaparecida hace ocho días",
-      "volanta": "Lame",
-      "date": "2026-12-08T21:23:27+00:00"
     }
   ]
 }
