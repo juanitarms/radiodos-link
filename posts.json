@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T23:44:47+00:00",
+  "updated": "2026-12-10T23:45:48+00:00",
   "posts": [
+    {
+      "id": "8af47174",
+      "image": "img/8af47174.png",
+      "image_sha": "825e5c719029c5fc80b86e98a6e73335ae8cc3fa",
+      "url": "https://www.radiodos.com.ar/218440-confirmaron-la-identidad-de-un-joven-desaparecido-durante-la-ultima-dictadura-militar",
+      "title": "Confirmaron la identidad de un joven desaparecido durante la última dictadura militar",
+      "volanta": "MAR DEL PLATA",
+      "date": "2026-12-10T23:45:48+00:00"
+    },
     {
       "id": "fab0d1b4",
       "image": "img/fab0d1b4.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes en alerta de nivel amarillo por tormentas fuertes",
       "volanta": "PRONÓSTICO",
       "date": "2026-12-09T11:23:19+00:00"
-    },
-    {
-      "id": "b8b79532",
-      "image": "img/b8b79532.png",
-      "image_sha": "f1e73555f2f5f9da8984ff61f3e3fa92afd52e7c",
-      "url": "https://www.radiodos.com.ar/218301-juicio-por-la-desaparicion-de-loan-hoy-declaran-siete-testigos",
-      "title": "Juicio por la desaparición de Loan: hoy declaran siete testigos",
-      "volanta": "AUDIENCIA",
-      "date": "2026-12-09T10:46:54+00:00"
     }
   ]
 }
