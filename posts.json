@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T12:52:17+00:00",
+  "updated": "2026-12-10T13:09:22+00:00",
   "posts": [
+    {
+      "id": "cf1fe3b2",
+      "image": "img/cf1fe3b2.png",
+      "image_sha": "6481bc28a567beef5973303321724755c5d553ac",
+      "url": "https://www.radiodos.com.ar/218389-buscan-a-un-adolescente-que-se-ausento-de-su-hogar",
+      "title": "Buscan a un adolescente que se ausentó de su hogar",
+      "volanta": "COMISARIA PRIMERA DE LA MUJER Y EL MENOR",
+      "date": "2026-12-10T13:09:22+00:00"
+    },
     {
       "id": "ddf5b561",
       "image": "img/ddf5b561.png",
@@ -531,15 +540,6 @@
       "title": "Barrio Las Tejas: violentaron accesos de una casa y robaron mientras dormían",
       "volanta": "Inseguridad",
       "date": "2026-12-07T22:39:05+00:00"
-    },
-    {
-      "id": "f08fa095",
-      "image": "img/f08fa095.png",
-      "image_sha": "5fd669b3b1fb47c4dda395953c1804e086f0a129",
-      "url": "https://www.radiodos.com.ar/218241-el-trece-confirmo-la-fecha-del-esperado-regreso-de-mirtha-legrand-con-una-mesa-muy-especial",
-      "title": "El Trece confirmó la fecha del esperado regreso de Mirtha Legrand con una mesa muy especial",
-      "volanta": "¡Vuelve la Chiqui!",
-      "date": "2026-12-07T22:22:31+00:00"
     }
   ]
 }
