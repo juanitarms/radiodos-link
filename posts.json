@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T12:27:02+00:00",
+  "updated": "2026-12-10T12:52:17+00:00",
   "posts": [
+    {
+      "id": "ddf5b561",
+      "image": "img/ddf5b561.png",
+      "image_sha": "aeb0023695727d52cbadf148cd09b1413c2d0307",
+      "url": "https://www.radiodos.com.ar/218385-internaron-a-un-hombre-en-el-hospital-llano-y-provoco-danos-en-una-ventana",
+      "title": "Internaron a un hombre en el Hospital Llano y provocó daños en una ventana",
+      "volanta": "ESTABA DEMORADO",
+      "date": "2026-12-10T12:52:17+00:00"
+    },
     {
       "id": "66e3ed37",
       "image": "img/66e3ed37.png",
@@ -531,15 +540,6 @@
       "title": "El Trece confirmó la fecha del esperado regreso de Mirtha Legrand con una mesa muy especial",
       "volanta": "¡Vuelve la Chiqui!",
       "date": "2026-12-07T22:22:31+00:00"
-    },
-    {
-      "id": "f99503ee",
-      "image": "img/f99503ee.png",
-      "image_sha": "638a5db781c847f9dfd00d755d7499142c80caa4",
-      "url": "https://www.radiodos.com.ar/218242-detuvieron-a-un-hombre-acusado-de-estafar-a-ganaderos-por-mas-de-1000-millones",
-      "title": "Detuvieron a un hombre acusado de estafar a ganaderos por más de $1.000 millones",
-      "volanta": "La Cruz",
-      "date": "2026-12-07T22:12:08+00:00"
     }
   ]
 }
