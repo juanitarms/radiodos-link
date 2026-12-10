@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T13:09:22+00:00",
+  "updated": "2026-12-10T13:37:27+00:00",
   "posts": [
+    {
+      "id": "47beb421",
+      "image": "img/47beb421.png",
+      "image_sha": "46e1e563327e9dc645cb48c8b5605634156e0e4e",
+      "url": "https://www.radiodos.com.ar/218390-malvinas-presentaron-un-proyecto-para-reconocer-como-veteranos-a-quienes-participaron-desde-el-continente",
+      "title": "Malvinas: presentaron un proyecto para reconocer como veteranos a quienes participaron desde el continente",
+      "volanta": "RECLAMO",
+      "date": "2026-12-10T13:37:27+00:00"
+    },
     {
       "id": "cf1fe3b2",
       "image": "img/cf1fe3b2.png",
@@ -531,15 +540,6 @@
       "title": "Balcarce: impresionante choque entre un camión y una combi dejó al menos 15 heridos",
       "volanta": "CASI UNA TRAGEDIA",
       "date": "2026-12-08T13:14:52+00:00"
-    },
-    {
-      "id": "c4306fff",
-      "image": "img/c4306fff.png",
-      "image_sha": "f90500c2a85d34ff23fec111eb9b107375ddb54a",
-      "url": "https://www.radiodos.com.ar/218245-barrio-las-tejas-violentaron-accesos-de-una-casa-y-robaron-mientras-dormian",
-      "title": "Barrio Las Tejas: violentaron accesos de una casa y robaron mientras dormían",
-      "volanta": "Inseguridad",
-      "date": "2026-12-07T22:39:05+00:00"
     }
   ]
 }
