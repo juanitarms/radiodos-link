@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T12:11:21+00:00",
+  "updated": "2026-12-10T12:27:02+00:00",
   "posts": [
+    {
+      "id": "66e3ed37",
+      "image": "img/66e3ed37.png",
+      "image_sha": "57c4995203ae0c3690c542f2cc3da30743f3b476",
+      "url": "https://www.radiodos.com.ar/218386-motociclista-herida-tras-un-choque-en-rotonda-poncho-verde",
+      "title": "Motociclista herida tras un choque en rotonda Poncho Verde",
+      "volanta": "ESTA MAÑANA",
+      "date": "2026-12-10T12:27:02+00:00"
+    },
     {
       "id": "28a1b2a3",
       "image": "img/28a1b2a3.png",
@@ -531,15 +540,6 @@
       "title": "Detuvieron a un hombre acusado de estafar a ganaderos por más de $1.000 millones",
       "volanta": "La Cruz",
       "date": "2026-12-07T22:12:08+00:00"
-    },
-    {
-      "id": "b2449119",
-      "image": "img/b2449119.png",
-      "image_sha": "7599dc387fda6d3fae4506cc7e2102c6b854c2c2",
-      "url": "https://www.radiodos.com.ar/218238-con-camaras-y-megafonos-el-municipio-refuerza-el-cuidado-de-plazas-y-espacios-publicos-de-corrientes",
-      "title": "Con cámaras y megáfonos, el Municipio refuerza el cuidado de plazas y espacios públicos de Corrientes",
-      "volanta": "CONVIVENCIA",
-      "date": "2026-12-07T22:11:28+00:00"
     }
   ]
 }
