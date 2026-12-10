@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T16:14:23+00:00",
+  "updated": "2026-12-10T16:14:59+00:00",
   "posts": [
+    {
+      "id": "44181d14",
+      "image": "img/44181d14.png",
+      "image_sha": "185306db2d4ab7f7d772ff5a1cc9d274d0491ff6",
+      "url": "https://www.radiodos.com.ar/218407-la-burlona-respuesta-de-duki-cuando-le-consultaron-si-asistira-con-emilia-mernes-a-la-boda-de-tini-stoessel",
+      "title": "La burlona respuesta de Duki cuando le consultaron si asistirá con Emilia Mernes a la boda de Tini Stoessel",
+      "volanta": "PICANTE",
+      "date": "2026-12-10T16:14:59+00:00"
+    },
     {
       "id": "f0d2f77b",
       "image": "img/f0d2f77b.png",
@@ -531,15 +540,6 @@
       "title": "Avenida Brasil 2 tiene fecha de estreno confirmada: cuándo sale y qué pasa con la transmisión en Argentina",
       "volanta": "MUY ESPERADO",
       "date": "2026-12-08T14:44:47+00:00"
-    },
-    {
-      "id": "01083f08",
-      "image": "img/01083f08.png",
-      "image_sha": "bdf973de7847ebe108c8fefc87ea69086867d04e",
-      "url": "https://www.radiodos.com.ar/218279-cambio-la-prevision-y-la-omm-advierte-que-el-nino-convertira-al-planeta-en-una-olla-hasta-marzo-de-2027",
-      "title": "Cambió la previsión y la OMM advierte que El Niño convertirá al planeta en una olla hasta marzo de 2027",
-      "volanta": "PREVENCIÓN",
-      "date": "2026-12-08T14:26:57+00:00"
     }
   ]
 }
