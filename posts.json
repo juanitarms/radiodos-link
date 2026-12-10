@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T11:35:30+00:00",
+  "updated": "2026-12-10T12:11:21+00:00",
   "posts": [
+    {
+      "id": "28a1b2a3",
+      "image": "img/28a1b2a3.png",
+      "image_sha": "3a6635e24b771905bb67f3e0b92c413290ce113f",
+      "url": "https://www.radiodos.com.ar/218382-la-provincia-de-corrientes-lanzo-su-ecosistema-de-transformacion-digital-para-simplificar-el-acceso-a-tramites-servicios-e-informacion",
+      "title": "La provincia de Corrientes lanzó su ecosistema de transformación digital para simplificar el acceso a trámites, servicios e información",
+      "volanta": "MODERNIZACIÓN",
+      "date": "2026-12-10T12:11:21+00:00"
+    },
     {
       "id": "358f027f",
       "image": "img/358f027f.png",
@@ -531,15 +540,6 @@
       "title": "Con cámaras y megáfonos, el Municipio refuerza el cuidado de plazas y espacios públicos de Corrientes",
       "volanta": "CONVIVENCIA",
       "date": "2026-12-07T22:11:28+00:00"
-    },
-    {
-      "id": "3a29f969",
-      "image": "img/3a29f969.png",
-      "image_sha": "2cfbfb3d6508c3ed2f4fa23ee203800b357290ea",
-      "url": "https://www.radiodos.com.ar/218239-construccion-corrientes-acumula-dos-meses-consecutivos-en-la-recuperacion-de-empleos",
-      "title": "Construcción: Corrientes acumula dos meses consecutivos en la recuperación de empleos",
-      "volanta": "Informe",
-      "date": "2026-12-07T22:10:40+00:00"
     }
   ]
 }
