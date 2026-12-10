@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-09T23:24:59+00:00",
+  "updated": "2026-12-10T10:34:36+00:00",
   "posts": [
+    {
+      "id": "aafe68cd",
+      "image": "img/aafe68cd.png",
+      "image_sha": "0396461374574a2d88d612c51923311f789c3104",
+      "url": "https://www.radiodos.com.ar/218375-lnb-atenas-vencio-a-regatas-en-corrientes-y-estiro-su-gran-presente",
+      "title": "LNB: Atenas venció a Regatas en Corrientes y estiró su gran presente",
+      "volanta": "Fue 75 a 69",
+      "date": "2026-12-10T10:34:36+00:00"
+    },
     {
       "id": "9d34f262",
       "image": "img/9d34f262.png",
@@ -531,15 +540,6 @@
       "title": "Una funcionaria británica calificó como un \"fracaso\" para la Argentina el fallo del Tribunal del Mar",
       "volanta": "Duras palabras",
       "date": "2026-12-07T20:34:27+00:00"
-    },
-    {
-      "id": "34541c2f",
-      "image": "img/34541c2f.png",
-      "image_sha": "1c60f9d2894a12904a96295cc9660f861dd27c1b",
-      "url": "https://www.radiodos.com.ar/218235-informe-de-la-represa-yacyreta-se-anuncia-creciente-de-rios-para-esta-semana",
-      "title": "Informe de la represa Yacyretá:  se anuncia creciente de ríos para esta semana",
-      "volanta": "INFORME HIDROLÓGICO",
-      "date": "2026-12-07T16:26:12+00:00"
     }
   ]
 }
