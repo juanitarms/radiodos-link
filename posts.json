@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T15:00:42+00:00",
+  "updated": "2026-12-10T16:13:49+00:00",
   "posts": [
+    {
+      "id": "f7e24440",
+      "image": "img/f7e24440.png",
+      "image_sha": "66385732c6f492bf254ab77118262e2e71157dc4",
+      "url": "https://www.radiodos.com.ar/218415-el-municipio-suma-clases-gratuitas-de-natacion-y-aquagym-en-las-playas-para-disfrutar",
+      "title": "El Municipio suma clases gratuitas de natación y aquagym en las playas para disfrutar",
+      "volanta": "VERANO EN CORRIENTES",
+      "date": "2026-12-10T16:13:49+00:00"
+    },
     {
       "id": "22c0596d",
       "image": "img/22c0596d.png",
@@ -531,15 +540,6 @@
       "title": "Presupuesto 2027: Milei prepara una propuesta para destrabar la puja por los fondos con las universidades",
       "volanta": "MUCHOS RECLAMOS",
       "date": "2026-12-08T14:06:56+00:00"
-    },
-    {
-      "id": "0f767c27",
-      "image": "img/0f767c27.png",
-      "image_sha": "6778fa9069c5fcf618873ed8b5e4487b06dd7cc6",
-      "url": "https://www.radiodos.com.ar/218273-luis-miguel-vuelve-a-la-argentina-en-diciembre-2027-cuando-y-donde-comprar-las-entradas",
-      "title": "Luis Miguel vuelve a la Argentina en diciembre 2027: cuándo y dónde comprar las entradas",
-      "volanta": "MÚSICA",
-      "date": "2026-12-08T13:52:47+00:00"
     }
   ]
 }
