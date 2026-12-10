@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T18:22:23+00:00",
+  "updated": "2026-12-10T18:22:57+00:00",
   "posts": [
+    {
+      "id": "e41796b5",
+      "image": "img/e41796b5.png",
+      "image_sha": "31fc00854fa63909ce387d7087735996b4ce9a4f",
+      "url": "https://www.radiodos.com.ar/218423-abcc-alfredo-wenk-destaco-el-balance-positivo-del-2026-y-el-crecimiento-del-basquet-capitalino",
+      "title": "ABCC: Alfredo Wenk destacó el balance positivo del 2026 y el crecimiento del básquet capitalino",
+      "volanta": "BÁSQUET",
+      "date": "2026-12-10T18:22:57+00:00"
+    },
     {
       "id": "2d444c81",
       "image": "img/2d444c81.png",
@@ -531,15 +540,6 @@
       "title": "Dos docentes argentinos quedaron entre los 50 mejores del mundo y disputan un premio de un millón de dólares",
       "volanta": "RECONOCIMIENTO",
       "date": "2026-12-08T16:26:18+00:00"
-    },
-    {
-      "id": "f60d7d47",
-      "image": "img/f60d7d47.png",
-      "image_sha": "add9376b283ff05519fb09c083a398751a5d1ab5",
-      "url": "https://www.radiodos.com.ar/218283-san-luis-del-palmar-presento-su-temporada-de-verano-en-el-complejo-la-unidad",
-      "title": "San Luis del Palmar presentó su temporada de verano en el complejo La Unidad",
-      "volanta": "PROPUESTA TURÍSTICA",
-      "date": "2026-12-08T15:03:49+00:00"
     }
   ]
 }
