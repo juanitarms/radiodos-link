@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T14:26:44+00:00",
+  "updated": "2026-12-10T15:00:42+00:00",
   "posts": [
+    {
+      "id": "22c0596d",
+      "image": "img/22c0596d.png",
+      "image_sha": "752c4a6216137ee4e177a99b5e5b834e350f3414",
+      "url": "https://www.radiodos.com.ar/218404-daniela-christiansson-revelo-que-piensa-de-wanda-nara-y-reconocio-que-tuvo-crisis-con-maxi-lopez-le-corte-el-telefono",
+      "title": "Daniela Christiansson reveló qué piensa de Wanda Nara y reconoció que tuvo crisis con Maxi López: \"Le corté el teléfono\"",
+      "volanta": "¿QUÉ PASÓ?",
+      "date": "2026-12-10T15:00:42+00:00"
+    },
     {
       "id": "aedb9ad1",
       "image": "img/aedb9ad1.png",
@@ -531,15 +540,6 @@
       "title": "Luis Miguel vuelve a la Argentina en diciembre 2027: cuándo y dónde comprar las entradas",
       "volanta": "MÚSICA",
       "date": "2026-12-08T13:52:47+00:00"
-    },
-    {
-      "id": "9ed57ca6",
-      "image": "img/9ed57ca6.png",
-      "image_sha": "24d14f8cceb14fb87b82f96e7a92a6047949b8fa",
-      "url": "https://www.radiodos.com.ar/218269-alarma-en-las-playas-de-chile-por-la-aparicion-masiva-de-la-fragata-portuguesa-un-organismo-venenoso",
-      "title": "Alarma en las playas de Chile por la aparición masiva de la \"fragata portuguesa\", un organismo venenoso",
-      "volanta": "A TENER CUIDADO",
-      "date": "2026-12-08T13:44:52+00:00"
     }
   ]
 }
