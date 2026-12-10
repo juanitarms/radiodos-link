@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T16:14:59+00:00",
+  "updated": "2026-12-10T18:22:23+00:00",
   "posts": [
+    {
+      "id": "2d444c81",
+      "image": "img/2d444c81.png",
+      "image_sha": "71efff1770bdf65ba61dd24368de7bde969a4536",
+      "url": "https://www.radiodos.com.ar/218426-recopa-de-campeones-se-postergo-en-enero-la-definicion-entre-boca-rosario-central-y-estudiantes",
+      "title": "Recopa de Campeones: Se postergó en enero la definición entre Boca, Rosario Central y Estudiantes",
+      "volanta": "Sin fecha aun",
+      "date": "2026-12-10T18:22:23+00:00"
+    },
     {
       "id": "44181d14",
       "image": "img/44181d14.png",
@@ -531,15 +540,6 @@
       "title": "San Luis del Palmar presentó su temporada de verano en el complejo La Unidad",
       "volanta": "PROPUESTA TURÍSTICA",
       "date": "2026-12-08T15:03:49+00:00"
-    },
-    {
-      "id": "4ccd7ae8",
-      "image": "img/4ccd7ae8.png",
-      "image_sha": "ff00ac9c90e9626e6412871db293ab7e4473ac7e",
-      "url": "https://www.radiodos.com.ar/218274-avenida-brasil-2-tiene-fecha-de-estreno-confirmada-cuando-sale-y-que-pasa-con-la-transmision-en-argentina",
-      "title": "Avenida Brasil 2 tiene fecha de estreno confirmada: cuándo sale y qué pasa con la transmisión en Argentina",
-      "volanta": "MUY ESPERADO",
-      "date": "2026-12-08T14:44:47+00:00"
     }
   ]
 }
