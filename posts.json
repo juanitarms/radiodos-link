@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T23:44:15+00:00",
+  "updated": "2026-12-10T23:44:47+00:00",
   "posts": [
+    {
+      "id": "fab0d1b4",
+      "image": "img/fab0d1b4.png",
+      "image_sha": "9daf6cce0ae2e20d6149e94f69703d9af6f56814",
+      "url": "https://www.radiodos.com.ar/218441-ortega-remarco-el-consenso-y-la-modernizacion-para-su-llegada-al-stj",
+      "title": "Ortega remarcó el consenso y la modernización para su llegada al STJ",
+      "volanta": "JUSTICIA CORRENTINA",
+      "date": "2026-12-10T23:44:47+00:00"
+    },
     {
       "id": "ff0fd869",
       "image": "img/ff0fd869.png",
@@ -531,15 +540,6 @@
       "title": "Juicio por la desaparición de Loan: hoy declaran siete testigos",
       "volanta": "AUDIENCIA",
       "date": "2026-12-09T10:46:54+00:00"
-    },
-    {
-      "id": "6d89f3b3",
-      "image": "img/6d89f3b3.png",
-      "image_sha": "d5f9f58fdb8e9b30a6901db43520e2d36e6930ea",
-      "url": "https://www.radiodos.com.ar/218300-el-bid-aprobo-100-millones-de-dolares-para-las-rutas-27-y-68-en-corrientes",
-      "title": "El BID aprobó 100 millones de dólares para las rutas 27 y 68 en Corrientes",
-      "volanta": "HISTORICO",
-      "date": "2026-12-09T10:16:01+00:00"
     }
   ]
 }
