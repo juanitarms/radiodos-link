@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T21:58:37+00:00",
+  "updated": "2026-12-10T21:59:10+00:00",
   "posts": [
+    {
+      "id": "a9982dbf",
+      "image": "img/a9982dbf.png",
+      "image_sha": "a8dcff42a2d5624c0ada28449ce7f01c383126fc",
+      "url": "https://www.radiodos.com.ar/218434-el-senado-aprobo-el-regimen-de-mercados-ambientales",
+      "title": "El Senado aprobó el Régimen de Mercados Ambientales",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-10T21:59:10+00:00"
+    },
     {
       "id": "f1e41325",
       "image": "img/f1e41325.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: intentó prender fuego su moto para evitar que se la secuestren",
       "volanta": "ESTA MAÑANA",
       "date": "2026-12-08T21:14:13+00:00"
-    },
-    {
-      "id": "eb7ddc89",
-      "image": "img/eb7ddc89.png",
-      "image_sha": "3488bc3cf224c97dfb269a6172b13ed66d4e9336",
-      "url": "https://www.radiodos.com.ar/218288-mas-de-15-millones-de-turistas-viajaron-por-el-pais-durante-el-fin-de-semana-largo",
-      "title": "Más de 1,5 millones de turistas viajaron por el país durante el fin de semana largo",
-      "volanta": "MINI VACACIONES",
-      "date": "2026-12-08T21:13:35+00:00"
     }
   ]
 }
