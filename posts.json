@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T22:00:37+00:00",
+  "updated": "2026-12-10T22:05:59+00:00",
   "posts": [
+    {
+      "id": "30b25612",
+      "image": "img/30b25612.png",
+      "image_sha": "2b63cc08b419898d051ca47985346b907dbea982",
+      "url": "https://www.radiodos.com.ar/218437-destituyeron-a-la-viceintendente-de-una-localidad-del-interior-de-corrientes",
+      "title": "Destituyeron a la Viceintendente de una localidad del interior de Corrientes",
+      "volanta": "ADELANTO DE RADIO DOS",
+      "date": "2026-12-10T22:05:59+00:00"
+    },
     {
       "id": "04a6a6da",
       "image": "img/04a6a6da.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes lideró los indicadores de seguridad del país en 2025 con las tasas más bajas de homicidios y robos",
       "volanta": "Datos oficiales",
       "date": "2026-12-08T21:53:51+00:00"
-    },
-    {
-      "id": "548b5067",
-      "image": "img/548b5067.png",
-      "image_sha": "532d2596c4d438bf31b912795694517ce4bb3345",
-      "url": "https://www.radiodos.com.ar/218292-un-alumno-sufrio-una-lesion-tras-una-agresion-en-la-escuela-y-su-familia-pide-respuestas",
-      "title": "Un alumno sufrió una lesión tras una agresión en la escuela y su familia pide respuestas",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-08T21:52:50+00:00"
     }
   ]
 }
