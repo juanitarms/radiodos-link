@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T21:56:06+00:00",
+  "updated": "2026-12-10T21:57:34+00:00",
   "posts": [
+    {
+      "id": "3db242dd",
+      "image": "img/3db242dd.png",
+      "image_sha": "10b98b5030cc5e394a0b1a74e37a665d1cd5a0cc",
+      "url": "https://www.radiodos.com.ar/218429-en-menos-de-una-hora-river-y-central-agotaron-las-entradas-para-la-final",
+      "title": "En menos de una hora, River y Central agotaron las entradas para la final",
+      "volanta": "torneo clausura",
+      "date": "2026-12-10T21:57:34+00:00"
+    },
     {
       "id": "cf397eea",
       "image": "img/cf397eea.png",
@@ -531,15 +540,6 @@
       "title": "Dos menores en moto chocaron contra un acoplado estacionado en el interior de Corrientes: están con pronóstico reservado",
       "volanta": "VIRASORO",
       "date": "2026-12-08T20:41:29+00:00"
-    },
-    {
-      "id": "2efc2c6b",
-      "image": "img/2efc2c6b.png",
-      "image_sha": "d481401fe61cae557964372d27a4b09a4dbc310e",
-      "url": "https://www.radiodos.com.ar/218281-dejo-un-rinon-abandonado-en-aeroparque-y-ahora-tendra-que-pagar-una-multa-de-5-millones-por-el-caos-que-causo",
-      "title": "Dejó un riñon abandonado en Aeroparque y ahora tendrá que pagar una multa de $5 millones por el caos que causó",
-      "volanta": "EJEMPLAR",
-      "date": "2026-12-08T17:30:33+00:00"
     }
   ]
 }
