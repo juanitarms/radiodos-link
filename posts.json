@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T13:37:27+00:00",
+  "updated": "2026-12-10T13:56:37+00:00",
   "posts": [
+    {
+      "id": "6821fbbf",
+      "image": "img/6821fbbf.png",
+      "image_sha": "da633ddc00d553f8aba584eaf11a004df1affed5",
+      "url": "https://www.radiodos.com.ar/218400-martin-arevalo-rodrigo-de-paul-no-volvera-a-racing-en-este-mercado-de-pases",
+      "title": "Martín Arévalo: \"Rodrigo de Paul no volverá a Racing en este mercado de pases\"",
+      "volanta": "ADIÓS A LA ILUSIÓN",
+      "date": "2026-12-10T13:56:37+00:00"
+    },
     {
       "id": "47beb421",
       "image": "img/47beb421.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes es la ciudad del NEA con mejor calidad de vida",
       "volanta": "SEGUN ESTUDIO NACIONAL",
       "date": "2026-12-08T13:22:57+00:00"
-    },
-    {
-      "id": "2b780983",
-      "image": "img/2b780983.png",
-      "image_sha": "fad3aa976e64de534ff3af67171839324ece9d22",
-      "url": "https://www.radiodos.com.ar/218267-balcarce-impresionante-choque-entre-un-camion-y-una-combi-dejo-al-menos-15-heridos",
-      "title": "Balcarce: impresionante choque entre un camión y una combi dejó al menos 15 heridos",
-      "volanta": "CASI UNA TRAGEDIA",
-      "date": "2026-12-08T13:14:52+00:00"
     }
   ]
 }
