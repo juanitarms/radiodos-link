@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T18:22:57+00:00",
+  "updated": "2026-12-10T20:42:35+00:00",
   "posts": [
+    {
+      "id": "723099ad",
+      "image": "img/723099ad.png",
+      "image_sha": "14d9c990500367fa0a3fa7159766b274ebbb20e3",
+      "url": "https://www.radiodos.com.ar/218427-lcf-duras-medidas-y-sumarios-tras-las-graves-agresiones-a-arbitros-en-cuartos-de-final",
+      "title": "LCF: Duras medidas y sumarios tras las graves agresiones a árbitros en cuartos de final",
+      "volanta": "Se busca una sanción ejemplificadora",
+      "date": "2026-12-10T20:42:35+00:00"
+    },
     {
       "id": "e41796b5",
       "image": "img/e41796b5.png",
@@ -531,15 +540,6 @@
       "title": "Bélgica: una expsiquiatra condenada por matar a su marido escapó de la cárcel cambiándose de ropa con su hija",
       "volanta": "INSÓLITO",
       "date": "2026-12-08T16:26:51+00:00"
-    },
-    {
-      "id": "a7a57dc7",
-      "image": "img/a7a57dc7.png",
-      "image_sha": "0ab6afcac09a65a98ddacfb4644c593df6fc5c52",
-      "url": "https://www.radiodos.com.ar/218284-dos-docentes-argentinos-quedaron-entre-los-50-mejores-del-mundo-y-disputan-un-premio-de-un-millon-de-dolares",
-      "title": "Dos docentes argentinos quedaron entre los 50 mejores del mundo y disputan un premio de un millón de dólares",
-      "volanta": "RECONOCIMIENTO",
-      "date": "2026-12-08T16:26:18+00:00"
     }
   ]
 }
