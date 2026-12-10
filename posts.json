@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T22:05:59+00:00",
+  "updated": "2026-12-10T23:43:38+00:00",
   "posts": [
+    {
+      "id": "090fa465",
+      "image": "img/090fa465.png",
+      "image_sha": "5535d6f30d27880f839221cd6e5e9fb5128dc7e0",
+      "url": "https://www.radiodos.com.ar/218439-alerta-en-india-por-un-brote-del-virus-nipah-cinco-muertos-y-casi-700-personas-aisladas",
+      "title": "Alerta en India por un brote del virus Nipah: cinco muertos y casi 700 personas aisladas",
+      "volanta": "preocupación",
+      "date": "2026-12-10T23:43:38+00:00"
+    },
     {
       "id": "30b25612",
       "image": "img/30b25612.png",
@@ -531,15 +540,6 @@
       "title": "El extitular del INDEC respaldó el último informe de pobreza de la UCA",
       "volanta": "En medio de las críticas de Javier Milei",
       "date": "2026-12-08T21:54:24+00:00"
-    },
-    {
-      "id": "f3abe225",
-      "image": "img/f3abe225.png",
-      "image_sha": "03f4332284644fef928455eef6bca943b29a1966",
-      "url": "https://www.radiodos.com.ar/218294-corrientes-lidero-los-indicadores-de-seguridad-del-pais-en-2025-con-las-tasas-mas-bajas-de-homicidios-y-robos",
-      "title": "Corrientes lideró los indicadores de seguridad del país en 2025 con las tasas más bajas de homicidios y robos",
-      "volanta": "Datos oficiales",
-      "date": "2026-12-08T21:53:51+00:00"
     }
   ]
 }
