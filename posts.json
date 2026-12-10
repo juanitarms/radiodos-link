@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T16:13:49+00:00",
+  "updated": "2026-12-10T16:14:23+00:00",
   "posts": [
+    {
+      "id": "f0d2f77b",
+      "image": "img/f0d2f77b.png",
+      "image_sha": "46446de0b222149b0b527f00217c529f8f777f63",
+      "url": "https://www.radiodos.com.ar/218413-la-copa-la-muni-de-newcom-reunio-a-mas-de-24-equipos-y-corono-a-sus-campeones",
+      "title": "La Copa \"La Muni\" de Newcom reunió a más de 24 equipos y coronó a sus campeones",
+      "volanta": "DEPORTE Y ADULTOS MAYORES",
+      "date": "2026-12-10T16:14:23+00:00"
+    },
     {
       "id": "f7e24440",
       "image": "img/f7e24440.png",
@@ -531,15 +540,6 @@
       "title": "Cambió la previsión y la OMM advierte que El Niño convertirá al planeta en una olla hasta marzo de 2027",
       "volanta": "PREVENCIÓN",
       "date": "2026-12-08T14:26:57+00:00"
-    },
-    {
-      "id": "55e87f3b",
-      "image": "img/55e87f3b.png",
-      "image_sha": "0f845dcf86ec1f734a7cd97833e9128efc89da09",
-      "url": "https://www.radiodos.com.ar/218278-presupuesto-2027-milei-prepara-una-propuesta-para-destrabar-la-puja-por-los-fondos-con-las-universidades",
-      "title": "Presupuesto 2027: Milei prepara una propuesta para destrabar la puja por los fondos con las universidades",
-      "volanta": "MUCHOS RECLAMOS",
-      "date": "2026-12-08T14:06:56+00:00"
     }
   ]
 }
