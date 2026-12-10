@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T23:43:38+00:00",
+  "updated": "2026-12-10T23:44:15+00:00",
   "posts": [
+    {
+      "id": "ff0fd869",
+      "image": "img/ff0fd869.png",
+      "image_sha": "946d9aa0c94e8c465af9d7f6a7c0aba940dc6412",
+      "url": "https://www.radiodos.com.ar/218438-las-transferencias-automaticas-de-nacion-a-corrientes-registraron-una-caida-del-4",
+      "title": "Las transferencias automáticas de Nación a Corrientes registraron una caída del 4%",
+      "volanta": "COPARTICIPACIÓN",
+      "date": "2026-12-10T23:44:15+00:00"
+    },
     {
       "id": "090fa465",
       "image": "img/090fa465.png",
@@ -531,15 +540,6 @@
       "title": "El BID aprobó 100 millones de dólares para las rutas 27 y 68 en Corrientes",
       "volanta": "HISTORICO",
       "date": "2026-12-09T10:16:01+00:00"
-    },
-    {
-      "id": "107762df",
-      "image": "img/107762df.png",
-      "image_sha": "111358bfb814270d0b2a2f4070508422f4a63b38",
-      "url": "https://www.radiodos.com.ar/218293-el-extitular-del-indec-respaldo-el-ultimo-informe-de-pobreza-de-la-uca",
-      "title": "El extitular del INDEC respaldó el último informe de pobreza de la UCA",
-      "volanta": "En medio de las críticas de Javier Milei",
-      "date": "2026-12-08T21:54:24+00:00"
     }
   ]
 }
