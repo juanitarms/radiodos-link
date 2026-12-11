@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T11:46:38+00:00",
+  "updated": "2026-12-11T12:11:13+00:00",
   "posts": [
+    {
+      "id": "deabe2b5",
+      "image": "img/deabe2b5.png",
+      "image_sha": "f5e1c712d12aca604b6ba8c2f1e265c6bfb9debc",
+      "url": "https://www.radiodos.com.ar/218453-plus-de-refuerzo-a-partir-del-14-de-diciembre-empieza-el-pago-para-la-administracion-publica",
+      "title": "Plus de Refuerzo: a partir del 14 de diciembre empieza el pago para la administración pública",
+      "volanta": "GOBIERNO PROVINCIAL",
+      "date": "2026-12-11T12:11:13+00:00"
+    },
     {
       "id": "f64e2616",
       "image": "img/f64e2616.png",
@@ -531,15 +540,6 @@
       "title": "En CABA, J P Valdés busca concretar la obra de ensanchamiento de un tramo de RN12",
       "volanta": "AGENDA NACIONAL",
       "date": "2026-12-09T13:23:23+00:00"
-    },
-    {
-      "id": "18127012",
-      "image": "img/18127012.png",
-      "image_sha": "87a6ed5f62f2d2f97990342219d3eb531d11e50d",
-      "url": "https://www.radiodos.com.ar/218317-cajas-navidenas-para-jubilados-de-la-minima-de-anses-cuando-y-donde-las-entregan",
-      "title": "Cajas navideñas para jubilados de la mínima de Anses: cuándo y dónde las entregan",
-      "volanta": "INFO ÚTIL",
-      "date": "2026-12-09T13:04:46+00:00"
     }
   ]
 }
