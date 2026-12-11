@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T21:34:16+00:00",
+  "updated": "2026-12-11T23:01:17+00:00",
   "posts": [
+    {
+      "id": "ceded5d6",
+      "image": "img/ceded5d6.png",
+      "image_sha": "98889d8ee65b2b8086c549d58597061ecb129fb7",
+      "url": "https://www.radiodos.com.ar/218490-la-provincia-de-corrientes-comunica-que-se-encuentran-habilitadas-las-tarjetas-de-primeros-latidos",
+      "title": "La Provincia de Corrientes comunica que se encuentran habilitadas las tarjetas de Primeros Latidos",
+      "volanta": "SALUD PÚBLICA",
+      "date": "2026-12-11T23:01:17+00:00"
+    },
     {
       "id": "8fc30864",
       "image": "img/8fc30864.png",
@@ -531,15 +540,6 @@
       "title": "Ganarle a la pantalla: La gimnasia rítmica como aliada para alejar a los chicos del celular y tablet",
       "volanta": "Un flagelo moderno",
       "date": "2026-12-09T21:07:46+00:00"
-    },
-    {
-      "id": "2d5663e9",
-      "image": "img/2d5663e9.png",
-      "image_sha": "7485b2a4b49ba27b3b5eecc2b920671d580c06a5",
-      "url": "https://www.radiodos.com.ar/218360-el-temporal-provoco-la-caida-de-varios-arboles-y-cables-y-activo-la-emergencia-en-goya",
-      "title": "El temporal provocó la caída de varios árboles y cables y activó la emergencia en Goya",
-      "volanta": "CAYERON 35 MM",
-      "date": "2026-12-09T21:04:30+00:00"
     }
   ]
 }
