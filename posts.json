@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T11:27:48+00:00",
+  "updated": "2026-12-11T11:46:38+00:00",
   "posts": [
+    {
+      "id": "f64e2616",
+      "image": "img/f64e2616.png",
+      "image_sha": "3baa95f5cce4ce67baacddc8839224eb5be8589f",
+      "url": "https://www.radiodos.com.ar/218450-corrientes-entro-en-un-edificio-y-se-robo-una-bicicleta",
+      "title": "Corrientes: Entró en un edificio y se robó una bicicleta",
+      "volanta": "BARRIO LIBERTAD",
+      "date": "2026-12-11T11:46:38+00:00"
+    },
     {
       "id": "a871cde4",
       "image": "img/a871cde4.png",
@@ -531,15 +540,6 @@
       "title": "Cajas navideñas para jubilados de la mínima de Anses: cuándo y dónde las entregan",
       "volanta": "INFO ÚTIL",
       "date": "2026-12-09T13:04:46+00:00"
-    },
-    {
-      "id": "d8ad2943",
-      "image": "img/d8ad2943.png",
-      "image_sha": "51ebcf588e4d51a88e967b96daa95fc8600d17b3",
-      "url": "https://www.radiodos.com.ar/218318-el-gobierno-nacional-establecio-un-aumento-del-salario-minimo-vital-y-movil-para-enero-de-2027",
-      "title": "El Gobierno Nacional estableció un aumento del Salario Mínimo Vital y Móvil para enero de 2027",
-      "volanta": "POR DECRETO",
-      "date": "2026-12-09T12:49:13+00:00"
     }
   ]
 }
