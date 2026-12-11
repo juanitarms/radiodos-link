@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T19:16:39+00:00",
+  "updated": "2026-12-11T21:03:33+00:00",
   "posts": [
+    {
+      "id": "2da9d4ca",
+      "image": "img/2da9d4ca.png",
+      "image_sha": "2b4c3882767475caa34f6a37f1aa2ce0a17dc1db",
+      "url": "https://www.radiodos.com.ar/218483-una-de-las-finales-del-regional-amateur-se-jugara-en-el-estadio-de-boca-unidos",
+      "title": "Una de las finales del Regional Amateur se jugará en el estadio de Boca Unidos",
+      "volanta": "20 DE DICIEMBRE",
+      "date": "2026-12-11T21:03:33+00:00"
+    },
     {
       "id": "632bc9e5",
       "image": "img/632bc9e5.png",
@@ -531,15 +540,6 @@
       "title": "Caso Loan: Qué declaró la joven que viajó con Carlos Pérez y Victoria Caillava entre Corrientes y 9 de Julio",
       "volanta": "Nueva audiencia",
       "date": "2026-12-09T20:33:25+00:00"
-    },
-    {
-      "id": "56dc1382",
-      "image": "img/56dc1382.png",
-      "image_sha": "27dd040837973cdbde81dd60503364c64561ba3f",
-      "url": "https://www.radiodos.com.ar/218354-copa-intercontinental-con-gol-del-correntino-lopez-palmeiras-gano-y-logro-el-derbi-de-las-americas",
-      "title": "Copa Intercontinental: Con gol del correntino López, Palmeiras ganó y logró el Derbi de Las Américas",
-      "volanta": "Fue 2 a 1",
-      "date": "2026-12-09T20:09:03+00:00"
     }
   ]
 }
