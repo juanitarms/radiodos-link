@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:03:16+00:00",
+  "updated": "2026-12-11T23:11:26+00:00",
   "posts": [
+    {
+      "id": "77058bc1",
+      "image": "img/77058bc1.png",
+      "image_sha": "07463e150f492c569f316821b534ab2bbdbba960",
+      "url": "https://www.radiodos.com.ar/218486-elecciones-2027-lla-no-presentara-candidato-a-gobernador-en-neuquen",
+      "title": "Elecciones 2027: LLA no presentará candidato a gobernador en Neuquén",
+      "volanta": "COMICIOS PROVINCIALES",
+      "date": "2026-12-11T23:11:26+00:00"
+    },
     {
       "id": "b004c949",
       "image": "img/b004c949.png",
@@ -531,15 +540,6 @@
       "title": "El gobernador JP Valdés confirmó el bono extraordinario de 600 mil pesos",
       "volanta": "ADELANTO",
       "date": "2026-12-09T23:06:51+00:00"
-    },
-    {
-      "id": "b4df8469",
-      "image": "img/b4df8469.png",
-      "image_sha": "eb50e42d1e0c67717d974c4018f05352f133e254",
-      "url": "https://www.radiodos.com.ar/218365-serios-inconvenientes-por-rafagas-de-viento-de-cerca-90-km-por-hora-en-localidad-de-corrientes",
-      "title": "Serios inconvenientes por ráfagas de viento de cerca 90 km por hora en localidad de Corrientes",
-      "volanta": "DAÑOS",
-      "date": "2026-12-09T22:30:16+00:00"
     }
   ]
 }
