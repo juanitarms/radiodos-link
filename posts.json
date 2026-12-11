@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T14:07:16+00:00",
+  "updated": "2026-12-11T14:44:00+00:00",
   "posts": [
+    {
+      "id": "a3272c7b",
+      "image": "img/a3272c7b.png",
+      "image_sha": "7ea94176a9beadc1aa00679007951f11182b8799",
+      "url": "https://www.radiodos.com.ar/218469-el-gobierno-provincial-y-el-banco-de-corrientes-lanzan-las-promociones-de-fin-de-ano-con-descuentos-de-hasta-el-50-y-cuotas-sin-interes",
+      "title": "El Gobierno provincial y el Banco de Corrientes lanzan las promociones de fin de año con descuentos de hasta el 50% y cuotas sin interés",
+      "volanta": "PARA APROVECHAR",
+      "date": "2026-12-11T14:44:00+00:00"
+    },
     {
       "id": "fbba7b75",
       "image": "img/fbba7b75.png",
@@ -531,15 +540,6 @@
       "title": "Demoraron a 10 personas en distintos controles",
       "volanta": "OPERATIVOS DE PREVENCIÓN Y SEGURIDAD",
       "date": "2026-12-09T17:18:23+00:00"
-    },
-    {
-      "id": "7bd98049",
-      "image": "img/7bd98049.png",
-      "image_sha": "5c99b12ae978143bc2fb08d0898fa54b1ec7390c",
-      "url": "https://www.radiodos.com.ar/218346-corrientes-registro-un-impacto-economico-cercano-a-los-7-mil-millones-por-la-actividad-turistica",
-      "title": "Corrientes registró un impacto económico cercano a los $7 mil millones por la actividad turística",
-      "volanta": "FIN DE SEMANA LARGO",
-      "date": "2026-12-09T17:17:46+00:00"
     }
   ]
 }
