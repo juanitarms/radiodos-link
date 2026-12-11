@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:15:39+00:00",
+  "updated": "2026-12-11T23:16:13+00:00",
   "posts": [
+    {
+      "id": "f0d0bb71",
+      "image": "img/f0d0bb71.png",
+      "image_sha": "655f1061ab6c6857cab4f4a246c7409efb06c716",
+      "url": "https://www.radiodos.com.ar/218494-vuelve-mirtha-legrand-a-la-television-en-un-programa-emblematico",
+      "title": "Vuelve Mirtha Legrand a la televisión en un programa emblemático",
+      "volanta": "ENTRETENIMIENTO",
+      "date": "2026-12-11T23:16:13+00:00"
+    },
     {
       "id": "7e3c6ecd",
       "image": "img/7e3c6ecd.png",
@@ -531,15 +540,6 @@
       "title": "Vestía ropa municipal y ofrecía bolsas de residuos: se robó dos celulares",
       "volanta": "B° Molina Punta",
       "date": "2026-12-10T10:53:12+00:00"
-    },
-    {
-      "id": "aafe68cd",
-      "image": "img/aafe68cd.png",
-      "image_sha": "0396461374574a2d88d612c51923311f789c3104",
-      "url": "https://www.radiodos.com.ar/218375-lnb-atenas-vencio-a-regatas-en-corrientes-y-estiro-su-gran-presente",
-      "title": "LNB: Atenas venció a Regatas en Corrientes y estiró su gran presente",
-      "volanta": "Fue 75 a 69",
-      "date": "2026-12-10T10:34:36+00:00"
     }
   ]
 }
