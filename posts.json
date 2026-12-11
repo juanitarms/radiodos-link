@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-10T23:45:48+00:00",
+  "updated": "2026-12-11T10:45:04+00:00",
   "posts": [
+    {
+      "id": "cc4222ba",
+      "image": "img/cc4222ba.png",
+      "image_sha": "7d28e77213d7119416a6deebdf57b785dcccf5cf",
+      "url": "https://www.radiodos.com.ar/218445-bajo-una-pedrada-detuvieron-a-un-joven-acusado-de-robos-reiterados",
+      "title": "Bajo una pedrada, detuvieron a un joven acusado de robos reiterados",
+      "volanta": "Barrio ArazatÍ",
+      "date": "2026-12-11T10:45:04+00:00"
+    },
     {
       "id": "8af47174",
       "image": "img/8af47174.png",
@@ -531,15 +540,6 @@
       "title": "En busca del Regatas de Oro: nuevos nominados",
       "volanta": "Institucional",
       "date": "2026-12-09T11:55:00+00:00"
-    },
-    {
-      "id": "ec34d825",
-      "image": "img/ec34d825.png",
-      "image_sha": "1f397ebc15c9c69344eadadbb751f1cc87516c32",
-      "url": "https://www.radiodos.com.ar/218302-corrientes-en-alerta-de-nivel-amarillo-por-tormentas-fuertes",
-      "title": "Corrientes en alerta de nivel amarillo por tormentas fuertes",
-      "volanta": "PRONÓSTICO",
-      "date": "2026-12-09T11:23:19+00:00"
     }
   ]
 }
