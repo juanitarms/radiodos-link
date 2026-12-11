@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T16:43:46+00:00",
+  "updated": "2026-12-11T17:32:02+00:00",
   "posts": [
+    {
+      "id": "da8d1317",
+      "image": "img/da8d1317.png",
+      "image_sha": "d65e7f7501ff0676ab6bbfed8c906eb9256c54fb",
+      "url": "https://www.radiodos.com.ar/218478-buscan-una-familia-para-un-nino-que-necesita-amor-acompanamiento-y-contencion",
+      "title": "Buscan una familia para un niño que necesita amor, acompañamiento y contención",
+      "volanta": "CONVOCATORIA PÚBLICA DE ADOPCIÓN",
+      "date": "2026-12-11T17:32:02+00:00"
+    },
     {
       "id": "48aa4710",
       "image": "img/48aa4710.png",
@@ -531,15 +540,6 @@
       "title": "Espíritu navideño: la Muni premiará a comerciantes y vecinos por sus decoraciones en vidrieras y fachadas",
       "volanta": "LANZAMIENTO DE CONCURSO",
       "date": "2026-12-09T18:20:54+00:00"
-    },
-    {
-      "id": "9664867e",
-      "image": "img/9664867e.png",
-      "image_sha": "63f5cb7c61a2cc77413d3a17e2be2ad640a0c840",
-      "url": "https://www.radiodos.com.ar/218349-este-miercoles-9-de-diciembre-abrieron-las-inscripciones-en-idiomas-unne",
-      "title": "Este miércoles 9 de diciembre abrieron las inscripciones en Idiomas UNNE",
-      "volanta": "EXTENSIÓN",
-      "date": "2026-12-09T18:20:23+00:00"
     }
   ]
 }
