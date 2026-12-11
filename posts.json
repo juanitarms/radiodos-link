@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T14:44:00+00:00",
+  "updated": "2026-12-11T15:08:58+00:00",
   "posts": [
+    {
+      "id": "04258e53",
+      "image": "img/04258e53.png",
+      "image_sha": "b3d76950a1e493ab12f026b2b17b50c1c678fc84",
+      "url": "https://www.radiodos.com.ar/218471-tini-stoessel-y-rodrigo-de-paul-juntos-en-san-isidro-la-foto-previa-a-su-boda-que-desperto-furor-en-redes",
+      "title": "Tini Stoessel y Rodrigo De Paul, juntos en San Isidro: la foto previa a su boda que despertó furor en redes",
+      "volanta": "MUY QUERIDOS",
+      "date": "2026-12-11T15:08:58+00:00"
+    },
     {
       "id": "a3272c7b",
       "image": "img/a3272c7b.png",
@@ -531,15 +540,6 @@
       "title": "Detienen a un hombre con una moto, diversas moto partes y autopartes robadas",
       "volanta": "PUEBLO LIBERTADOR",
       "date": "2026-12-09T17:18:55+00:00"
-    },
-    {
-      "id": "36586a92",
-      "image": "img/36586a92.png",
-      "image_sha": "dadab524f620f0246d5a6403f1955caf5e6b0755",
-      "url": "https://www.radiodos.com.ar/218347-demoraron-a-10-personas-en-distintos-controles",
-      "title": "Demoraron a 10 personas en distintos controles",
-      "volanta": "OPERATIVOS DE PREVENCIÓN Y SEGURIDAD",
-      "date": "2026-12-09T17:18:23+00:00"
     }
   ]
 }
