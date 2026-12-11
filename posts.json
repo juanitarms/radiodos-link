@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T15:08:58+00:00",
+  "updated": "2026-12-11T16:43:46+00:00",
   "posts": [
+    {
+      "id": "48aa4710",
+      "image": "img/48aa4710.png",
+      "image_sha": "8ee9fc07ec6d322586688828a9575586ff1085a1",
+      "url": "https://www.radiodos.com.ar/218477-amendola-defendio-el-presupuesto-2027-destacando-el-modelo-de-desarrollo",
+      "title": "Améndola defendió el Presupuesto 2027 destacando el modelo de desarrollo",
+      "volanta": "Tras la sesión de 5 horas",
+      "date": "2026-12-11T16:43:46+00:00"
+    },
     {
       "id": "04258e53",
       "image": "img/04258e53.png",
@@ -531,15 +540,6 @@
       "title": "Este miércoles 9 de diciembre abrieron las inscripciones en Idiomas UNNE",
       "volanta": "EXTENSIÓN",
       "date": "2026-12-09T18:20:23+00:00"
-    },
-    {
-      "id": "58ce7aa4",
-      "image": "img/58ce7aa4.png",
-      "image_sha": "4b4a46727e2ed573388e16977e3a6d65658966c3",
-      "url": "https://www.radiodos.com.ar/218348-detienen-a-un-hombre-con-una-moto-diversas-moto-partes-y-autopartes-robadas",
-      "title": "Detienen a un hombre con una moto, diversas moto partes y autopartes robadas",
-      "volanta": "PUEBLO LIBERTADOR",
-      "date": "2026-12-09T17:18:55+00:00"
     }
   ]
 }
