@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T21:30:06+00:00",
+  "updated": "2026-12-11T21:31:15+00:00",
   "posts": [
+    {
+      "id": "2e986079",
+      "image": "img/2e986079.png",
+      "image_sha": "ea7e2ff82a5ac1d11478c1bac8f12400b7ee3c4e",
+      "url": "https://www.radiodos.com.ar/218484-postergaron-para-febrero-de-2027-la-audiencia-publica-por-la-planta-de-celulosa-en-ituzaingo",
+      "title": "Postergaron para febrero de 2027 la audiencia pública por la planta de celulosa en Ituzaingó",
+      "volanta": "TRAS FUERTE RECLAMO",
+      "date": "2026-12-11T21:31:15+00:00"
+    },
     {
       "id": "010c09ed",
       "image": "img/010c09ed.png",
@@ -531,15 +540,6 @@
       "title": "La Cámara de Diputados de Corrientes sancionó la ley del Presupuesto Provincial 2027",
       "volanta": "APOYO INSTITUCIONAL",
       "date": "2026-12-09T20:34:34+00:00"
-    },
-    {
-      "id": "c1afda60",
-      "image": "img/c1afda60.png",
-      "image_sha": "acb1361b6b3ef8f821704316b772c275dccfa71d",
-      "url": "https://www.radiodos.com.ar/218359-el-cin-rechazo-negociar-por-fuera-de-la-ley-y-exigio-11-billones-para-el-presupuesto-universitario-2027",
-      "title": "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para el presupuesto universitario 2027",
-      "volanta": "Continúa el reclamo",
-      "date": "2026-12-09T20:34:00+00:00"
     }
   ]
 }
