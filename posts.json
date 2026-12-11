@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T12:29:40+00:00",
+  "updated": "2026-12-11T12:56:42+00:00",
   "posts": [
+    {
+      "id": "b1017b29",
+      "image": "img/b1017b29.png",
+      "image_sha": "92ee17b528a0611d0303d015e09f7311f0f78235",
+      "url": "https://www.radiodos.com.ar/218460-historia-faustino-oro-es-el-campeon-argentino-de-ajedrez-mas-joven-de-todos-los-tiempos",
+      "title": "Historia: Faustino Oro es el campeón argentino de ajedrez más joven de todos los tiempos",
+      "volanta": "UN GENIO",
+      "date": "2026-12-11T12:56:42+00:00"
+    },
     {
       "id": "7b120f69",
       "image": "img/7b120f69.png",
@@ -531,15 +540,6 @@
       "title": "Cuanto cuésta y cómo comprar desde Argentina al Lionel Messi modo Ken de Barbie",
       "volanta": "NOVEDAD",
       "date": "2026-12-09T14:02:13+00:00"
-    },
-    {
-      "id": "ec312e03",
-      "image": "img/ec312e03.png",
-      "image_sha": "b0ca814861ff81b21cc629138d11613b559e67c1",
-      "url": "https://www.radiodos.com.ar/218322-paraguay-un-empresario-argentino-murio-durante-el-fuerte-temporal",
-      "title": "Paraguay: un empresario argentino murió durante el fuerte temporal",
-      "volanta": "TRAGEDIA",
-      "date": "2026-12-09T13:48:19+00:00"
     }
   ]
 }
