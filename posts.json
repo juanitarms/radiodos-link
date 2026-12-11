@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T21:31:53+00:00",
+  "updated": "2026-12-11T21:34:16+00:00",
   "posts": [
+    {
+      "id": "8fc30864",
+      "image": "img/8fc30864.png",
+      "image_sha": "5c08cfaea9029061908615364092be2246d73e15",
+      "url": "https://www.radiodos.com.ar/218487-quedo-filmado-el-millonario-robo-a-un-camion-de-avicola-santa-ana-en-ruta-12",
+      "title": "Quedó filmado el millonario robo a un camión de avícola Santa Ana en Ruta 12",
+      "volanta": "CERCA DE PARADA COCO",
+      "date": "2026-12-11T21:34:16+00:00"
+    },
     {
       "id": "9da0e0a7",
       "image": "img/9da0e0a7.png",
@@ -531,15 +540,6 @@
       "title": "El temporal provocó la caída de varios árboles y cables y activó la emergencia en Goya",
       "volanta": "CAYERON 35 MM",
       "date": "2026-12-09T21:04:30+00:00"
-    },
-    {
-      "id": "fedc8c53",
-      "image": "img/fedc8c53.png",
-      "image_sha": "8d6a24ae343ba1e6791e29036cd67a0a8d272ebf",
-      "url": "https://www.radiodos.com.ar/218361-brasil-un-hombre-encapuchado-acribillo-a-un-alcalde-derechista-en-plena-calle",
-      "title": "Brasil: un hombre encapuchado acribilló a un alcalde derechista en plena calle",
-      "volanta": "Conmoción",
-      "date": "2026-12-09T21:03:22+00:00"
     }
   ]
 }
