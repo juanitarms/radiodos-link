@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T13:38:21+00:00",
+  "updated": "2026-12-11T14:07:16+00:00",
   "posts": [
+    {
+      "id": "fbba7b75",
+      "image": "img/fbba7b75.png",
+      "image_sha": "0a2c19460a47453d74235cf204b50d8eab70d280",
+      "url": "https://www.radiodos.com.ar/218465-le-negaron-la-libertad-al-policia-que-atropello-a-una-mujer-y-huyo",
+      "title": "Le negaron la libertad al policía que atropelló a una mujer y huyó",
+      "volanta": "En estado de ebriedad",
+      "date": "2026-12-11T14:07:16+00:00"
+    },
     {
       "id": "0e944045",
       "image": "img/0e944045.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes registró un impacto económico cercano a los $7 mil millones por la actividad turística",
       "volanta": "FIN DE SEMANA LARGO",
       "date": "2026-12-09T17:17:46+00:00"
-    },
-    {
-      "id": "a01d6774",
-      "image": "img/a01d6774.png",
-      "image_sha": "3cee3abaf69fd200f744a2a7160c411d382662a2",
-      "url": "https://www.radiodos.com.ar/218337-soledad-pastorutti-lanzo-alma-misionera-y-donara-todas-las-regalias-a-causas-solidarias",
-      "title": "Soledad Pastorutti lanzó \"Alma Misionera\" y donará todas las regalías a causas solidarias",
-      "volanta": "TEMAZO",
-      "date": "2026-12-09T15:18:18+00:00"
     }
   ]
 }
