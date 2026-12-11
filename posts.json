@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T12:56:42+00:00",
+  "updated": "2026-12-11T13:21:17+00:00",
   "posts": [
+    {
+      "id": "4a0191a6",
+      "image": "img/4a0191a6.png",
+      "image_sha": "cbe2cc4ed64d034d702dc730f437585e3a2e9f72",
+      "url": "https://www.radiodos.com.ar/218463-la-confesion-del-periodista-acusado-por-la-muerte-de-un-policia-en-chaco-jamas-me-di",
+      "title": "La confesión del periodista acusado por la muerte de un policía en Chaco: \"Jamás me di...\"",
+      "volanta": "CAUSA ABIERTA",
+      "date": "2026-12-11T13:21:17+00:00"
+    },
     {
       "id": "b1017b29",
       "image": "img/b1017b29.png",
@@ -531,15 +540,6 @@
       "title": "Wanda Nara prepara un megafestejo por sus 40 años: 200 invitados, grabación y shows en vivo",
       "volanta": "CELEBRAR LA VIDA",
       "date": "2026-12-09T14:26:58+00:00"
-    },
-    {
-      "id": "905eb767",
-      "image": "img/905eb767.png",
-      "image_sha": "3f11cbc86d854d658a66bd28263efcdd1a7fbea8",
-      "url": "https://www.radiodos.com.ar/218325-cuanto-cuesta-y-como-comprar-desde-argentina-al-lionel-messi-modo-ken-de-barbie",
-      "title": "Cuanto cuésta y cómo comprar desde Argentina al Lionel Messi modo Ken de Barbie",
-      "volanta": "NOVEDAD",
-      "date": "2026-12-09T14:02:13+00:00"
     }
   ]
 }
