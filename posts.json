@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T11:03:09+00:00",
+  "updated": "2026-12-11T11:27:48+00:00",
   "posts": [
+    {
+      "id": "a871cde4",
+      "image": "img/a871cde4.png",
+      "image_sha": "ad06446851a9d2c2b5009c15904ac5892fc8f96e",
+      "url": "https://www.radiodos.com.ar/218446-visita-el-pesebre-mas-grande-de-la-ciudad-en-la-parroquia-nuestra-senora-de-itati",
+      "title": "Visitá el pesebre más grande de la Ciudad en la parroquia nuestra Señora de Itatí",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-11T11:27:48+00:00"
+    },
     {
       "id": "d938dc9d",
       "image": "img/d938dc9d.png",
@@ -531,15 +540,6 @@
       "title": "El Gobierno Nacional estableció un aumento del Salario Mínimo Vital y Móvil para enero de 2027",
       "volanta": "POR DECRETO",
       "date": "2026-12-09T12:49:13+00:00"
-    },
-    {
-      "id": "1797146f",
-      "image": "img/1797146f.png",
-      "image_sha": "fe0683bec1ba5a2860884b52ba4cce633b041c6b",
-      "url": "https://www.radiodos.com.ar/218312-javier-milei-encabeza-en-el-banco-central-la-promulgacion-de-la-reforma-de-su-carta-organica",
-      "title": "Javier Milei encabeza en el Banco Central la promulgación de la reforma de su Carta Orgánica",
-      "volanta": "Acto",
-      "date": "2026-12-09T12:22:39+00:00"
     }
   ]
 }
