@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T13:21:17+00:00",
+  "updated": "2026-12-11T13:38:21+00:00",
   "posts": [
+    {
+      "id": "0e944045",
+      "image": "img/0e944045.png",
+      "image_sha": "5ec20b285aaf7b72d7b8978cb9ac3fccd31b2f70",
+      "url": "https://www.radiodos.com.ar/218458-la-uca-respaldo-al-observatorio-de-la-deuda-social-y-a-agustin-salvia-tras-los-cuestionamientos-del-gobierno",
+      "title": "La UCA respaldó al Observatorio de la Deuda Social y a Agustín Salvia tras los cuestionamientos del Gobierno",
+      "volanta": "ECONOMÍA",
+      "date": "2026-12-11T13:38:21+00:00"
+    },
     {
       "id": "4a0191a6",
       "image": "img/4a0191a6.png",
@@ -531,15 +540,6 @@
       "title": "Soledad Pastorutti lanzó \"Alma Misionera\" y donará todas las regalías a causas solidarias",
       "volanta": "TEMAZO",
       "date": "2026-12-09T15:18:18+00:00"
-    },
-    {
-      "id": "60a86a37",
-      "image": "img/60a86a37.png",
-      "image_sha": "91e55acfe075d484b350d3cf761c03ae3a271bd5",
-      "url": "https://www.radiodos.com.ar/218335-wanda-nara-prepara-un-megafestejo-por-sus-40-anos-200-invitados-grabacion-y-shows-en-vivo",
-      "title": "Wanda Nara prepara un megafestejo por sus 40 años: 200 invitados, grabación y shows en vivo",
-      "volanta": "CELEBRAR LA VIDA",
-      "date": "2026-12-09T14:26:58+00:00"
     }
   ]
 }
