@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T21:03:33+00:00",
+  "updated": "2026-12-11T21:30:06+00:00",
   "posts": [
+    {
+      "id": "010c09ed",
+      "image": "img/010c09ed.png",
+      "image_sha": "463ade2d8d6715948799098e7e10751bafd9a3b5",
+      "url": "https://www.radiodos.com.ar/218485-leandro-zdero-esta-internado-tras-sufrir-un-pico-de-presion",
+      "title": "Leandro Zdero está internado tras sufrir un pico de presión",
+      "volanta": "CHACO",
+      "date": "2026-12-11T21:30:06+00:00"
+    },
     {
       "id": "2da9d4ca",
       "image": "img/2da9d4ca.png",
@@ -531,15 +540,6 @@
       "title": "El CIN rechazó negociar por fuera de la ley y exigió $11 billones para el presupuesto universitario 2027",
       "volanta": "Continúa el reclamo",
       "date": "2026-12-09T20:34:00+00:00"
-    },
-    {
-      "id": "96026a53",
-      "image": "img/96026a53.png",
-      "image_sha": "93798063d72d0913de909b6454d5a74179345ff4",
-      "url": "https://www.radiodos.com.ar/218357-caso-loan-que-declaro-la-joven-que-viajo-con-carlos-perez-y-victoria-caillava-entre-corrientes-y-9-de-julio",
-      "title": "Caso Loan: Qué declaró la joven que viajó con Carlos Pérez y Victoria Caillava entre Corrientes y 9 de Julio",
-      "volanta": "Nueva audiencia",
-      "date": "2026-12-09T20:33:25+00:00"
     }
   ]
 }
