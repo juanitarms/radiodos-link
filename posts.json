@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:11:26+00:00",
+  "updated": "2026-12-11T23:12:05+00:00",
   "posts": [
+    {
+      "id": "f4393976",
+      "image": "img/f4393976.png",
+      "image_sha": "b2d932ecd7928f66bf721c3036613795283428d8",
+      "url": "https://www.radiodos.com.ar/218491-desbarataron-una-banda-narco-que-transportaba-46-kilos-de-cocaina",
+      "title": "Desbarataron una banda narco que transportaba 46 kilos de cocaína",
+      "volanta": "DESDE SALTA A CHACO",
+      "date": "2026-12-11T23:12:05+00:00"
+    },
     {
       "id": "77058bc1",
       "image": "img/77058bc1.png",
@@ -531,15 +540,6 @@
       "title": "Una motociclista embistió a un hombre, que debió ser hospitalizado de urgencia",
       "volanta": "CORRIENTES",
       "date": "2026-12-09T23:13:35+00:00"
-    },
-    {
-      "id": "c12f5287",
-      "image": "img/c12f5287.png",
-      "image_sha": "3335ced50699df518ad123aede03918e9fcebf0e",
-      "url": "https://www.radiodos.com.ar/218369-el-gobernador-jp-valdes-confirmo-el-bono-extraordinario-de-600-mil-pesos",
-      "title": "El gobernador JP Valdés confirmó el bono extraordinario de 600 mil pesos",
-      "volanta": "ADELANTO",
-      "date": "2026-12-09T23:06:51+00:00"
     }
   ]
 }
