@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:12:40+00:00",
+  "updated": "2026-12-11T23:15:39+00:00",
   "posts": [
+    {
+      "id": "7e3c6ecd",
+      "image": "img/7e3c6ecd.png",
+      "image_sha": "0c4388f03acc1ad29254c7530e2e171dad88c7a6",
+      "url": "https://www.radiodos.com.ar/218493-deporte-musica-y-propuestas-navidenas-para-disfrutar-el-fin-de-semana",
+      "title": "Deporte, música y propuestas navideñas para disfrutar el fin de semana",
+      "volanta": "EVENTOS EN CORRIENTES",
+      "date": "2026-12-11T23:15:39+00:00"
+    },
     {
       "id": "264dfce9",
       "image": "img/264dfce9.png",
@@ -531,15 +540,6 @@
       "title": "LNB: Atenas venció a Regatas en Corrientes y estiró su gran presente",
       "volanta": "Fue 75 a 69",
       "date": "2026-12-10T10:34:36+00:00"
-    },
-    {
-      "id": "9d34f262",
-      "image": "img/9d34f262.png",
-      "image_sha": "5f195db4e51cab27e111cc536d8c94dc67251bf3",
-      "url": "https://www.radiodos.com.ar/218370-el-eternauta-revelaron-nuevos-detalles-sobre-la-segunda-temporada-de-la-serie",
-      "title": "El Eternauta: revelaron nuevos detalles sobre la segunda temporada de la serie",
-      "volanta": "ENTRETENIMIENTO",
-      "date": "2026-12-09T23:24:59+00:00"
     }
   ]
 }
