@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T18:27:48+00:00",
+  "updated": "2026-12-11T19:16:39+00:00",
   "posts": [
+    {
+      "id": "632bc9e5",
+      "image": "img/632bc9e5.png",
+      "image_sha": "ac5d0659d7c8e945280d55f9d12097e53ee1b410",
+      "url": "https://www.radiodos.com.ar/218473-robaron-un-camion-de-empresa-avicola-en-ruta-12-piratas-del-asfalto-habrian-llevado-13-m-de-pesos",
+      "title": "Robaron un camión de empresa avícola en Ruta 12: \"piratas del asfalto\" habrían llevado 13 M de pesos",
+      "volanta": "CERCA DE PARADA COCO",
+      "date": "2026-12-11T19:16:39+00:00"
+    },
     {
       "id": "4c5a09ea",
       "image": "img/4c5a09ea.png",
@@ -531,15 +540,6 @@
       "title": "Copa Intercontinental: Con gol del correntino López, Palmeiras ganó y logró el Derbi de Las Américas",
       "volanta": "Fue 2 a 1",
       "date": "2026-12-09T20:09:03+00:00"
-    },
-    {
-      "id": "266238d4",
-      "image": "img/266238d4.png",
-      "image_sha": "c8f731340bd36658d46a8f5168ecbf994e6f54ed",
-      "url": "https://www.radiodos.com.ar/218356-reprochable-exabrupto-de-un-abogado-en-pleno-debate-en-el-juicio-por-loan-pena",
-      "title": "Reprochable exabrupto de un abogado en pleno debate en el juicio por Loan Peña",
-      "volanta": "INCONCEBIBLE",
-      "date": "2026-12-09T20:08:32+00:00"
     }
   ]
 }
