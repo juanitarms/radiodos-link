@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T17:33:05+00:00",
+  "updated": "2026-12-11T18:27:48+00:00",
   "posts": [
+    {
+      "id": "4c5a09ea",
+      "image": "img/4c5a09ea.png",
+      "image_sha": "f309f4757834cb77cf76da06d73be94ba178eb25",
+      "url": "https://www.radiodos.com.ar/218479-polich-superviso-una-obra-pluvial-que-beneficiara-a-barrios-de-la-zona-norte",
+      "title": "Polich supervisó una obra pluvial que beneficiará a barrios de la zona norte",
+      "volanta": "INFRAESTRUCTURA",
+      "date": "2026-12-11T18:27:48+00:00"
+    },
     {
       "id": "7416d08b",
       "image": "img/7416d08b.png",
@@ -531,15 +540,6 @@
       "title": "Reprochable exabrupto de un abogado en pleno debate en el juicio por Loan Peña",
       "volanta": "INCONCEBIBLE",
       "date": "2026-12-09T20:08:32+00:00"
-    },
-    {
-      "id": "f1dda7e0",
-      "image": "img/f1dda7e0.png",
-      "image_sha": "8b1deb2a79eb8ed2b6985e820ede787981cec0f3",
-      "url": "https://www.radiodos.com.ar/218351-dpec-incorpora-alertas-climaticas-a-su-asistente-virtual",
-      "title": "DPEC incorpora alertas climáticas a su Asistente Virtual",
-      "volanta": "Novedad",
-      "date": "2026-12-09T19:27:08+00:00"
     }
   ]
 }
