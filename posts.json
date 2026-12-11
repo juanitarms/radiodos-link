@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T17:32:02+00:00",
+  "updated": "2026-12-11T17:32:35+00:00",
   "posts": [
+    {
+      "id": "cc33b932",
+      "image": "img/cc33b932.png",
+      "image_sha": "5c2590d0403b8bba3616bcae3afa05dbb4619c25",
+      "url": "https://www.radiodos.com.ar/218476-zaira-nara-emociono-a-wanda-con-un-dulce-mensaje-por-sus-40-anos-mi-mitad-mi-orgullo",
+      "title": "Zaira Nara emocionó a Wanda con un dulce mensaje por sus 40 años: \"Mi mitad, mi orgullo\"",
+      "volanta": "FIESTA",
+      "date": "2026-12-11T17:32:35+00:00"
+    },
     {
       "id": "da8d1317",
       "image": "img/da8d1317.png",
@@ -531,15 +540,6 @@
       "title": "Cruz Roja Argentina se suma a \"Latinoamérica Unida Dona Sangre\"",
       "volanta": "Filial Corrientes",
       "date": "2026-12-09T18:21:33+00:00"
-    },
-    {
-      "id": "3ed31fae",
-      "image": "img/3ed31fae.png",
-      "image_sha": "8f462a24cda27b1dc05fa433f26d02f41ce3cccd",
-      "url": "https://www.radiodos.com.ar/218344-espiritu-navideno-la-muni-premiara-a-comerciantes-y-vecinos-por-sus-decoraciones-en-vidrieras-y-fachadas",
-      "title": "Espíritu navideño: la Muni premiará a comerciantes y vecinos por sus decoraciones en vidrieras y fachadas",
-      "volanta": "LANZAMIENTO DE CONCURSO",
-      "date": "2026-12-09T18:20:54+00:00"
     }
   ]
 }
