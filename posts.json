@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T12:11:13+00:00",
+  "updated": "2026-12-11T12:29:40+00:00",
   "posts": [
+    {
+      "id": "7b120f69",
+      "image": "img/7b120f69.png",
+      "image_sha": "30568c00644d12a321bef475826443fdb6c80c2b",
+      "url": "https://www.radiodos.com.ar/218457-el-regatas-de-oro-fue-para-anita-romero",
+      "title": "El Regatas de Oro fue para Anita Romero",
+      "volanta": "Institucional",
+      "date": "2026-12-11T12:29:40+00:00"
+    },
     {
       "id": "deabe2b5",
       "image": "img/deabe2b5.png",
@@ -531,15 +540,6 @@
       "title": "Paraguay: un empresario argentino murió durante el fuerte temporal",
       "volanta": "TRAGEDIA",
       "date": "2026-12-09T13:48:19+00:00"
-    },
-    {
-      "id": "8cd3dbe7",
-      "image": "img/8cd3dbe7.png",
-      "image_sha": "5fead84bdc522a668a9a0c03f526fc5061d04bd0",
-      "url": "https://www.radiodos.com.ar/218311-en-caba-j-p-valdes-busca-concretar-la-obra-de-ensanchamiento-de-un-tramo-de-rn12",
-      "title": "En CABA, J P Valdés busca concretar la obra de ensanchamiento de un tramo de RN12",
-      "volanta": "AGENDA NACIONAL",
-      "date": "2026-12-09T13:23:23+00:00"
     }
   ]
 }
