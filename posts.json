@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:02:45+00:00",
+  "updated": "2026-12-11T23:03:16+00:00",
   "posts": [
+    {
+      "id": "b004c949",
+      "image": "img/b004c949.png",
+      "image_sha": "ebf2fd76a8ec45ae9d210cf946c3cc89f6c93104",
+      "url": "https://www.radiodos.com.ar/218488-el-hospital-escuela-de-corrientes-cumplio-50-anos-y-proyecta-una-nueva-etapa-de-crecimiento",
+      "title": "El Hospital Escuela de Corrientes cumplió 50 años y proyecta una nueva etapa de crecimiento",
+      "volanta": "SALUD PÚBLICA",
+      "date": "2026-12-11T23:03:16+00:00"
+    },
     {
       "id": "46377bcd",
       "image": "img/46377bcd.png",
@@ -531,15 +540,6 @@
       "title": "Serios inconvenientes por ráfagas de viento de cerca 90 km por hora en localidad de Corrientes",
       "volanta": "DAÑOS",
       "date": "2026-12-09T22:30:16+00:00"
-    },
-    {
-      "id": "0e1f60a3",
-      "image": "img/0e1f60a3.png",
-      "image_sha": "1289d7a8eeca7bdbc81c4d9115b99dca95f08bd2",
-      "url": "https://www.radiodos.com.ar/218363-jueces-de-garantias-reclaman-al-superior-tribunal-equiparacion-legal-y-presupuestaria",
-      "title": "Jueces de Garantías reclaman al Superior Tribunal equiparación legal y presupuestaria",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-09T22:29:41+00:00"
     }
   ]
 }
