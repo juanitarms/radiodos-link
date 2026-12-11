@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:01:17+00:00",
+  "updated": "2026-12-11T23:02:45+00:00",
   "posts": [
+    {
+      "id": "46377bcd",
+      "image": "img/46377bcd.png",
+      "image_sha": "4c02f3aa636d63298e46eb93d6f47ee88f909d63",
+      "url": "https://www.radiodos.com.ar/218489-el-papa-leon-xiv-ordeno-al-clero-denunciar-los-casos-de-abusos-sexuales",
+      "title": "El papa León XIV ordenó al clero denunciar los casos de abusos sexuales",
+      "volanta": "vaticano",
+      "date": "2026-12-11T23:02:45+00:00"
+    },
     {
       "id": "ceded5d6",
       "image": "img/ceded5d6.png",
@@ -531,15 +540,6 @@
       "title": "Jueces de Garantías reclaman al Superior Tribunal equiparación legal y presupuestaria",
       "volanta": "CORRIENTES",
       "date": "2026-12-09T22:29:41+00:00"
-    },
-    {
-      "id": "3ae2e160",
-      "image": "img/3ae2e160.png",
-      "image_sha": "4e6fac16bb0f50f5e5fd66dfa6574206a8600ba6",
-      "url": "https://www.radiodos.com.ar/218352-ganarle-a-la-pantalla-la-gimnasia-ritmica-como-aliada-para-alejar-a-los-chicos-del-celular-y-tablet",
-      "title": "Ganarle a la pantalla: La gimnasia rítmica como aliada para alejar a los chicos del celular y tablet",
-      "volanta": "Un flagelo moderno",
-      "date": "2026-12-09T21:07:46+00:00"
     }
   ]
 }
