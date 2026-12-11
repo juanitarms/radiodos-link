@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T17:32:35+00:00",
+  "updated": "2026-12-11T17:33:05+00:00",
   "posts": [
+    {
+      "id": "7416d08b",
+      "image": "img/7416d08b.png",
+      "image_sha": "a1265d7a80a89a69fd466f6bada3bdd7509cf39c",
+      "url": "https://www.radiodos.com.ar/218472-voy-a-llorar-la-emocion-de-lali-esposito-al-hablar-del-amor-que-recibe-de-sus-fanaticos",
+      "title": "\"Voy a llorar\": la emoción de Lali Espósito al hablar del amor que recibe de sus fanáticos",
+      "volanta": "SINCERA",
+      "date": "2026-12-11T17:33:05+00:00"
+    },
     {
       "id": "cc33b932",
       "image": "img/cc33b932.png",
@@ -531,15 +540,6 @@
       "title": "DPEC incorpora alertas climáticas a su Asistente Virtual",
       "volanta": "Novedad",
       "date": "2026-12-09T19:27:08+00:00"
-    },
-    {
-      "id": "236b983f",
-      "image": "img/236b983f.png",
-      "image_sha": "e8f35bc0aa140445fa3106ca1031086d39343425",
-      "url": "https://www.radiodos.com.ar/218345-cruz-roja-argentina-se-suma-a-latinoamerica-unida-dona-sangre",
-      "title": "Cruz Roja Argentina se suma a \"Latinoamérica Unida Dona Sangre\"",
-      "volanta": "Filial Corrientes",
-      "date": "2026-12-09T18:21:33+00:00"
     }
   ]
 }
