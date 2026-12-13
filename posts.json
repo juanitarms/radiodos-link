@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T13:29:53+00:00",
+  "updated": "2026-12-13T15:27:14+00:00",
   "posts": [
+    {
+      "id": "ca830386",
+      "image": "img/ca830386.png",
+      "image_sha": "9be4c056427f28cfc4bde1fa01ec3448dceb3c72",
+      "url": "https://www.radiodos.com.ar/218530-stefano-di-carlo-confirmo-que-leonardo-ponzio-sera-el-dt-de-river-en-2027",
+      "title": "Stefano Di Carlo confirmó que Leonardo Ponzio será el DT de River en 2027",
+      "volanta": "river campeón",
+      "date": "2026-12-13T15:27:14+00:00"
+    },
     {
       "id": "d2387b25",
       "image": "img/d2387b25.png",
@@ -531,15 +540,6 @@
       "title": "La provincia de Corrientes lanzó su ecosistema de transformación digital para simplificar el acceso a trámites, servicios e información",
       "volanta": "MODERNIZACIÓN",
       "date": "2026-12-10T12:11:21+00:00"
-    },
-    {
-      "id": "358f027f",
-      "image": "img/358f027f.png",
-      "image_sha": "050b72204ce91c2a39bcac9a9b34ba6d17de6af6",
-      "url": "https://www.radiodos.com.ar/218378-declaran-abstracto-un-amparo-presentado-por-la-asociacion-civil-red-mujeres-para-la-justicia",
-      "title": "Declaran abstracto un amparo presentado por la Asociación Civil Red Mujeres para la Justicia",
-      "volanta": "PODER JUDICIAL",
-      "date": "2026-12-10T11:35:30+00:00"
     }
   ]
 }
