@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T17:48:29+00:00",
+  "updated": "2026-12-13T17:49:05+00:00",
   "posts": [
+    {
+      "id": "0ce43345",
+      "image": "img/0ce43345.png",
+      "image_sha": "2b5c465e1a89b8e6e982797106f74b2177fd749d",
+      "url": "https://www.radiodos.com.ar/218529-el-peronismo-se-movilizo-a-santo-tome-y-convoco-a-internas-para-marzo",
+      "title": "El peronismo se movilizó a Santo Tome y convocó a internas para marzo",
+      "volanta": "CONGRESO PROVINCIAL PARTIDARIO",
+      "date": "2026-12-13T17:49:05+00:00"
+    },
     {
       "id": "e517bd3d",
       "image": "img/e517bd3d.png",
@@ -531,15 +540,6 @@
       "title": "Buscan a un adolescente que se ausentó de su hogar",
       "volanta": "COMISARIA PRIMERA DE LA MUJER Y EL MENOR",
       "date": "2026-12-10T13:09:22+00:00"
-    },
-    {
-      "id": "ddf5b561",
-      "image": "img/ddf5b561.png",
-      "image_sha": "aeb0023695727d52cbadf148cd09b1413c2d0307",
-      "url": "https://www.radiodos.com.ar/218385-internaron-a-un-hombre-en-el-hospital-llano-y-provoco-danos-en-una-ventana",
-      "title": "Internaron a un hombre en el Hospital Llano y provocó daños en una ventana",
-      "volanta": "ESTABA DEMORADO",
-      "date": "2026-12-10T12:52:17+00:00"
     }
   ]
 }
