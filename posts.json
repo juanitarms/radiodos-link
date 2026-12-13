@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T15:27:14+00:00",
+  "updated": "2026-12-13T15:33:30+00:00",
   "posts": [
+    {
+      "id": "a9678531",
+      "image": "img/a9678531.png",
+      "image_sha": "99fc15dd6c6d84922a0402c605881165982e1547",
+      "url": "https://www.radiodos.com.ar/218532-el-gobernador-valdes-recorre-las-zonas-afectadas-por-el-temporal-en-sauce",
+      "title": "El gobernador Valdés recorre las zonas afectadas por el temporal en Sauce",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-13T15:33:30+00:00"
+    },
     {
       "id": "ca830386",
       "image": "img/ca830386.png",
@@ -531,15 +540,6 @@
       "title": "Motociclista herida tras un choque en rotonda Poncho Verde",
       "volanta": "ESTA MAÑANA",
       "date": "2026-12-10T12:27:02+00:00"
-    },
-    {
-      "id": "28a1b2a3",
-      "image": "img/28a1b2a3.png",
-      "image_sha": "3a6635e24b771905bb67f3e0b92c413290ce113f",
-      "url": "https://www.radiodos.com.ar/218382-la-provincia-de-corrientes-lanzo-su-ecosistema-de-transformacion-digital-para-simplificar-el-acceso-a-tramites-servicios-e-informacion",
-      "title": "La provincia de Corrientes lanzó su ecosistema de transformación digital para simplificar el acceso a trámites, servicios e información",
-      "volanta": "MODERNIZACIÓN",
-      "date": "2026-12-10T12:11:21+00:00"
     }
   ]
 }
