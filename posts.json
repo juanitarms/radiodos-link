@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-11T23:16:13+00:00",
+  "updated": "2026-12-13T13:29:53+00:00",
   "posts": [
+    {
+      "id": "d2387b25",
+      "image": "img/d2387b25.png",
+      "image_sha": "114f812c6b65b1292e2938ed84b982a2b120772f",
+      "url": "https://www.radiodos.com.ar/218521-luis-miguel-agoto-su-primer-show-en-velez-y-sigue-la-venta-de-entradas-para-la-segunda-fecha",
+      "title": "Luis Miguel agotó su primer show en Vélez y sigue la venta de entradas para la segunda fecha",
+      "volanta": "EL REY SOL",
+      "date": "2026-12-13T13:29:53+00:00"
+    },
     {
       "id": "f0d0bb71",
       "image": "img/f0d0bb71.png",
@@ -531,15 +540,6 @@
       "title": "Declaran abstracto un amparo presentado por la Asociación Civil Red Mujeres para la Justicia",
       "volanta": "PODER JUDICIAL",
       "date": "2026-12-10T11:35:30+00:00"
-    },
-    {
-      "id": "760a5899",
-      "image": "img/760a5899.png",
-      "image_sha": "a56ab01227817c4b522fd2383139035392290ff2",
-      "url": "https://www.radiodos.com.ar/218377-vestia-ropa-municipal-y-ofrecia-bolsas-de-residuos-se-robo-dos-celulares",
-      "title": "Vestía ropa municipal y ofrecía bolsas de residuos: se robó dos celulares",
-      "volanta": "B° Molina Punta",
-      "date": "2026-12-10T10:53:12+00:00"
     }
   ]
 }
