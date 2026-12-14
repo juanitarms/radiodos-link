@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T11:25:22+00:00",
+  "updated": "2026-12-14T11:49:34+00:00",
   "posts": [
+    {
+      "id": "172fe6b6",
+      "image": "img/172fe6b6.png",
+      "image_sha": "d0d0a1c69e5339053ecb986a95c94b8a32b60fac",
+      "url": "https://www.radiodos.com.ar/218550-corrientes-fallecio-un-hombre-al-ser-alcanzado-por-un-rayo",
+      "title": "Corrientes: falleció un hombre al ser alcanzado por un rayo",
+      "volanta": "ZONA RURAL DE LAVALLE",
+      "date": "2026-12-14T11:49:34+00:00"
+    },
     {
       "id": "4847a162",
       "image": "img/4847a162.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio suma clases gratuitas de natación y aquagym en las playas para disfrutar",
       "volanta": "VERANO EN CORRIENTES",
       "date": "2026-12-10T16:13:49+00:00"
-    },
-    {
-      "id": "22c0596d",
-      "image": "img/22c0596d.png",
-      "image_sha": "752c4a6216137ee4e177a99b5e5b834e350f3414",
-      "url": "https://www.radiodos.com.ar/218404-daniela-christiansson-revelo-que-piensa-de-wanda-nara-y-reconocio-que-tuvo-crisis-con-maxi-lopez-le-corte-el-telefono",
-      "title": "Daniela Christiansson reveló qué piensa de Wanda Nara y reconoció que tuvo crisis con Maxi López: \"Le corté el teléfono\"",
-      "volanta": "¿QUÉ PASÓ?",
-      "date": "2026-12-10T15:00:42+00:00"
     }
   ]
 }
