@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T16:28:29+00:00",
+  "updated": "2026-12-14T17:52:48+00:00",
   "posts": [
+    {
+      "id": "6c6e62f0",
+      "image": "img/6c6e62f0.png",
+      "image_sha": "4e5fdab8817c5b346a7be2741441662e8f5f28b9",
+      "url": "https://www.radiodos.com.ar/218589-vecinos-retuvieron-a-un-hombre-que-golpeaba-a-su-pareja-en-medio-de-una-plaza",
+      "title": "Vecinos retuvieron a un hombre que golpeaba a su pareja en medio de una plaza",
+      "volanta": "CHACO",
+      "date": "2026-12-14T17:52:48+00:00"
+    },
     {
       "id": "28a9e94c",
       "image": "img/28a9e94c.png",
@@ -531,15 +540,6 @@
       "title": "El Senado aprobó el Régimen de Mercados Ambientales",
       "volanta": "CORRIENTES",
       "date": "2026-12-10T21:59:10+00:00"
-    },
-    {
-      "id": "f1e41325",
-      "image": "img/f1e41325.png",
-      "image_sha": "00200c118e83cafcb2596c22831af4b6d7d4f600",
-      "url": "https://www.radiodos.com.ar/218432-habra-un-bono-navideno-de-500-mil-pesos-para-empleados-de-la-municipalidad-de-goya",
-      "title": "Habrá un Bono Navideño de 500 mil pesos para empleados de la Municipalidad de Goya",
-      "volanta": "REGALO",
-      "date": "2026-12-10T21:58:37+00:00"
     }
   ]
 }
