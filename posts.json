@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T21:45:29+00:00",
+  "updated": "2026-12-14T21:47:06+00:00",
   "posts": [
+    {
+      "id": "60da4545",
+      "image": "img/60da4545.png",
+      "image_sha": "aa0040c2916347ebeef420ab2312701282aacc6b",
+      "url": "https://www.radiodos.com.ar/218599-continua-la-asistencia-en-las-localidades-de-corrientes-afectadas-por-el-temporal",
+      "title": "Continúa la asistencia en las localidades de Corrientes afectadas por el temporal",
+      "volanta": "SIGUE EL ALERTA",
+      "date": "2026-12-14T21:47:06+00:00"
+    },
     {
       "id": "39e11a3b",
       "image": "img/39e11a3b.png",
@@ -531,15 +540,6 @@
       "title": "Visitá el pesebre más grande de la Ciudad en la parroquia nuestra Señora de Itatí",
       "volanta": "CORRIENTES",
       "date": "2026-12-11T11:27:48+00:00"
-    },
-    {
-      "id": "d938dc9d",
-      "image": "img/d938dc9d.png",
-      "image_sha": "28807776606e905d865599c1f056553a22b8d66d",
-      "url": "https://www.radiodos.com.ar/218449-la-inflacion-de-noviembre-daria-un-respiro-el-nea-sigue-rezagado",
-      "title": "La inflación de noviembre daría un respiro: el NEA sigue rezagado",
-      "volanta": "PRECIOS AL CONSUMIDOR",
-      "date": "2026-12-11T11:03:09+00:00"
     }
   ]
 }
