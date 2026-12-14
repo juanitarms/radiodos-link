@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T21:00:42+00:00",
+  "updated": "2026-12-14T21:21:41+00:00",
   "posts": [
+    {
+      "id": "c778d428",
+      "image": "img/c778d428.png",
+      "image_sha": "4c5c0949eba0a9664cb17c7ad3e863cbaa366ed9",
+      "url": "https://www.radiodos.com.ar/218598-el-vicegobernador-pedro-braillard-poccard-recibio-al-embajador-de-la-republica-del-peru",
+      "title": "El vicegobernador Pedro Braillard Poccard recibió al embajador de la República del Perú",
+      "volanta": "VISITA PROTOCOLAR",
+      "date": "2026-12-14T21:21:41+00:00"
+    },
     {
       "id": "baf21b7b",
       "image": "img/baf21b7b.png",
@@ -531,15 +540,6 @@
       "title": "Bajo una pedrada, detuvieron a un joven acusado de robos reiterados",
       "volanta": "Barrio ArazatÍ",
       "date": "2026-12-11T10:45:04+00:00"
-    },
-    {
-      "id": "8af47174",
-      "image": "img/8af47174.png",
-      "image_sha": "825e5c719029c5fc80b86e98a6e73335ae8cc3fa",
-      "url": "https://www.radiodos.com.ar/218440-confirmaron-la-identidad-de-un-joven-desaparecido-durante-la-ultima-dictadura-militar",
-      "title": "Confirmaron la identidad de un joven desaparecido durante la última dictadura militar",
-      "volanta": "MAR DEL PLATA",
-      "date": "2026-12-10T23:45:48+00:00"
     }
   ]
 }
