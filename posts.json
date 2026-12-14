@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T17:52:48+00:00",
+  "updated": "2026-12-14T17:53:22+00:00",
   "posts": [
+    {
+      "id": "e51df036",
+      "image": "img/e51df036.png",
+      "image_sha": "e513716e270d9ef3fe92a8337ed21743d50a6280",
+      "url": "https://www.radiodos.com.ar/218590-china-un-fuerte-terremoto-de-magnitud-58-dejo-al-menos-62-muertos-y-mas-de-120-heridos",
+      "title": "China: un fuerte terremoto de magnitud 5,8 dejó al menos 62 muertos y más de 120 heridos",
+      "volanta": "DESASTRE NATURAL",
+      "date": "2026-12-14T17:53:22+00:00"
+    },
     {
       "id": "6c6e62f0",
       "image": "img/6c6e62f0.png",
@@ -531,15 +540,6 @@
       "title": "Román Riquelme: \"A este club se lo debo todo, lo único que quiero es ver al hincha festejar\"",
       "volanta": "Segundo semestre exitoso",
       "date": "2026-12-10T21:59:58+00:00"
-    },
-    {
-      "id": "a9982dbf",
-      "image": "img/a9982dbf.png",
-      "image_sha": "a8dcff42a2d5624c0ada28449ce7f01c383126fc",
-      "url": "https://www.radiodos.com.ar/218434-el-senado-aprobo-el-regimen-de-mercados-ambientales",
-      "title": "El Senado aprobó el Régimen de Mercados Ambientales",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-10T21:59:10+00:00"
     }
   ]
 }
