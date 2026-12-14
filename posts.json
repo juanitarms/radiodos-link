@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T20:58:39+00:00",
+  "updated": "2026-12-14T21:00:09+00:00",
   "posts": [
+    {
+      "id": "9f569c7e",
+      "image": "img/9f569c7e.png",
+      "image_sha": "dbe6a53fb3ff685638f5995f4539c1781474d9b4",
+      "url": "https://www.radiodos.com.ar/218595-asisten-a-familias-cuyas-casas-fueron-afectadas-por-vientos-huracanados-en-el-interior-de-corrientes",
+      "title": "Asisten a familias cuyas casas fueron afectadas por vientos huracanados en el interior de Corrientes",
+      "volanta": "SANTO TOME",
+      "date": "2026-12-14T21:00:09+00:00"
+    },
     {
       "id": "56f816c4",
       "image": "img/56f816c4.png",
@@ -531,15 +540,6 @@
       "title": "Ortega remarcó el consenso y la modernización para su llegada al STJ",
       "volanta": "JUSTICIA CORRENTINA",
       "date": "2026-12-10T23:44:47+00:00"
-    },
-    {
-      "id": "ff0fd869",
-      "image": "img/ff0fd869.png",
-      "image_sha": "946d9aa0c94e8c465af9d7f6a7c0aba940dc6412",
-      "url": "https://www.radiodos.com.ar/218438-las-transferencias-automaticas-de-nacion-a-corrientes-registraron-una-caida-del-4",
-      "title": "Las transferencias automáticas de Nación a Corrientes registraron una caída del 4%",
-      "volanta": "COPARTICIPACIÓN",
-      "date": "2026-12-10T23:44:15+00:00"
     }
   ]
 }
