@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T23:53:54+00:00",
+  "updated": "2026-12-14T23:55:13+00:00",
   "posts": [
+    {
+      "id": "5c7b8691",
+      "image": "img/5c7b8691.png",
+      "image_sha": "e61b8a952149d68673bc60f38870dd309ee3e8a6",
+      "url": "https://www.radiodos.com.ar/218603-argentina-y-estados-unidos-firmaron-un-memorando-de-entendimiento-sobre-prosperidad-tecnologica-en-el-marco-del-g20",
+      "title": "Argentina y Estados Unidos firmaron un Memorando de Entendimiento sobre Prosperidad Tecnológica en el marco del G20",
+      "volanta": "acuerdo",
+      "date": "2026-12-14T23:55:13+00:00"
+    },
     {
       "id": "428c2e09",
       "image": "img/428c2e09.png",
@@ -531,15 +540,6 @@
       "title": "Historia: Faustino Oro es el campeón argentino de ajedrez más joven de todos los tiempos",
       "volanta": "UN GENIO",
       "date": "2026-12-11T12:56:42+00:00"
-    },
-    {
-      "id": "7b120f69",
-      "image": "img/7b120f69.png",
-      "image_sha": "30568c00644d12a321bef475826443fdb6c80c2b",
-      "url": "https://www.radiodos.com.ar/218457-el-regatas-de-oro-fue-para-anita-romero",
-      "title": "El Regatas de Oro fue para Anita Romero",
-      "volanta": "Institucional",
-      "date": "2026-12-11T12:29:40+00:00"
     }
   ]
 }
