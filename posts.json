@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T17:53:22+00:00",
+  "updated": "2026-12-14T20:40:27+00:00",
   "posts": [
+    {
+      "id": "47064910",
+      "image": "img/47064910.png",
+      "image_sha": "9f4724c97d89161fe085ff89e615d2da933b4708",
+      "url": "https://www.radiodos.com.ar/218593-corrientes-sostiene-familias-ultimos-dias-para-acceder-a-la-refinanciacion-de-tarjetas-de-credito-del-banco",
+      "title": "Corrientes Sostiene Familias: Últimos días para acceder a la refinanciación de tarjetas de crédito del BanCo",
+      "volanta": "ALIVIO FINANCIERO",
+      "date": "2026-12-14T20:40:27+00:00"
+    },
     {
       "id": "e51df036",
       "image": "img/e51df036.png",
@@ -531,15 +540,6 @@
       "title": "El Senado de Corrientes aprobó el pliego de Ortega para el STJ y acordó la llegada del nuevo Fiscal de Estado",
       "volanta": "ADELANTO",
       "date": "2026-12-10T22:00:37+00:00"
-    },
-    {
-      "id": "0742eeec",
-      "image": "img/0742eeec.png",
-      "image_sha": "4044a986451a242ca3bf1493ff64322d2a2ac11f",
-      "url": "https://www.radiodos.com.ar/218433-roman-riquelme-a-este-club-se-lo-debo-todo-lo-unico-que-quiero-es-ver-al-hincha-festejar",
-      "title": "Román Riquelme: \"A este club se lo debo todo, lo único que quiero es ver al hincha festejar\"",
-      "volanta": "Segundo semestre exitoso",
-      "date": "2026-12-10T21:59:58+00:00"
     }
   ]
 }
