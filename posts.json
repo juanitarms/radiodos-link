@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T20:40:27+00:00",
+  "updated": "2026-12-14T20:41:06+00:00",
   "posts": [
+    {
+      "id": "e0ae422f",
+      "image": "img/e0ae422f.png",
+      "image_sha": "45679b234f5975d5acf95b6619ecf44fd94704cb",
+      "url": "https://www.radiodos.com.ar/218592-javier-milei-en-el-g20-desregular-es-liberar-al-empresario-del-estado",
+      "title": "Javier Milei en el G20: \"Desregular es liberar al empresario del Estado\"",
+      "volanta": "En miami",
+      "date": "2026-12-14T20:41:06+00:00"
+    },
     {
       "id": "47064910",
       "image": "img/47064910.png",
@@ -531,15 +540,6 @@
       "title": "Destituyeron a la Viceintendente de una localidad del interior de Corrientes",
       "volanta": "ADELANTO DE RADIO DOS",
       "date": "2026-12-10T22:05:59+00:00"
-    },
-    {
-      "id": "04a6a6da",
-      "image": "img/04a6a6da.png",
-      "image_sha": "d74aaf9a2033c82bfbb32e6735417890f38a1361",
-      "url": "https://www.radiodos.com.ar/218435-el-senado-de-corrientes-aprobo-el-pliego-de-ortega-para-el-stj-y-acordo-la-llegada-del-nuevo-fiscal-de-estado",
-      "title": "El Senado de Corrientes aprobó el pliego de Ortega para el STJ y acordó la llegada del nuevo Fiscal de Estado",
-      "volanta": "ADELANTO",
-      "date": "2026-12-10T22:00:37+00:00"
     }
   ]
 }
