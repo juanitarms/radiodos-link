@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T20:41:06+00:00",
+  "updated": "2026-12-14T20:56:17+00:00",
   "posts": [
+    {
+      "id": "4ebccf11",
+      "image": "img/4ebccf11.png",
+      "image_sha": "a73961e1e2bf17935f9bca9ace9daca16b23ed5f",
+      "url": "https://www.radiodos.com.ar/218591-colectivos-urbanos-fueron-atacados-a-pedradas-en-un-barrio-de-corrientes",
+      "title": "Colectivos urbanos fueron atacados a pedradas en un barrio de Corrientes",
+      "volanta": "ROTURAS",
+      "date": "2026-12-14T20:56:17+00:00"
+    },
     {
       "id": "e0ae422f",
       "image": "img/e0ae422f.png",
@@ -531,15 +540,6 @@
       "title": "Alerta en India por un brote del virus Nipah: cinco muertos y casi 700 personas aisladas",
       "volanta": "preocupación",
       "date": "2026-12-10T23:43:38+00:00"
-    },
-    {
-      "id": "30b25612",
-      "image": "img/30b25612.png",
-      "image_sha": "2b63cc08b419898d051ca47985346b907dbea982",
-      "url": "https://www.radiodos.com.ar/218437-destituyeron-a-la-viceintendente-de-una-localidad-del-interior-de-corrientes",
-      "title": "Destituyeron a la Viceintendente de una localidad del interior de Corrientes",
-      "volanta": "ADELANTO DE RADIO DOS",
-      "date": "2026-12-10T22:05:59+00:00"
     }
   ]
 }
