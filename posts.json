@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T01:39:34+00:00",
+  "updated": "2026-12-14T10:22:17+00:00",
   "posts": [
+    {
+      "id": "5c5d3bb3",
+      "image": "img/5c5d3bb3.png",
+      "image_sha": "a7667887a52e6843324b335933ac9dbd85d2a877",
+      "url": "https://www.radiodos.com.ar/218545-hirieron-a-punaladas-a-historico-exgoleador-de-mandiyu",
+      "title": "Hirieron a puñaladas a histórico exgoleador de Mandiyú",
+      "volanta": "APUNTAN A DOS HERMANOS",
+      "date": "2026-12-14T10:22:17+00:00"
+    },
     {
       "id": "7e2fe796",
       "image": "img/7e2fe796.png",
@@ -531,15 +540,6 @@
       "title": "Martín Arévalo: \"Rodrigo de Paul no volverá a Racing en este mercado de pases\"",
       "volanta": "ADIÓS A LA ILUSIÓN",
       "date": "2026-12-10T13:56:37+00:00"
-    },
-    {
-      "id": "47beb421",
-      "image": "img/47beb421.png",
-      "image_sha": "46e1e563327e9dc645cb48c8b5605634156e0e4e",
-      "url": "https://www.radiodos.com.ar/218390-malvinas-presentaron-un-proyecto-para-reconocer-como-veteranos-a-quienes-participaron-desde-el-continente",
-      "title": "Malvinas: presentaron un proyecto para reconocer como veteranos a quienes participaron desde el continente",
-      "volanta": "RECLAMO",
-      "date": "2026-12-10T13:37:27+00:00"
     }
   ]
 }
