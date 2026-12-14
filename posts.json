@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-13T17:49:05+00:00",
+  "updated": "2026-12-14T01:39:34+00:00",
   "posts": [
+    {
+      "id": "7e2fe796",
+      "image": "img/7e2fe796.png",
+      "image_sha": "f30f2ca2a8fbe0d3177eda4e055bbf4ca7afdeba",
+      "url": "https://www.radiodos.com.ar/218540-el-oficialismo-partidario-se-impuso-en-las-internas-de-la-ucr",
+      "title": "El oficialismo partidario se impuso en las internas de la UCR",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-14T01:39:34+00:00"
+    },
     {
       "id": "0ce43345",
       "image": "img/0ce43345.png",
@@ -531,15 +540,6 @@
       "title": "Malvinas: presentaron un proyecto para reconocer como veteranos a quienes participaron desde el continente",
       "volanta": "RECLAMO",
       "date": "2026-12-10T13:37:27+00:00"
-    },
-    {
-      "id": "cf1fe3b2",
-      "image": "img/cf1fe3b2.png",
-      "image_sha": "6481bc28a567beef5973303321724755c5d553ac",
-      "url": "https://www.radiodos.com.ar/218389-buscan-a-un-adolescente-que-se-ausento-de-su-hogar",
-      "title": "Buscan a un adolescente que se ausentó de su hogar",
-      "volanta": "COMISARIA PRIMERA DE LA MUJER Y EL MENOR",
-      "date": "2026-12-10T13:09:22+00:00"
     }
   ]
 }
