@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T21:47:06+00:00",
+  "updated": "2026-12-14T21:48:17+00:00",
   "posts": [
+    {
+      "id": "4538cb73",
+      "image": "img/4538cb73.png",
+      "image_sha": "94f4636c09ace4409068f6f836289f3c5fd8e96a",
+      "url": "https://www.radiodos.com.ar/218600-corrientes-demoraron-a-dos-menores-que-hacian-maniobras-peligrosas-en-moto",
+      "title": "Corrientes: demoraron a dos menores que hacían maniobras peligrosas en moto",
+      "volanta": "Imprudencia vial",
+      "date": "2026-12-14T21:48:17+00:00"
+    },
     {
       "id": "60da4545",
       "image": "img/60da4545.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: Entró en un edificio y se robó una bicicleta",
       "volanta": "BARRIO LIBERTAD",
       "date": "2026-12-11T11:46:38+00:00"
-    },
-    {
-      "id": "a871cde4",
-      "image": "img/a871cde4.png",
-      "image_sha": "ad06446851a9d2c2b5009c15904ac5892fc8f96e",
-      "url": "https://www.radiodos.com.ar/218446-visita-el-pesebre-mas-grande-de-la-ciudad-en-la-parroquia-nuestra-senora-de-itati",
-      "title": "Visitá el pesebre más grande de la Ciudad en la parroquia nuestra Señora de Itatí",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-11T11:27:48+00:00"
     }
   ]
 }
