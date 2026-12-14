@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T21:00:09+00:00",
+  "updated": "2026-12-14T21:00:42+00:00",
   "posts": [
+    {
+      "id": "baf21b7b",
+      "image": "img/baf21b7b.png",
+      "image_sha": "ec42f90c40abff5c22c5e906b88c6dc128bd1c93",
+      "url": "https://www.radiodos.com.ar/218594-itati-el-rio-parana-alcanzo-los-680-metros-y-preven-marcas-historicas-en-los-proximosdias",
+      "title": "Itatí: el río Paraná alcanzó los 6,80 metros y prevén marcas históricas en los próximosdías",
+      "volanta": "crecida",
+      "date": "2026-12-14T21:00:42+00:00"
+    },
     {
       "id": "9f569c7e",
       "image": "img/9f569c7e.png",
@@ -531,15 +540,6 @@
       "title": "Confirmaron la identidad de un joven desaparecido durante la última dictadura militar",
       "volanta": "MAR DEL PLATA",
       "date": "2026-12-10T23:45:48+00:00"
-    },
-    {
-      "id": "fab0d1b4",
-      "image": "img/fab0d1b4.png",
-      "image_sha": "9daf6cce0ae2e20d6149e94f69703d9af6f56814",
-      "url": "https://www.radiodos.com.ar/218441-ortega-remarco-el-consenso-y-la-modernizacion-para-su-llegada-al-stj",
-      "title": "Ortega remarcó el consenso y la modernización para su llegada al STJ",
-      "volanta": "JUSTICIA CORRENTINA",
-      "date": "2026-12-10T23:44:47+00:00"
     }
   ]
 }
