@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T11:49:34+00:00",
+  "updated": "2026-12-14T12:19:36+00:00",
   "posts": [
+    {
+      "id": "58df8bce",
+      "image": "img/58df8bce.png",
+      "image_sha": "bf11066fcba5fb15ec8b0931128e2c18ca03a52a",
+      "url": "https://www.radiodos.com.ar/218549-apartan-a-policias-tras-denuncia-por-presunto-abuso-a-una-mujer-en-el-interior-de-corrientes",
+      "title": "Apartan a policías tras denuncia por presunto abuso a una mujer en el interior de Corrientes",
+      "volanta": "DECISIÓN",
+      "date": "2026-12-14T12:19:36+00:00"
+    },
     {
       "id": "172fe6b6",
       "image": "img/172fe6b6.png",
@@ -531,15 +540,6 @@
       "title": "La Copa \"La Muni\" de Newcom reunió a más de 24 equipos y coronó a sus campeones",
       "volanta": "DEPORTE Y ADULTOS MAYORES",
       "date": "2026-12-10T16:14:23+00:00"
-    },
-    {
-      "id": "f7e24440",
-      "image": "img/f7e24440.png",
-      "image_sha": "66385732c6f492bf254ab77118262e2e71157dc4",
-      "url": "https://www.radiodos.com.ar/218415-el-municipio-suma-clases-gratuitas-de-natacion-y-aquagym-en-las-playas-para-disfrutar",
-      "title": "El Municipio suma clases gratuitas de natación y aquagym en las playas para disfrutar",
-      "volanta": "VERANO EN CORRIENTES",
-      "date": "2026-12-10T16:13:49+00:00"
     }
   ]
 }
