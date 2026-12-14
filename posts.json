@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T14:41:43+00:00",
+  "updated": "2026-12-14T15:09:37+00:00",
   "posts": [
+    {
+      "id": "ac25ad14",
+      "image": "img/ac25ad14.png",
+      "image_sha": "bb96ce7d16fa5b8d9df7100a5ba914f3b8d08430",
+      "url": "https://www.radiodos.com.ar/218584-itati-el-pequeno-cottolengo-lanzo-una-campana-para-refaccionar-su-sede",
+      "title": "Itatí: El pequeño Cottolengo lanzó una campaña para refaccionar su sede",
+      "volanta": "Solidaridad",
+      "date": "2026-12-14T15:09:37+00:00"
+    },
     {
       "id": "05c4c140",
       "image": "img/05c4c140.png",
@@ -531,15 +540,6 @@
       "title": "Expulsión y duras suspensiones en la Liga Correntina tras las agresiones a los árbitros",
       "volanta": "FALLOS EJEMPLARES",
       "date": "2026-12-10T21:56:06+00:00"
-    },
-    {
-      "id": "5dea351b",
-      "image": "img/5dea351b.png",
-      "image_sha": "f83c756ee075d42ad1a3202ff198e4ece5cff3bc",
-      "url": "https://www.radiodos.com.ar/218431-trabajadores-de-foresta-tapebicua-rechazaron-la-oferte-de-un-fondo-inversor",
-      "title": "Trabajadores de foresta Tapebicuá rechazaron la oferte de un fondo inversor",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-10T21:05:08+00:00"
     }
   ]
 }
