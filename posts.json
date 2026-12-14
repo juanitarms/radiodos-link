@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T13:56:10+00:00",
+  "updated": "2026-12-14T14:23:38+00:00",
   "posts": [
+    {
+      "id": "69cbfdf7",
+      "image": "img/69cbfdf7.png",
+      "image_sha": "2fe40f2c18b44415d26dfe3e58ee98cc4bc458e1",
+      "url": "https://www.radiodos.com.ar/218581-canasta-navidena-mas-cara-productos-tipicos-subieron-hasta-55-en-un-ano",
+      "title": "Canasta navideña más cara: productos típicos subieron hasta 55% en un año",
+      "volanta": "ECONOMÍA",
+      "date": "2026-12-14T14:23:38+00:00"
+    },
     {
       "id": "94eaf7e4",
       "image": "img/94eaf7e4.png",
@@ -531,15 +540,6 @@
       "title": "El Hospital Pediátrico Juan Pablo II de Corrientes celebró sus 29 años",
       "volanta": "HACIENDO HISTORIA",
       "date": "2026-12-10T20:43:06+00:00"
-    },
-    {
-      "id": "723099ad",
-      "image": "img/723099ad.png",
-      "image_sha": "14d9c990500367fa0a3fa7159766b274ebbb20e3",
-      "url": "https://www.radiodos.com.ar/218427-lcf-duras-medidas-y-sumarios-tras-las-graves-agresiones-a-arbitros-en-cuartos-de-final",
-      "title": "LCF: Duras medidas y sumarios tras las graves agresiones a árbitros en cuartos de final",
-      "volanta": "Se busca una sanción ejemplificadora",
-      "date": "2026-12-10T20:42:35+00:00"
     }
   ]
 }
