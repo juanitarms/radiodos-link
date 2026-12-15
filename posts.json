@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T16:24:43+00:00",
+  "updated": "2026-12-15T17:46:39+00:00",
   "posts": [
+    {
+      "id": "1a565300",
+      "image": "img/1a565300.png",
+      "image_sha": "bc515a79c863c3e1b9cdafcdf1e851f487b5a4c5",
+      "url": "https://www.radiodos.com.ar/218652-salvador-giletto-estamos-convencidos-de-lo-que-hacemos",
+      "title": "Salvador Giletto: \"Estamos convencidos de lo que hacemos\"",
+      "volanta": "CON LA MENTE EN EL JUEGO",
+      "date": "2026-12-15T17:46:39+00:00"
+    },
     {
       "id": "6319c42a",
       "image": "img/6319c42a.png",
@@ -531,15 +540,6 @@
       "title": "Quedó filmado el millonario robo a un camión de avícola Santa Ana en Ruta 12",
       "volanta": "CERCA DE PARADA COCO",
       "date": "2026-12-11T21:34:16+00:00"
-    },
-    {
-      "id": "9da0e0a7",
-      "image": "img/9da0e0a7.png",
-      "image_sha": "7ca1751dac90de228f217098331a81e6fd17a750",
-      "url": "https://www.radiodos.com.ar/218482-alerta-sanitaria-por-sarampion-cuales-son-los-sintomas-y-como-prevenir",
-      "title": "Alerta sanitaria por sarampión: cuáles son los síntomas y cómo prevenir",
-      "volanta": "salud",
-      "date": "2026-12-11T21:31:53+00:00"
     }
   ]
 }
