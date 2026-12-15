@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T12:32:37+00:00",
+  "updated": "2026-12-15T13:00:29+00:00",
   "posts": [
+    {
+      "id": "d7a4f78a",
+      "image": "img/d7a4f78a.png",
+      "image_sha": "6baf5ba519cd38e673200fb64567b0531181aa37",
+      "url": "https://www.radiodos.com.ar/218619-murio-ramiro-el-nene-de-10-anos-que-fue-baleado-en-la-cabeza-en-san-fernando",
+      "title": "Murió Ramiro, el nene de 10 años que fue baleado en la cabeza en San Fernando",
+      "volanta": "LAMENTABLE",
+      "date": "2026-12-15T13:00:29+00:00"
+    },
     {
       "id": "2315ef19",
       "image": "img/2315ef19.png",
@@ -531,15 +540,6 @@
       "title": "Améndola defendió el Presupuesto 2027 destacando el modelo de desarrollo",
       "volanta": "Tras la sesión de 5 horas",
       "date": "2026-12-11T16:43:46+00:00"
-    },
-    {
-      "id": "04258e53",
-      "image": "img/04258e53.png",
-      "image_sha": "b3d76950a1e493ab12f026b2b17b50c1c678fc84",
-      "url": "https://www.radiodos.com.ar/218471-tini-stoessel-y-rodrigo-de-paul-juntos-en-san-isidro-la-foto-previa-a-su-boda-que-desperto-furor-en-redes",
-      "title": "Tini Stoessel y Rodrigo De Paul, juntos en San Isidro: la foto previa a su boda que despertó furor en redes",
-      "volanta": "MUY QUERIDOS",
-      "date": "2026-12-11T15:08:58+00:00"
     }
   ]
 }
