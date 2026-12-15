@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T13:37:32+00:00",
+  "updated": "2026-12-15T14:17:59+00:00",
   "posts": [
+    {
+      "id": "95932b52",
+      "image": "img/95932b52.png",
+      "image_sha": "6dbe14dfda427335e1fbc9e11fd7f77b53a56e0a",
+      "url": "https://www.radiodos.com.ar/218634-mirtha-legrand-y-susana-gimenez-se-reencontraran-en-television-como-fue-su-ultima-vez-juntas",
+      "title": "Mirtha Legrand y Susana Giménez se reencontrarán en televisión: cómo fue su última vez juntas",
+      "volanta": "DOS DIVAS",
+      "date": "2026-12-15T14:17:59+00:00"
+    },
     {
       "id": "43568b8f",
       "image": "img/43568b8f.png",
@@ -531,15 +540,6 @@
       "title": "\"Voy a llorar\": la emoción de Lali Espósito al hablar del amor que recibe de sus fanáticos",
       "volanta": "SINCERA",
       "date": "2026-12-11T17:33:05+00:00"
-    },
-    {
-      "id": "cc33b932",
-      "image": "img/cc33b932.png",
-      "image_sha": "5c2590d0403b8bba3616bcae3afa05dbb4619c25",
-      "url": "https://www.radiodos.com.ar/218476-zaira-nara-emociono-a-wanda-con-un-dulce-mensaje-por-sus-40-anos-mi-mitad-mi-orgullo",
-      "title": "Zaira Nara emocionó a Wanda con un dulce mensaje por sus 40 años: \"Mi mitad, mi orgullo\"",
-      "volanta": "FIESTA",
-      "date": "2026-12-11T17:32:35+00:00"
     }
   ]
 }
