@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T21:13:34+00:00",
+  "updated": "2026-12-15T21:14:07+00:00",
   "posts": [
+    {
+      "id": "8a040872",
+      "image": "img/8a040872.png",
+      "image_sha": "21fbef4d17982d82c3bd1091fcdb6f2c420a9344",
+      "url": "https://www.radiodos.com.ar/218660-intentaron-robar-una-moto-en-cazadores-correntinos-y-cayeron-tras-una-persecucion-policial",
+      "title": "Intentaron robar una moto en Cazadores Correntinos y cayeron tras una persecución policial",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-15T21:14:07+00:00"
+    },
     {
       "id": "a0122051",
       "image": "img/a0122051.png",
@@ -531,15 +540,6 @@
       "title": "Deporte, música y propuestas navideñas para disfrutar el fin de semana",
       "volanta": "EVENTOS EN CORRIENTES",
       "date": "2026-12-11T23:15:39+00:00"
-    },
-    {
-      "id": "264dfce9",
-      "image": "img/264dfce9.png",
-      "image_sha": "0849c36d2973d0d296cac347782d0cf27ac12ea6",
-      "url": "https://www.radiodos.com.ar/218492-un-incendio-consumio-por-completo-una-vivienda",
-      "title": "Un incendio consumió por completo una vivienda",
-      "volanta": "corrientes",
-      "date": "2026-12-11T23:12:40+00:00"
     }
   ]
 }
