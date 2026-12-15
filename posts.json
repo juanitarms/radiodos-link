@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T22:34:00+00:00",
+  "updated": "2026-12-15T23:07:44+00:00",
   "posts": [
+    {
+      "id": "fdd6b714",
+      "image": "img/fdd6b714.png",
+      "image_sha": "c01e8c232623a59e6a2ab5981d300d72090f940b",
+      "url": "https://www.radiodos.com.ar/218667-la-final-entre-mandiyu-y-boca-unidos-se-jugara-en-el-leoncio-benitez",
+      "title": "La final entre Mandiyú y Boca Unidos se jugará en el Leoncio Benítez",
+      "volanta": "este sábado",
+      "date": "2026-12-15T23:07:44+00:00"
+    },
     {
       "id": "3553d302",
       "image": "img/3553d302.png",
@@ -531,15 +540,6 @@
       "title": "El oficialismo partidario se impuso en las internas de la UCR",
       "volanta": "CORRIENTES",
       "date": "2026-12-14T01:39:34+00:00"
-    },
-    {
-      "id": "0ce43345",
-      "image": "img/0ce43345.png",
-      "image_sha": "2b5c465e1a89b8e6e982797106f74b2177fd749d",
-      "url": "https://www.radiodos.com.ar/218529-el-peronismo-se-movilizo-a-santo-tome-y-convoco-a-internas-para-marzo",
-      "title": "El peronismo se movilizó a Santo Tome y convocó a internas para marzo",
-      "volanta": "CONGRESO PROVINCIAL PARTIDARIO",
-      "date": "2026-12-13T17:49:05+00:00"
     }
   ]
 }
