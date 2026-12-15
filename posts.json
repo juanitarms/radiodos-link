@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T11:14:28+00:00",
+  "updated": "2026-12-15T11:48:45+00:00",
   "posts": [
+    {
+      "id": "fe012b9f",
+      "image": "img/fe012b9f.png",
+      "image_sha": "7357c21f594e2fe509bf565d111745ffbfa69b20",
+      "url": "https://www.radiodos.com.ar/218609-evaluan-el-uso-de-bloques-de-tierra-estabilizada-en-las-construcciones",
+      "title": "Evalúan el uso de Bloques de Tierra Estabilizada en las construcciones",
+      "volanta": "UNNE",
+      "date": "2026-12-15T11:48:45+00:00"
+    },
     {
       "id": "9033b62c",
       "image": "img/9033b62c.png",
@@ -531,15 +540,6 @@
       "title": "El Gobierno provincial y el Banco de Corrientes lanzan las promociones de fin de año con descuentos de hasta el 50% y cuotas sin interés",
       "volanta": "PARA APROVECHAR",
       "date": "2026-12-11T14:44:00+00:00"
-    },
-    {
-      "id": "fbba7b75",
-      "image": "img/fbba7b75.png",
-      "image_sha": "0a2c19460a47453d74235cf204b50d8eab70d280",
-      "url": "https://www.radiodos.com.ar/218465-le-negaron-la-libertad-al-policia-que-atropello-a-una-mujer-y-huyo",
-      "title": "Le negaron la libertad al policía que atropelló a una mujer y huyó",
-      "volanta": "En estado de ebriedad",
-      "date": "2026-12-11T14:07:16+00:00"
     }
   ]
 }
