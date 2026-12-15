@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T16:24:00+00:00",
+  "updated": "2026-12-15T16:24:43+00:00",
   "posts": [
+    {
+      "id": "6319c42a",
+      "image": "img/6319c42a.png",
+      "image_sha": "7bc217bf70d7eb0d3229e4d08b27aef0313259aa",
+      "url": "https://www.radiodos.com.ar/218647-joaquin-espindola-es-el-nuevo-dt-de-boca-unidos",
+      "title": "Joaquín Espíndola es el nuevo DT de Boca Unidos",
+      "volanta": "FÚTBOL LOCAL",
+      "date": "2026-12-15T16:24:43+00:00"
+    },
     {
       "id": "75bf0ade",
       "image": "img/75bf0ade.png",
@@ -531,15 +540,6 @@
       "title": "Alerta sanitaria por sarampión: cuáles son los síntomas y cómo prevenir",
       "volanta": "salud",
       "date": "2026-12-11T21:31:53+00:00"
-    },
-    {
-      "id": "2e986079",
-      "image": "img/2e986079.png",
-      "image_sha": "ea7e2ff82a5ac1d11478c1bac8f12400b7ee3c4e",
-      "url": "https://www.radiodos.com.ar/218484-postergaron-para-febrero-de-2027-la-audiencia-publica-por-la-planta-de-celulosa-en-ituzaingo",
-      "title": "Postergaron para febrero de 2027 la audiencia pública por la planta de celulosa en Ituzaingó",
-      "volanta": "TRAS FUERTE RECLAMO",
-      "date": "2026-12-11T21:31:15+00:00"
     }
   ]
 }
