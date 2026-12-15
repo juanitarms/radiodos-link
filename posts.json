@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T22:16:22+00:00",
+  "updated": "2026-12-15T22:17:05+00:00",
   "posts": [
+    {
+      "id": "244af3e3",
+      "image": "img/244af3e3.png",
+      "image_sha": "9f4cf1b951de47638f23ad1f4794b0614174a9b8",
+      "url": "https://www.radiodos.com.ar/218662-trofeo-de-campeones-conoce-al-arbitro-del-partido",
+      "title": "Trofeo de Campeones: Conocé al árbitro del partido",
+      "volanta": "19 de diciembre a las 19.30 horas",
+      "date": "2026-12-15T22:17:05+00:00"
+    },
     {
       "id": "23a446e4",
       "image": "img/23a446e4.png",
@@ -531,15 +540,6 @@
       "title": "El gobernador Valdés recorre las zonas afectadas por el temporal en Sauce",
       "volanta": "CORRIENTES",
       "date": "2026-12-13T15:33:30+00:00"
-    },
-    {
-      "id": "ca830386",
-      "image": "img/ca830386.png",
-      "image_sha": "9be4c056427f28cfc4bde1fa01ec3448dceb3c72",
-      "url": "https://www.radiodos.com.ar/218530-stefano-di-carlo-confirmo-que-leonardo-ponzio-sera-el-dt-de-river-en-2027",
-      "title": "Stefano Di Carlo confirmó que Leonardo Ponzio será el DT de River en 2027",
-      "volanta": "river campeón",
-      "date": "2026-12-13T15:27:14+00:00"
     }
   ]
 }
