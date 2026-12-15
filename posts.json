@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T14:48:05+00:00",
+  "updated": "2026-12-15T15:13:33+00:00",
   "posts": [
+    {
+      "id": "5b53e947",
+      "image": "img/5b53e947.png",
+      "image_sha": "5ef708efc946a2fada46cb7437a54a3272eca142",
+      "url": "https://www.radiodos.com.ar/218642-la-anmat-prohibio-la-venta-de-ciertos-peptidos-y-productos-para-adelgazar",
+      "title": "La ANMAT prohibió la venta de ciertos péptidos y productos para adelgazar",
+      "volanta": "OFICIAL",
+      "date": "2026-12-15T15:13:33+00:00"
+    },
     {
       "id": "7b6ccccc",
       "image": "img/7b6ccccc.png",
@@ -531,15 +540,6 @@
       "title": "Una de las finales del Regional Amateur se jugará en el estadio de Boca Unidos",
       "volanta": "20 DE DICIEMBRE",
       "date": "2026-12-11T21:03:33+00:00"
-    },
-    {
-      "id": "632bc9e5",
-      "image": "img/632bc9e5.png",
-      "image_sha": "ac5d0659d7c8e945280d55f9d12097e53ee1b410",
-      "url": "https://www.radiodos.com.ar/218473-robaron-un-camion-de-empresa-avicola-en-ruta-12-piratas-del-asfalto-habrian-llevado-13-m-de-pesos",
-      "title": "Robaron un camión de empresa avícola en Ruta 12: \"piratas del asfalto\" habrían llevado 13 M de pesos",
-      "volanta": "CERCA DE PARADA COCO",
-      "date": "2026-12-11T19:16:39+00:00"
     }
   ]
 }
