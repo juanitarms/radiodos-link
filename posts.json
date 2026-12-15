@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T14:32:42+00:00",
+  "updated": "2026-12-15T14:48:05+00:00",
   "posts": [
+    {
+      "id": "7b6ccccc",
+      "image": "img/7b6ccccc.png",
+      "image_sha": "9caadf4ef962b3a904865fefafc23b33464f356c",
+      "url": "https://www.radiodos.com.ar/218635-alejandro-sanz-vuelve-a-argentina-cuando-es-el-show-y-como-sacar-las-entradas",
+      "title": "Alejandro Sanz vuelve a Argentina: cuándo es el show y cómo sacar las entradas",
+      "volanta": "IMPERDIBLE",
+      "date": "2026-12-15T14:48:05+00:00"
+    },
     {
       "id": "8bb31075",
       "image": "img/8bb31075.png",
@@ -531,15 +540,6 @@
       "title": "Robaron un camión de empresa avícola en Ruta 12: \"piratas del asfalto\" habrían llevado 13 M de pesos",
       "volanta": "CERCA DE PARADA COCO",
       "date": "2026-12-11T19:16:39+00:00"
-    },
-    {
-      "id": "4c5a09ea",
-      "image": "img/4c5a09ea.png",
-      "image_sha": "f309f4757834cb77cf76da06d73be94ba178eb25",
-      "url": "https://www.radiodos.com.ar/218479-polich-superviso-una-obra-pluvial-que-beneficiara-a-barrios-de-la-zona-norte",
-      "title": "Polich supervisó una obra pluvial que beneficiará a barrios de la zona norte",
-      "volanta": "INFRAESTRUCTURA",
-      "date": "2026-12-11T18:27:48+00:00"
     }
   ]
 }
