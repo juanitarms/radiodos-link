@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T19:38:26+00:00",
+  "updated": "2026-12-15T21:11:03+00:00",
   "posts": [
+    {
+      "id": "1a1660c2",
+      "image": "img/1a1660c2.png",
+      "image_sha": "cebd60eb7ba4dbec43d4af20275f423f398582b8",
+      "url": "https://www.radiodos.com.ar/218655-premios-curuzu-de-los-milagros-la-fiesta-del-deporte-ya-tiene-sus-primeras-ternas",
+      "title": "Premios Curuzú de Los Milagros: La Fiesta del Deporte ya tiene sus primeras ternas",
+      "volanta": "Bodas de Plata",
+      "date": "2026-12-15T21:11:03+00:00"
+    },
     {
       "id": "53b89441",
       "image": "img/53b89441.png",
@@ -531,15 +540,6 @@
       "title": "El Hospital Escuela de Corrientes cumplió 50 años y proyecta una nueva etapa de crecimiento",
       "volanta": "SALUD PÚBLICA",
       "date": "2026-12-11T23:03:16+00:00"
-    },
-    {
-      "id": "46377bcd",
-      "image": "img/46377bcd.png",
-      "image_sha": "4c02f3aa636d63298e46eb93d6f47ee88f909d63",
-      "url": "https://www.radiodos.com.ar/218489-el-papa-leon-xiv-ordeno-al-clero-denunciar-los-casos-de-abusos-sexuales",
-      "title": "El papa León XIV ordenó al clero denunciar los casos de abusos sexuales",
-      "volanta": "vaticano",
-      "date": "2026-12-11T23:02:45+00:00"
     }
   ]
 }
