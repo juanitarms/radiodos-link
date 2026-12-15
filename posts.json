@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T21:11:45+00:00",
+  "updated": "2026-12-15T21:12:23+00:00",
   "posts": [
+    {
+      "id": "d9f67a4e",
+      "image": "img/d9f67a4e.png",
+      "image_sha": "bed90ab7314349ae425bcb83f5bef331d8d9412f",
+      "url": "https://www.radiodos.com.ar/218658-los-operativos-de-descacharrados-llegan-a-los-barrios-riberenos",
+      "title": "Los operativos de descacharrados llegan a los barrios ribereños",
+      "volanta": "este fin de semana",
+      "date": "2026-12-15T21:12:23+00:00"
+    },
     {
       "id": "44e7cd80",
       "image": "img/44e7cd80.png",
@@ -531,15 +540,6 @@
       "title": "Desbarataron una banda narco que transportaba 46 kilos de cocaína",
       "volanta": "DESDE SALTA A CHACO",
       "date": "2026-12-11T23:12:05+00:00"
-    },
-    {
-      "id": "77058bc1",
-      "image": "img/77058bc1.png",
-      "image_sha": "07463e150f492c569f316821b534ab2bbdbba960",
-      "url": "https://www.radiodos.com.ar/218486-elecciones-2027-lla-no-presentara-candidato-a-gobernador-en-neuquen",
-      "title": "Elecciones 2027: LLA no presentará candidato a gobernador en Neuquén",
-      "volanta": "COMICIOS PROVINCIALES",
-      "date": "2026-12-11T23:11:26+00:00"
     }
   ]
 }
