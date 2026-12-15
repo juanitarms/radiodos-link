@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T13:00:29+00:00",
+  "updated": "2026-12-15T13:19:22+00:00",
   "posts": [
+    {
+      "id": "1b3e9728",
+      "image": "img/1b3e9728.png",
+      "image_sha": "c33a7efbf71d0ce1604b7afb89df296307095a33",
+      "url": "https://www.radiodos.com.ar/218628-bono-extraordinario-de-fin-ano-para-judiciales-sera-de-600-mil-en-tres-cuotas",
+      "title": "Bono extraordinario de fin año para judiciales: será de $600 mil en tres cuotas",
+      "volanta": "PODER JUDICIAL",
+      "date": "2026-12-15T13:19:22+00:00"
+    },
     {
       "id": "d7a4f78a",
       "image": "img/d7a4f78a.png",
@@ -531,15 +540,6 @@
       "title": "Buscan una familia para un niño que necesita amor, acompañamiento y contención",
       "volanta": "CONVOCATORIA PÚBLICA DE ADOPCIÓN",
       "date": "2026-12-11T17:32:02+00:00"
-    },
-    {
-      "id": "48aa4710",
-      "image": "img/48aa4710.png",
-      "image_sha": "8ee9fc07ec6d322586688828a9575586ff1085a1",
-      "url": "https://www.radiodos.com.ar/218477-amendola-defendio-el-presupuesto-2027-destacando-el-modelo-de-desarrollo",
-      "title": "Améndola defendió el Presupuesto 2027 destacando el modelo de desarrollo",
-      "volanta": "Tras la sesión de 5 horas",
-      "date": "2026-12-11T16:43:46+00:00"
     }
   ]
 }
