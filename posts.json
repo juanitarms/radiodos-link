@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T21:14:36+00:00",
+  "updated": "2026-12-15T22:13:20+00:00",
   "posts": [
+    {
+      "id": "b71d4700",
+      "image": "img/b71d4700.png",
+      "image_sha": "7c3b758d8de689a57836a103732acc41576fe2cb",
+      "url": "https://www.radiodos.com.ar/218661-una-familia-necesito-casi-17-millones-en-noviembre-para-no-ser-pobre",
+      "title": "Una familia necesitó casi $1,7 millones en noviembre para no ser pobre",
+      "volanta": "datos oficiales",
+      "date": "2026-12-15T22:13:20+00:00"
+    },
     {
       "id": "8e43aabe",
       "image": "img/8e43aabe.png",
@@ -531,15 +540,6 @@
       "title": "Luis Miguel agotó su primer show en Vélez y sigue la venta de entradas para la segunda fecha",
       "volanta": "EL REY SOL",
       "date": "2026-12-13T13:29:53+00:00"
-    },
-    {
-      "id": "f0d0bb71",
-      "image": "img/f0d0bb71.png",
-      "image_sha": "655f1061ab6c6857cab4f4a246c7409efb06c716",
-      "url": "https://www.radiodos.com.ar/218494-vuelve-mirtha-legrand-a-la-television-en-un-programa-emblematico",
-      "title": "Vuelve Mirtha Legrand a la televisión en un programa emblemático",
-      "volanta": "ENTRETENIMIENTO",
-      "date": "2026-12-11T23:16:13+00:00"
     }
   ]
 }
