@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T17:46:39+00:00",
+  "updated": "2026-12-15T17:47:36+00:00",
   "posts": [
+    {
+      "id": "ca48c947",
+      "image": "img/ca48c947.png",
+      "image_sha": "9cbff038364296999e8601208117a906da03f5bf",
+      "url": "https://www.radiodos.com.ar/218651-mas-de-100-alumnos-recibieron-las-distinciones-al-mejor-companero-y-mejor-promedio",
+      "title": "Más de 100 alumnos recibieron las distinciones al Mejor Compañero y Mejor Promedio",
+      "volanta": "ESCUELAS PÚBLICAS Y PRIVADAS",
+      "date": "2026-12-15T17:47:36+00:00"
+    },
     {
       "id": "1a565300",
       "image": "img/1a565300.png",
@@ -531,15 +540,6 @@
       "title": "La Provincia de Corrientes comunica que se encuentran habilitadas las tarjetas de Primeros Latidos",
       "volanta": "SALUD PÚBLICA",
       "date": "2026-12-11T23:01:17+00:00"
-    },
-    {
-      "id": "8fc30864",
-      "image": "img/8fc30864.png",
-      "image_sha": "5c08cfaea9029061908615364092be2246d73e15",
-      "url": "https://www.radiodos.com.ar/218487-quedo-filmado-el-millonario-robo-a-un-camion-de-avicola-santa-ana-en-ruta-12",
-      "title": "Quedó filmado el millonario robo a un camión de avícola Santa Ana en Ruta 12",
-      "volanta": "CERCA DE PARADA COCO",
-      "date": "2026-12-11T21:34:16+00:00"
     }
   ]
 }
