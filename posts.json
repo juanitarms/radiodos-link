@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T10:19:29+00:00",
+  "updated": "2026-12-15T10:40:57+00:00",
   "posts": [
+    {
+      "id": "18728467",
+      "image": "img/18728467.png",
+      "image_sha": "f603db88ab869fda5cdbbd0053e611ca8f0109f6",
+      "url": "https://www.radiodos.com.ar/218605-millonario-robo-en-una-estacion-de-servicios-de-corrientes-se-habrian-llevado-25-m-de-pesos",
+      "title": "Millonario robo en una estación de servicios de Corrientes: se habrían llevado 25 M de pesos",
+      "volanta": "POR UN BOQUETE",
+      "date": "2026-12-15T10:40:57+00:00"
+    },
     {
       "id": "67f5553c",
       "image": "img/67f5553c.png",
@@ -531,15 +540,6 @@
       "title": "La UCA respaldó al Observatorio de la Deuda Social y a Agustín Salvia tras los cuestionamientos del Gobierno",
       "volanta": "ECONOMÍA",
       "date": "2026-12-11T13:38:21+00:00"
-    },
-    {
-      "id": "4a0191a6",
-      "image": "img/4a0191a6.png",
-      "image_sha": "cbe2cc4ed64d034d702dc730f437585e3a2e9f72",
-      "url": "https://www.radiodos.com.ar/218463-la-confesion-del-periodista-acusado-por-la-muerte-de-un-policia-en-chaco-jamas-me-di",
-      "title": "La confesión del periodista acusado por la muerte de un policía en Chaco: \"Jamás me di...\"",
-      "volanta": "CAUSA ABIERTA",
-      "date": "2026-12-11T13:21:17+00:00"
     }
   ]
 }
