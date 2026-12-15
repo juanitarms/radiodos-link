@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T21:12:23+00:00",
+  "updated": "2026-12-15T21:13:34+00:00",
   "posts": [
+    {
+      "id": "a0122051",
+      "image": "img/a0122051.png",
+      "image_sha": "141f8204b754baa708edc7ea3dd23c126f13bc12",
+      "url": "https://www.radiodos.com.ar/218657-tres-arzobispos-de-corrientes-se-mostraron-juntos-en-el-encuentro-de-sacerdotes",
+      "title": "Tres arzobispos de Corrientes se mostraron juntos en el encuentro de sacerdotes",
+      "volanta": "REUNION DE FE",
+      "date": "2026-12-15T21:13:34+00:00"
+    },
     {
       "id": "d9f67a4e",
       "image": "img/d9f67a4e.png",
@@ -531,15 +540,6 @@
       "title": "Un incendio consumió por completo una vivienda",
       "volanta": "corrientes",
       "date": "2026-12-11T23:12:40+00:00"
-    },
-    {
-      "id": "f4393976",
-      "image": "img/f4393976.png",
-      "image_sha": "b2d932ecd7928f66bf721c3036613795283428d8",
-      "url": "https://www.radiodos.com.ar/218491-desbarataron-una-banda-narco-que-transportaba-46-kilos-de-cocaina",
-      "title": "Desbarataron una banda narco que transportaba 46 kilos de cocaína",
-      "volanta": "DESDE SALTA A CHACO",
-      "date": "2026-12-11T23:12:05+00:00"
     }
   ]
 }
