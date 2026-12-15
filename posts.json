@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T14:17:59+00:00",
+  "updated": "2026-12-15T14:32:42+00:00",
   "posts": [
+    {
+      "id": "8bb31075",
+      "image": "img/8bb31075.png",
+      "image_sha": "58c2314e7bdfe431ea01a1062dbb4465bdc79e65",
+      "url": "https://www.radiodos.com.ar/218631-un-adolescente-correntino-fallecio-en-misiones-tras-permanecer-internado-una-semana",
+      "title": "Un adolescente correntino falleció en Misiones tras permanecer internado una semana",
+      "volanta": "GOBERNADOR VIRASORO",
+      "date": "2026-12-15T14:32:42+00:00"
+    },
     {
       "id": "95932b52",
       "image": "img/95932b52.png",
@@ -531,15 +540,6 @@
       "title": "Polich supervisó una obra pluvial que beneficiará a barrios de la zona norte",
       "volanta": "INFRAESTRUCTURA",
       "date": "2026-12-11T18:27:48+00:00"
-    },
-    {
-      "id": "7416d08b",
-      "image": "img/7416d08b.png",
-      "image_sha": "a1265d7a80a89a69fd466f6bada3bdd7509cf39c",
-      "url": "https://www.radiodos.com.ar/218472-voy-a-llorar-la-emocion-de-lali-esposito-al-hablar-del-amor-que-recibe-de-sus-fanaticos",
-      "title": "\"Voy a llorar\": la emoción de Lali Espósito al hablar del amor que recibe de sus fanáticos",
-      "volanta": "SINCERA",
-      "date": "2026-12-11T17:33:05+00:00"
     }
   ]
 }
