@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T13:19:22+00:00",
+  "updated": "2026-12-15T13:37:32+00:00",
   "posts": [
+    {
+      "id": "43568b8f",
+      "image": "img/43568b8f.png",
+      "image_sha": "f426753591ab00c5289f45e09390d6443df150f7",
+      "url": "https://www.radiodos.com.ar/218627-desde-este-miercoles-se-paga-el-plus-alimentar-a-la-auh",
+      "title": "Desde este miércoles se paga el Plus Alimentar a la AUH",
+      "volanta": "DE INTERES",
+      "date": "2026-12-15T13:37:32+00:00"
+    },
     {
       "id": "1b3e9728",
       "image": "img/1b3e9728.png",
@@ -531,15 +540,6 @@
       "title": "Zaira Nara emocionó a Wanda con un dulce mensaje por sus 40 años: \"Mi mitad, mi orgullo\"",
       "volanta": "FIESTA",
       "date": "2026-12-11T17:32:35+00:00"
-    },
-    {
-      "id": "da8d1317",
-      "image": "img/da8d1317.png",
-      "image_sha": "d65e7f7501ff0676ab6bbfed8c906eb9256c54fb",
-      "url": "https://www.radiodos.com.ar/218478-buscan-una-familia-para-un-nino-que-necesita-amor-acompanamiento-y-contencion",
-      "title": "Buscan una familia para un niño que necesita amor, acompañamiento y contención",
-      "volanta": "CONVOCATORIA PÚBLICA DE ADOPCIÓN",
-      "date": "2026-12-11T17:32:02+00:00"
     }
   ]
 }
