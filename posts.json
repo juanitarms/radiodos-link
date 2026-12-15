@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T22:17:05+00:00",
+  "updated": "2026-12-15T22:17:46+00:00",
   "posts": [
+    {
+      "id": "77c4d50f",
+      "image": "img/77c4d50f.png",
+      "image_sha": "718b9b54dbfec129eb2c2541e561c02474824d89",
+      "url": "https://www.radiodos.com.ar/218664-detuvieron-en-el-barrio-esperanza-a-un-hombre-buscado-en-el-chaco-por-abuso-sexual",
+      "title": "Detuvieron en el barrio Esperanza a un hombre buscado en el Chaco por abuso sexual",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-15T22:17:46+00:00"
+    },
     {
       "id": "244af3e3",
       "image": "img/244af3e3.png",
@@ -531,15 +540,6 @@
       "title": "Temporal y destrozos en el sur correntino: rige un alerta naranja",
       "volanta": "CORRIENTES BAJO ALERTA",
       "date": "2026-12-13T17:48:29+00:00"
-    },
-    {
-      "id": "a9678531",
-      "image": "img/a9678531.png",
-      "image_sha": "99fc15dd6c6d84922a0402c605881165982e1547",
-      "url": "https://www.radiodos.com.ar/218532-el-gobernador-valdes-recorre-las-zonas-afectadas-por-el-temporal-en-sauce",
-      "title": "El gobernador Valdés recorre las zonas afectadas por el temporal en Sauce",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-13T15:33:30+00:00"
     }
   ]
 }
