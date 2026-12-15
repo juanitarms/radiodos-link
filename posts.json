@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T22:13:20+00:00",
+  "updated": "2026-12-15T22:16:22+00:00",
   "posts": [
+    {
+      "id": "23a446e4",
+      "image": "img/23a446e4.png",
+      "image_sha": "877380d6440d1640bbe4277925f9f9034b51779f",
+      "url": "https://www.radiodos.com.ar/218663-ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt",
+      "title": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
+      "volanta": "medida de fuerza",
+      "date": "2026-12-15T22:16:22+00:00"
+    },
     {
       "id": "b71d4700",
       "image": "img/b71d4700.png",
@@ -531,15 +540,6 @@
       "title": "Stefano Di Carlo confirmó que Leonardo Ponzio será el DT de River en 2027",
       "volanta": "river campeón",
       "date": "2026-12-13T15:27:14+00:00"
-    },
-    {
-      "id": "d2387b25",
-      "image": "img/d2387b25.png",
-      "image_sha": "114f812c6b65b1292e2938ed84b982a2b120772f",
-      "url": "https://www.radiodos.com.ar/218521-luis-miguel-agoto-su-primer-show-en-velez-y-sigue-la-venta-de-entradas-para-la-segunda-fecha",
-      "title": "Luis Miguel agotó su primer show en Vélez y sigue la venta de entradas para la segunda fecha",
-      "volanta": "EL REY SOL",
-      "date": "2026-12-13T13:29:53+00:00"
     }
   ]
 }
