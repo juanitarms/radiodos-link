@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-14T23:55:13+00:00",
+  "updated": "2026-12-15T10:19:29+00:00",
   "posts": [
+    {
+      "id": "67f5553c",
+      "image": "img/67f5553c.png",
+      "image_sha": "117806d0487daabca78f8740501a10277e58a8a5",
+      "url": "https://www.radiodos.com.ar/218606-un-conocido-meteorologo-de-tv-sufrio-un-grave-accidente-en-corrientes-volvi-a-nacer",
+      "title": "Un conocido meteorólogo de TV sufrió un grave accidente en Corrientes: \"Volví a nacer\"",
+      "volanta": "RUTA 118",
+      "date": "2026-12-15T10:19:29+00:00"
+    },
     {
       "id": "5c7b8691",
       "image": "img/5c7b8691.png",
@@ -531,15 +540,6 @@
       "title": "La confesión del periodista acusado por la muerte de un policía en Chaco: \"Jamás me di...\"",
       "volanta": "CAUSA ABIERTA",
       "date": "2026-12-11T13:21:17+00:00"
-    },
-    {
-      "id": "b1017b29",
-      "image": "img/b1017b29.png",
-      "image_sha": "92ee17b528a0611d0303d015e09f7311f0f78235",
-      "url": "https://www.radiodos.com.ar/218460-historia-faustino-oro-es-el-campeon-argentino-de-ajedrez-mas-joven-de-todos-los-tiempos",
-      "title": "Historia: Faustino Oro es el campeón argentino de ajedrez más joven de todos los tiempos",
-      "volanta": "UN GENIO",
-      "date": "2026-12-11T12:56:42+00:00"
     }
   ]
 }
