@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T22:17:46+00:00",
+  "updated": "2026-12-15T22:34:00+00:00",
   "posts": [
+    {
+      "id": "3553d302",
+      "image": "img/3553d302.png",
+      "image_sha": "b827a2ed7484a9debf614d774c1a196fb1df6aa6",
+      "url": "https://www.radiodos.com.ar/218666-se-pospuso-el-regreso-de-mirtha-legrand-a-la-television",
+      "title": "Se pospuso el regreso de Mirtha Legrand a la televisión",
+      "volanta": "la chiqui",
+      "date": "2026-12-15T22:34:00+00:00"
+    },
     {
       "id": "77c4d50f",
       "image": "img/77c4d50f.png",
@@ -531,15 +540,6 @@
       "title": "El peronismo se movilizó a Santo Tome y convocó a internas para marzo",
       "volanta": "CONGRESO PROVINCIAL PARTIDARIO",
       "date": "2026-12-13T17:49:05+00:00"
-    },
-    {
-      "id": "e517bd3d",
-      "image": "img/e517bd3d.png",
-      "image_sha": "acd41f9d759e4a0b5b5df8b9fb8e2fa6dd95767d",
-      "url": "https://www.radiodos.com.ar/218531-temporal-y-destrozos-en-el-sur-correntino-rige-un-alerta-naranja",
-      "title": "Temporal y destrozos en el sur correntino: rige un alerta naranja",
-      "volanta": "CORRIENTES BAJO ALERTA",
-      "date": "2026-12-13T17:48:29+00:00"
     }
   ]
 }
