@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T17:47:36+00:00",
+  "updated": "2026-12-15T19:38:26+00:00",
   "posts": [
+    {
+      "id": "53b89441",
+      "image": "img/53b89441.png",
+      "image_sha": "e5dfd2521f787e60fcb6212f2a7bd24f82c17c9d",
+      "url": "https://www.radiodos.com.ar/218654-juan-rodriguez-anticipa-una-charla-historica-sobre-el-chamame-y-la-identidad-de-gobernador-virasoro",
+      "title": "Juan Rodríguez anticipa una charla histórica sobre el chamamé y la identidad de Gobernador Virasoro",
+      "volanta": "CULTURA",
+      "date": "2026-12-15T19:38:26+00:00"
+    },
     {
       "id": "ca48c947",
       "image": "img/ca48c947.png",
@@ -531,15 +540,6 @@
       "title": "El papa León XIV ordenó al clero denunciar los casos de abusos sexuales",
       "volanta": "vaticano",
       "date": "2026-12-11T23:02:45+00:00"
-    },
-    {
-      "id": "ceded5d6",
-      "image": "img/ceded5d6.png",
-      "image_sha": "98889d8ee65b2b8086c549d58597061ecb129fb7",
-      "url": "https://www.radiodos.com.ar/218490-la-provincia-de-corrientes-comunica-que-se-encuentran-habilitadas-las-tarjetas-de-primeros-latidos",
-      "title": "La Provincia de Corrientes comunica que se encuentran habilitadas las tarjetas de Primeros Latidos",
-      "volanta": "SALUD PÚBLICA",
-      "date": "2026-12-11T23:01:17+00:00"
     }
   ]
 }
