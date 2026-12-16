@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T22:49:49+00:00",
+  "updated": "2026-12-16T22:50:32+00:00",
   "posts": [
+    {
+      "id": "f68000de",
+      "image": "img/f68000de.png",
+      "image_sha": "3bbd5ff354612385670f9e1234a897253faf6850",
+      "url": "https://www.radiodos.com.ar/218726-secuestraron-cocaina-dinero-en-efectivo-y-detuvieron-a-un-hombre",
+      "title": "Secuestraron cocaína, dinero en efectivo y detuvieron a un hombre",
+      "volanta": "corrientes",
+      "date": "2026-12-16T22:50:32+00:00"
+    },
     {
       "id": "63de6e45",
       "image": "img/63de6e45.png",
@@ -531,15 +540,6 @@
       "title": "Continúa la asistencia en las localidades de Corrientes afectadas por el temporal",
       "volanta": "SIGUE EL ALERTA",
       "date": "2026-12-14T21:47:06+00:00"
-    },
-    {
-      "id": "39e11a3b",
-      "image": "img/39e11a3b.png",
-      "image_sha": "527b80fa732c186e0242f968588e0a49c2503979",
-      "url": "https://www.radiodos.com.ar/218597-la-recaudacion-propia-de-corrientes-registro-una-caida-del-49-en-el-periodo-enero-y-octubre",
-      "title": "La recaudación propia de Corrientes registró una caída del -4,9% en el periodo enero y octubre",
-      "volanta": "crisis",
-      "date": "2026-12-14T21:45:29+00:00"
     }
   ]
 }
