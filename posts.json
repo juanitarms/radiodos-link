@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T12:17:35+00:00",
+  "updated": "2026-12-16T12:48:02+00:00",
   "posts": [
+    {
+      "id": "570f59dd",
+      "image": "img/570f59dd.png",
+      "image_sha": "aa72d72566ba010dae94d0c8b889d647c567a4de",
+      "url": "https://www.radiodos.com.ar/218679-monsenor-andres-stanovnik-celebra-25-anos-de-ministerio-episcopal-al-servicio-de-la-iglesia",
+      "title": "Monseñor Andrés Stanovnik celebra 25 años de ministerio episcopal al servicio de la Iglesia",
+      "volanta": "A LAS 20",
+      "date": "2026-12-16T12:48:02+00:00"
+    },
     {
       "id": "329811a1",
       "image": "img/329811a1.png",
@@ -531,15 +540,6 @@
       "title": "Apartan a policías tras denuncia por presunto abuso a una mujer en el interior de Corrientes",
       "volanta": "DECISIÓN",
       "date": "2026-12-14T12:19:36+00:00"
-    },
-    {
-      "id": "172fe6b6",
-      "image": "img/172fe6b6.png",
-      "image_sha": "d0d0a1c69e5339053ecb986a95c94b8a32b60fac",
-      "url": "https://www.radiodos.com.ar/218550-corrientes-fallecio-un-hombre-al-ser-alcanzado-por-un-rayo",
-      "title": "Corrientes: falleció un hombre al ser alcanzado por un rayo",
-      "volanta": "ZONA RURAL DE LAVALLE",
-      "date": "2026-12-14T11:49:34+00:00"
     }
   ]
 }
