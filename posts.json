@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T21:04:36+00:00",
+  "updated": "2026-12-16T21:05:52+00:00",
   "posts": [
+    {
+      "id": "9d0339fc",
+      "image": "img/9d0339fc.png",
+      "image_sha": "038eaa8560496af1152b9194c53d1e949640bdbc",
+      "url": "https://www.radiodos.com.ar/218723-corrientes-sumo-su-segundo-mes-de-suba-en-el-empleo-privado",
+      "title": "Corrientes sumó su segundo mes de suba en el empleo privado",
+      "volanta": "A contramano del país",
+      "date": "2026-12-16T21:05:52+00:00"
+    },
     {
       "id": "99b393f1",
       "image": "img/99b393f1.png",
@@ -531,15 +540,6 @@
       "title": "Itatí: el río Paraná alcanzó los 6,80 metros y prevén marcas históricas en los próximosdías",
       "volanta": "crecida",
       "date": "2026-12-14T21:00:42+00:00"
-    },
-    {
-      "id": "9f569c7e",
-      "image": "img/9f569c7e.png",
-      "image_sha": "dbe6a53fb3ff685638f5995f4539c1781474d9b4",
-      "url": "https://www.radiodos.com.ar/218595-asisten-a-familias-cuyas-casas-fueron-afectadas-por-vientos-huracanados-en-el-interior-de-corrientes",
-      "title": "Asisten a familias cuyas casas fueron afectadas por vientos huracanados en el interior de Corrientes",
-      "volanta": "SANTO TOME",
-      "date": "2026-12-14T21:00:09+00:00"
     }
   ]
 }
