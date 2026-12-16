@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-15T23:07:44+00:00",
+  "updated": "2026-12-16T11:07:39+00:00",
   "posts": [
+    {
+      "id": "e4a109e2",
+      "image": "img/e4a109e2.png",
+      "image_sha": "817a48068fd88dfb53ff5608e5896a0de4711169",
+      "url": "https://www.radiodos.com.ar/218669-el-nino-seguira-activo-durante-el-verano-y-la-crecida-de-los-rios-mantendra-en-alerta-a-la-region",
+      "title": "El Niño seguirá activo durante el verano y la crecida de los ríos mantendrá en alerta a la región",
+      "volanta": "INUNDACIONES",
+      "date": "2026-12-16T11:07:39+00:00"
+    },
     {
       "id": "fdd6b714",
       "image": "img/fdd6b714.png",
@@ -531,15 +540,6 @@
       "title": "Hirieron a puñaladas a histórico exgoleador de Mandiyú",
       "volanta": "APUNTAN A DOS HERMANOS",
       "date": "2026-12-14T10:22:17+00:00"
-    },
-    {
-      "id": "7e2fe796",
-      "image": "img/7e2fe796.png",
-      "image_sha": "f30f2ca2a8fbe0d3177eda4e055bbf4ca7afdeba",
-      "url": "https://www.radiodos.com.ar/218540-el-oficialismo-partidario-se-impuso-en-las-internas-de-la-ucr",
-      "title": "El oficialismo partidario se impuso en las internas de la UCR",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-14T01:39:34+00:00"
     }
   ]
 }
