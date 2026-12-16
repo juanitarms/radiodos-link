@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T22:48:22+00:00",
+  "updated": "2026-12-16T22:49:49+00:00",
   "posts": [
+    {
+      "id": "63de6e45",
+      "image": "img/63de6e45.png",
+      "image_sha": "56cf1bb4b50502973c32d0254dbf67aa79b13d3f",
+      "url": "https://www.radiodos.com.ar/218727-convocatoria-abierta-para-formar-parte-del-ballet-de-la-36-fiesta-del-chamame",
+      "title": "Convocatoria abierta para formar parte del Ballet de la 36º Fiesta del Chamamé",
+      "volanta": "corrientes",
+      "date": "2026-12-16T22:49:49+00:00"
+    },
     {
       "id": "61340645",
       "image": "img/61340645.png",
@@ -531,15 +540,6 @@
       "title": "La recaudación propia de Corrientes registró una caída del -4,9% en el periodo enero y octubre",
       "volanta": "crisis",
       "date": "2026-12-14T21:45:29+00:00"
-    },
-    {
-      "id": "c778d428",
-      "image": "img/c778d428.png",
-      "image_sha": "4c5c0949eba0a9664cb17c7ad3e863cbaa366ed9",
-      "url": "https://www.radiodos.com.ar/218598-el-vicegobernador-pedro-braillard-poccard-recibio-al-embajador-de-la-republica-del-peru",
-      "title": "El vicegobernador Pedro Braillard Poccard recibió al embajador de la República del Perú",
-      "volanta": "VISITA PROTOCOLAR",
-      "date": "2026-12-14T21:21:41+00:00"
     }
   ]
 }
