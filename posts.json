@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T20:45:25+00:00",
+  "updated": "2026-12-16T20:58:28+00:00",
   "posts": [
+    {
+      "id": "ac2c77bd",
+      "image": "img/ac2c77bd.png",
+      "image_sha": "a147df61ce47901bbea6a558bc86732a89e91799",
+      "url": "https://www.radiodos.com.ar/218722-jp-valdes-verifico-el-avance-de-las-obras-de-defensa-en-paso-de-la-patria",
+      "title": "JP Valdés verificó el avance de las obras de defensa en Paso de la Patria",
+      "volanta": "TRABAJOS CONTRA EL FENOMENO DEL NIÑO",
+      "date": "2026-12-16T20:58:28+00:00"
+    },
     {
       "id": "62a9af55",
       "image": "img/62a9af55.png",
@@ -531,15 +540,6 @@
       "title": "Javier Milei en el G20: \"Desregular es liberar al empresario del Estado\"",
       "volanta": "En miami",
       "date": "2026-12-14T20:41:06+00:00"
-    },
-    {
-      "id": "47064910",
-      "image": "img/47064910.png",
-      "image_sha": "9f4724c97d89161fe085ff89e615d2da933b4708",
-      "url": "https://www.radiodos.com.ar/218593-corrientes-sostiene-familias-ultimos-dias-para-acceder-a-la-refinanciacion-de-tarjetas-de-credito-del-banco",
-      "title": "Corrientes Sostiene Familias: Últimos días para acceder a la refinanciación de tarjetas de crédito del BanCo",
-      "volanta": "ALIVIO FINANCIERO",
-      "date": "2026-12-14T20:40:27+00:00"
     }
   ]
 }
