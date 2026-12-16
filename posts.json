@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T14:22:30+00:00",
+  "updated": "2026-12-16T14:42:13+00:00",
   "posts": [
+    {
+      "id": "7c72a3ba",
+      "image": "img/7c72a3ba.png",
+      "image_sha": "478c26fc48d8a48d84d17bb5b9a9f88e7b197b18",
+      "url": "https://www.radiodos.com.ar/218705-fieston-damas-gratis-tocara-en-la-despedida-de-carlos-tevez-en-la-bombonera",
+      "title": "Fiestón: Damas Gratis tocará en la despedida de Carlos Tevez en la Bombonera",
+      "volanta": "CUMBIA ASEGURADA",
+      "date": "2026-12-16T14:42:13+00:00"
+    },
     {
       "id": "08e918c2",
       "image": "img/08e918c2.png",
@@ -531,15 +540,6 @@
       "title": "Canasta navideña más cara: productos típicos subieron hasta 55% en un año",
       "volanta": "ECONOMÍA",
       "date": "2026-12-14T14:23:38+00:00"
-    },
-    {
-      "id": "94eaf7e4",
-      "image": "img/94eaf7e4.png",
-      "image_sha": "deee54794f85c787356b851268eb48a9c2a8b03f",
-      "url": "https://www.radiodos.com.ar/218576-los-especialistas-en-gastronomia-advierten-que-por-el-nino-cambiara-el-sabor-de-las-papas-fritas",
-      "title": "Los especialistas en gastronomía advierten que por El Niño cambiará el sabor de las papas fritas",
-      "volanta": "¿POR QUÉ?",
-      "date": "2026-12-14T13:56:10+00:00"
     }
   ]
 }
