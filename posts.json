@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T18:00:02+00:00",
+  "updated": "2026-12-16T18:00:36+00:00",
   "posts": [
+    {
+      "id": "e57e5e8f",
+      "image": "img/e57e5e8f.png",
+      "image_sha": "e59fbd6fea108cf56a5839027d7623068c16eb63",
+      "url": "https://www.radiodos.com.ar/218711-un-rescate-entre-camalotes-prefectura-salvo-crias-de-carpincho",
+      "title": "Un rescate entre camalotes: Prefectura salvó crías de carpincho",
+      "volanta": "En Misiones",
+      "date": "2026-12-16T18:00:36+00:00"
+    },
     {
       "id": "d51340a9",
       "image": "img/d51340a9.png",
@@ -531,15 +540,6 @@
       "title": "Vecinos retuvieron a un hombre que golpeaba a su pareja en medio de una plaza",
       "volanta": "CHACO",
       "date": "2026-12-14T17:52:48+00:00"
-    },
-    {
-      "id": "28a9e94c",
-      "image": "img/28a9e94c.png",
-      "image_sha": "4a9131a47723c0b11321574c8b3f32c8c099e354",
-      "url": "https://www.radiodos.com.ar/218585-el-colegio-de-abogados-avanza-en-gestiones-para-mejorar-el-acceso-de-los-profesionales-a-los-legajos-fiscales",
-      "title": "El Colegio de Abogados avanza en gestiones para mejorar el acceso de los profesionales a los legajos fiscales",
-      "volanta": "COMUNICADO DE PRENSA N°94",
-      "date": "2026-12-14T16:28:29+00:00"
     }
   ]
 }
