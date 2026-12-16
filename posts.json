@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T15:06:19+00:00",
+  "updated": "2026-12-16T16:26:46+00:00",
   "posts": [
+    {
+      "id": "3efa34f4",
+      "image": "img/3efa34f4.png",
+      "image_sha": "d0d6bf40ddaae26e63460b29803706e86758da3f",
+      "url": "https://www.radiodos.com.ar/218709-defensa-civil-rescato-un-zorrito-que-deambulaba-por-el-centro-de-paso-de-los-libres",
+      "title": "Defensa Civil rescató un zorrito que deambulaba por el centro de Paso de los Libres",
+      "volanta": "RÁPIDA ACCIÓN",
+      "date": "2026-12-16T16:26:46+00:00"
+    },
     {
       "id": "4088395e",
       "image": "img/4088395e.png",
@@ -531,15 +540,6 @@
       "title": "Itatí: El pequeño Cottolengo lanzó una campaña para refaccionar su sede",
       "volanta": "Solidaridad",
       "date": "2026-12-14T15:09:37+00:00"
-    },
-    {
-      "id": "05c4c140",
-      "image": "img/05c4c140.png",
-      "image_sha": "058c30c82e000e3f603f68f8e1e538151c8fe226",
-      "url": "https://www.radiodos.com.ar/218580-sorpresa-aparecio-un-huron-en-una-calle-de-corrientes",
-      "title": "Sorpresa: apareció un hurón en una calle de Corrientes",
-      "volanta": "RESCATADO POR BOMBEROS",
-      "date": "2026-12-14T14:41:43+00:00"
     }
   ]
 }
