@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T11:55:38+00:00",
+  "updated": "2026-12-16T12:17:35+00:00",
   "posts": [
+    {
+      "id": "329811a1",
+      "image": "img/329811a1.png",
+      "image_sha": "38682845d93a281a7d5a194bc0f764749fe4c75e",
+      "url": "https://www.radiodos.com.ar/218677-entre-el-18-y-23-provincia-paga-medio-aguinaldo-y-plus-extraordinario-a-estatales-de-corrientes",
+      "title": "Entre el 18 y 23, Provincia paga medio aguinaldo y Plus Extraordinario a estatales de Corrientes",
+      "volanta": "CRONOGRAMA CONFIRMADO",
+      "date": "2026-12-16T12:17:35+00:00"
+    },
     {
       "id": "56ad0ee1",
       "image": "img/56ad0ee1.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: falleció un hombre al ser alcanzado por un rayo",
       "volanta": "ZONA RURAL DE LAVALLE",
       "date": "2026-12-14T11:49:34+00:00"
-    },
-    {
-      "id": "4847a162",
-      "image": "img/4847a162.png",
-      "image_sha": "75765eb9c9155e4e6444c9606e0b55e010e5b79f",
-      "url": "https://www.radiodos.com.ar/218544-la-represa-yacyreta-estima-liberar-esta-semana-un-caudal-record-en-2026",
-      "title": "La represa Yacyretá estima liberar esta semana un caudal récord en 2026",
-      "volanta": "ITUZAINGÓ",
-      "date": "2026-12-14T11:25:22+00:00"
     }
   ]
 }
