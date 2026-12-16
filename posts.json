@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T20:58:28+00:00",
+  "updated": "2026-12-16T21:03:29+00:00",
   "posts": [
+    {
+      "id": "79698d2f",
+      "image": "img/79698d2f.png",
+      "image_sha": "8a3e50b5981793f11fb4d1003a28ac890bcda129",
+      "url": "https://www.radiodos.com.ar/218721-itati-vuelve-a-tener-evacuados-por-la-creciente-del-rio-parana-en-corrientes",
+      "title": "Itatí vuelve a tener evacuados por la creciente del río Paraná en Corrientes",
+      "volanta": "AHORA",
+      "date": "2026-12-16T21:03:29+00:00"
+    },
     {
       "id": "ac2c77bd",
       "image": "img/ac2c77bd.png",
@@ -531,15 +540,6 @@
       "title": "Colectivos urbanos fueron atacados a pedradas en un barrio de Corrientes",
       "volanta": "ROTURAS",
       "date": "2026-12-14T20:56:17+00:00"
-    },
-    {
-      "id": "e0ae422f",
-      "image": "img/e0ae422f.png",
-      "image_sha": "45679b234f5975d5acf95b6619ecf44fd94704cb",
-      "url": "https://www.radiodos.com.ar/218592-javier-milei-en-el-g20-desregular-es-liberar-al-empresario-del-estado",
-      "title": "Javier Milei en el G20: \"Desregular es liberar al empresario del Estado\"",
-      "volanta": "En miami",
-      "date": "2026-12-14T20:41:06+00:00"
     }
   ]
 }
