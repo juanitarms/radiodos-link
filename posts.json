@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T21:03:29+00:00",
+  "updated": "2026-12-16T21:04:07+00:00",
   "posts": [
+    {
+      "id": "beb1ac31",
+      "image": "img/beb1ac31.png",
+      "image_sha": "49f2ae0a0354234480d15661906a50fcee5af700",
+      "url": "https://www.radiodos.com.ar/218720-alertan-que-el-salario-minimo-vital-y-movil-tendria-que-estar-arriba-de-los-3-millones",
+      "title": "Alertan que el salario mínimo vital y móvil tendría que estar arriba de los $3 millones",
+      "volanta": "crisis",
+      "date": "2026-12-16T21:04:07+00:00"
+    },
     {
       "id": "79698d2f",
       "image": "img/79698d2f.png",
@@ -531,15 +540,6 @@
       "title": "La Provincia de Corrientes paga el Plus Extraordinario desde el viernes 18 de diciembre",
       "volanta": "DE INTERÉS",
       "date": "2026-12-14T20:58:39+00:00"
-    },
-    {
-      "id": "4ebccf11",
-      "image": "img/4ebccf11.png",
-      "image_sha": "a73961e1e2bf17935f9bca9ace9daca16b23ed5f",
-      "url": "https://www.radiodos.com.ar/218591-colectivos-urbanos-fueron-atacados-a-pedradas-en-un-barrio-de-corrientes",
-      "title": "Colectivos urbanos fueron atacados a pedradas en un barrio de Corrientes",
-      "volanta": "ROTURAS",
-      "date": "2026-12-14T20:56:17+00:00"
     }
   ]
 }
