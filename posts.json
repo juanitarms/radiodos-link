@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T21:05:52+00:00",
+  "updated": "2026-12-16T22:48:22+00:00",
   "posts": [
+    {
+      "id": "61340645",
+      "image": "img/61340645.png",
+      "image_sha": "57a81afda543b64debcdf920ac74bfae81fc076a",
+      "url": "https://www.radiodos.com.ar/218725-riquelme-tras-un-2026-tricampeon-voy-a-estar-en-boca-hasta-que-el-hincha-quiera",
+      "title": "Riquelme, tras un 2026 tricampeón: \"Voy a estar en Boca hasta que el hincha quiera\"",
+      "volanta": "Cerrando el año",
+      "date": "2026-12-16T22:48:22+00:00"
+    },
     {
       "id": "9d0339fc",
       "image": "img/9d0339fc.png",
@@ -531,15 +540,6 @@
       "title": "El vicegobernador Pedro Braillard Poccard recibió al embajador de la República del Perú",
       "volanta": "VISITA PROTOCOLAR",
       "date": "2026-12-14T21:21:41+00:00"
-    },
-    {
-      "id": "baf21b7b",
-      "image": "img/baf21b7b.png",
-      "image_sha": "ec42f90c40abff5c22c5e906b88c6dc128bd1c93",
-      "url": "https://www.radiodos.com.ar/218594-itati-el-rio-parana-alcanzo-los-680-metros-y-preven-marcas-historicas-en-los-proximosdias",
-      "title": "Itatí: el río Paraná alcanzó los 6,80 metros y prevén marcas históricas en los próximosdías",
-      "volanta": "crecida",
-      "date": "2026-12-14T21:00:42+00:00"
     }
   ]
 }
