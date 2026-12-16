@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T22:50:32+00:00",
+  "updated": "2026-12-16T22:51:09+00:00",
   "posts": [
+    {
+      "id": "9ed2a718",
+      "image": "img/9ed2a718.png",
+      "image_sha": "59a89fe7ce11fe26b23c39c4f4cd2538818ef1be",
+      "url": "https://www.radiodos.com.ar/218729-argentina-perdio-32862-empresas-durante-el-gobierno-de-javier-milei",
+      "title": "Argentina perdió 32.862 empresas durante el gobierno de Javier Milei",
+      "volanta": "según Fundar",
+      "date": "2026-12-16T22:51:09+00:00"
+    },
     {
       "id": "f68000de",
       "image": "img/f68000de.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: demoraron a dos menores que hacían maniobras peligrosas en moto",
       "volanta": "Imprudencia vial",
       "date": "2026-12-14T21:48:17+00:00"
-    },
-    {
-      "id": "60da4545",
-      "image": "img/60da4545.png",
-      "image_sha": "aa0040c2916347ebeef420ab2312701282aacc6b",
-      "url": "https://www.radiodos.com.ar/218599-continua-la-asistencia-en-las-localidades-de-corrientes-afectadas-por-el-temporal",
-      "title": "Continúa la asistencia en las localidades de Corrientes afectadas por el temporal",
-      "volanta": "SIGUE EL ALERTA",
-      "date": "2026-12-14T21:47:06+00:00"
     }
   ]
 }
