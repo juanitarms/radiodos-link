@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T13:24:03+00:00",
+  "updated": "2026-12-16T13:58:10+00:00",
   "posts": [
+    {
+      "id": "c32311e7",
+      "image": "img/c32311e7.png",
+      "image_sha": "0411487af1bbc0ed76ef04abe9444fc2f1f060e3",
+      "url": "https://www.radiodos.com.ar/218695-patricia-bullrich-volvio-a-diferenciarse-del-gobierno-y-pidio-medidas-para-impulsar-la-economia",
+      "title": "Patricia Bullrich volvió a diferenciarse del Gobierno y pidió medidas para impulsar la economía",
+      "volanta": "RECLAMOS",
+      "date": "2026-12-16T13:58:10+00:00"
+    },
     {
       "id": "b4b1459e",
       "image": "img/b4b1459e.png",
@@ -531,15 +540,6 @@
       "title": "Javier Milei está en Estados Unidos por la cumbre del G20: su agenda completa",
       "volanta": "GIRA",
       "date": "2026-12-14T13:45:35+00:00"
-    },
-    {
-      "id": "c95832e0",
-      "image": "img/c95832e0.png",
-      "image_sha": "11158fc55f7301cc4a7b80f2bba2f6ff3b871834",
-      "url": "https://www.radiodos.com.ar/218570-anibal-pachano-revelo-que-tuvo-un-acv-sin-saberlo-y-conto-como-sigue-su-lucha-contra-el-cancer",
-      "title": "Aníbal Pachano reveló que tuvo un ACV sin saberlo y contó cómo sigue su lucha contra el cáncer",
-      "volanta": "DE CUIDADO",
-      "date": "2026-12-14T13:29:13+00:00"
     }
   ]
 }
