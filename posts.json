@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T13:58:10+00:00",
+  "updated": "2026-12-16T14:22:30+00:00",
   "posts": [
+    {
+      "id": "08e918c2",
+      "image": "img/08e918c2.png",
+      "image_sha": "5cbe4b034513fd21f144a4f4be1c86fb204d76fb",
+      "url": "https://www.radiodos.com.ar/218701-el-cambio-estetico-de-tini-stoessel-y-rodrigo-de-paul-antes-de-su-esperado-casamiento-el-antes-y-despues",
+      "title": "El cambio estético de Tini Stoessel y Rodrigo de Paul antes de su esperado casamiento: el antes y después",
+      "volanta": "ULTIMANDO DETALLES",
+      "date": "2026-12-16T14:22:30+00:00"
+    },
     {
       "id": "c32311e7",
       "image": "img/c32311e7.png",
@@ -531,15 +540,6 @@
       "title": "Los especialistas en gastronomía advierten que por El Niño cambiará el sabor de las papas fritas",
       "volanta": "¿POR QUÉ?",
       "date": "2026-12-14T13:56:10+00:00"
-    },
-    {
-      "id": "fd3396fe",
-      "image": "img/fd3396fe.png",
-      "image_sha": "2aa66ce1f2aa78838ced04288b9c0698dd969684",
-      "url": "https://www.radiodos.com.ar/218563-javier-milei-esta-en-estados-unidos-por-la-cumbre-del-g20-su-agenda-completa",
-      "title": "Javier Milei está en Estados Unidos por la cumbre del G20: su agenda completa",
-      "volanta": "GIRA",
-      "date": "2026-12-14T13:45:35+00:00"
     }
   ]
 }
