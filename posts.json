@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T11:37:43+00:00",
+  "updated": "2026-12-16T11:55:38+00:00",
   "posts": [
+    {
+      "id": "56ad0ee1",
+      "image": "img/56ad0ee1.png",
+      "image_sha": "616997e0ee856c0928ebd721f9493978dc594427",
+      "url": "https://www.radiodos.com.ar/218674-el-gobierno-de-corrientes-establecio-la-feria-administrativa-de-fin-de-ano",
+      "title": "El Gobierno de Corrientes estableció la feria administrativa de fin de año",
+      "volanta": "DE INTERES",
+      "date": "2026-12-16T11:55:38+00:00"
+    },
     {
       "id": "4093ca79",
       "image": "img/4093ca79.png",
@@ -531,15 +540,6 @@
       "title": "La represa Yacyretá estima liberar esta semana un caudal récord en 2026",
       "volanta": "ITUZAINGÓ",
       "date": "2026-12-14T11:25:22+00:00"
-    },
-    {
-      "id": "fc1f60bd",
-      "image": "img/fc1f60bd.png",
-      "image_sha": "d737e64455b0e4b24c2b98528a4914be35ce0457",
-      "url": "https://www.radiodos.com.ar/218542-juan-jose-toledo-disfruto-el-proceso-y-el-dia-a-dia-porque-este-deporte-me-cambio-la-vida",
-      "title": "Juan José Toledo: \"Disfruto el proceso y el día a día porque este deporte me cambió la vida\"",
-      "volanta": "DEPORTES",
-      "date": "2026-12-14T10:47:02+00:00"
     }
   ]
 }
