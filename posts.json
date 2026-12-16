@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T16:26:46+00:00",
+  "updated": "2026-12-16T16:27:34+00:00",
   "posts": [
+    {
+      "id": "71ffcdd1",
+      "image": "img/71ffcdd1.png",
+      "image_sha": "77e754be2cfceccdf97d108175af219bdd2a18a4",
+      "url": "https://www.radiodos.com.ar/218708-independiente-suena-con-repatriar-a-nicolas-tagliafico-el-factor-clave-en-la-negociacion",
+      "title": "Independiente sueña con repatriar a Nicolás Tagliafico: el factor clave en la negociación",
+      "volanta": "¿VUELVE?",
+      "date": "2026-12-16T16:27:34+00:00"
+    },
     {
       "id": "3efa34f4",
       "image": "img/3efa34f4.png",
@@ -531,15 +540,6 @@
       "title": "Tras allanamiento por abigeato detuvieron a dos hombres y recuperaron tres terneros",
       "volanta": "Paraje El Duraznillo",
       "date": "2026-12-14T16:27:53+00:00"
-    },
-    {
-      "id": "ac25ad14",
-      "image": "img/ac25ad14.png",
-      "image_sha": "bb96ce7d16fa5b8d9df7100a5ba914f3b8d08430",
-      "url": "https://www.radiodos.com.ar/218584-itati-el-pequeno-cottolengo-lanzo-una-campana-para-refaccionar-su-sede",
-      "title": "Itatí: El pequeño Cottolengo lanzó una campaña para refaccionar su sede",
-      "volanta": "Solidaridad",
-      "date": "2026-12-14T15:09:37+00:00"
     }
   ]
 }
