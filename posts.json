@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T21:04:07+00:00",
+  "updated": "2026-12-16T21:04:36+00:00",
   "posts": [
+    {
+      "id": "99b393f1",
+      "image": "img/99b393f1.png",
+      "image_sha": "f00af433e99bc5913871bf2b26796bd866b884da",
+      "url": "https://www.radiodos.com.ar/218724-el-hospital-escuela-de-corrientes-fue-distinguido-entre-los-10-hospitales-lideres-en-donacion-de-organos-en-el-pais",
+      "title": "El Hospital Escuela de Corrientes fue distinguido entre los 10 hospitales líderes en donación de órganos en el país",
+      "volanta": "ORGULLO CORRENTINO",
+      "date": "2026-12-16T21:04:36+00:00"
+    },
     {
       "id": "beb1ac31",
       "image": "img/beb1ac31.png",
@@ -531,15 +540,6 @@
       "title": "Asisten a familias cuyas casas fueron afectadas por vientos huracanados en el interior de Corrientes",
       "volanta": "SANTO TOME",
       "date": "2026-12-14T21:00:09+00:00"
-    },
-    {
-      "id": "56f816c4",
-      "image": "img/56f816c4.png",
-      "image_sha": "7ae10fdb13a25d606c85dcb8f83926e2d9c3adbb",
-      "url": "https://www.radiodos.com.ar/218596-la-provincia-de-corrientes-paga-el-plus-extraordinario-desde-el-viernes-18-de-diciembre",
-      "title": "La Provincia de Corrientes paga el Plus Extraordinario desde el viernes 18 de diciembre",
-      "volanta": "DE INTERÉS",
-      "date": "2026-12-14T20:58:39+00:00"
     }
   ]
 }
