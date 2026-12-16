@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T22:54:54+00:00",
+  "updated": "2026-12-16T22:55:26+00:00",
   "posts": [
+    {
+      "id": "a514f8dd",
+      "image": "img/a514f8dd.png",
+      "image_sha": "95ae00c1447b477d646e880fe4a0661e65004982",
+      "url": "https://www.radiodos.com.ar/218734-choque-entre-un-auto-y-una-moto-dos-personas-fueron-trasladadas-al-hospital",
+      "title": "Choque entre un auto y una moto: dos personas fueron trasladadas al hospital",
+      "volanta": "Corrientes",
+      "date": "2026-12-16T22:55:26+00:00"
+    },
     {
       "id": "0373c0da",
       "image": "img/0373c0da.png",
@@ -531,15 +540,6 @@
       "title": "De Empedrado a las aguas del fin del mundo: la historia del correntino que se desempeña como buzo de la Armada en Ushuaia",
       "volanta": "historia de vida",
       "date": "2026-12-14T23:53:54+00:00"
-    },
-    {
-      "id": "024e2a82",
-      "image": "img/024e2a82.png",
-      "image_sha": "8099d8613c911d8343a3348991ad2ae4a10d4aee",
-      "url": "https://www.radiodos.com.ar/218601-palmeiras-rechazo-una-oferta-desde-europa-por-el-flaco-lopez-y-pide-mas-dinero",
-      "title": "Palmeiras rechazó una oferta desde Europa por el Flaco López y pide más dinero",
-      "volanta": "mercado de pases",
-      "date": "2026-12-14T23:51:58+00:00"
     }
   ]
 }
