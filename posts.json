@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T16:27:34+00:00",
+  "updated": "2026-12-16T18:00:02+00:00",
   "posts": [
+    {
+      "id": "d51340a9",
+      "image": "img/d51340a9.png",
+      "image_sha": "084ca6b01a1d1a8882311d909ffca3caf1aeed75",
+      "url": "https://www.radiodos.com.ar/218712-duki-presenta-en-corrientes-otra-noche-en-argentina-23-provincias-23-shows-una-sola-gira",
+      "title": "Duki presenta en Corrientes \"Otra noche en Argentina\": 23 provincias, 23 shows, una sola gira",
+      "volanta": "Y en Chaco",
+      "date": "2026-12-16T18:00:02+00:00"
+    },
     {
       "id": "71ffcdd1",
       "image": "img/71ffcdd1.png",
@@ -531,15 +540,6 @@
       "title": "El Colegio de Abogados avanza en gestiones para mejorar el acceso de los profesionales a los legajos fiscales",
       "volanta": "COMUNICADO DE PRENSA N°94",
       "date": "2026-12-14T16:28:29+00:00"
-    },
-    {
-      "id": "d09cdf8b",
-      "image": "img/d09cdf8b.png",
-      "image_sha": "20970f596eee2c86450b1944a1bc0d042d1357c9",
-      "url": "https://www.radiodos.com.ar/218588-tras-allanamiento-por-abigeato-detuvieron-a-dos-hombres-y-recuperaron-tres-terneros",
-      "title": "Tras allanamiento por abigeato detuvieron a dos hombres y recuperaron tres terneros",
-      "volanta": "Paraje El Duraznillo",
-      "date": "2026-12-14T16:27:53+00:00"
     }
   ]
 }
