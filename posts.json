@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T12:48:02+00:00",
+  "updated": "2026-12-16T13:06:48+00:00",
   "posts": [
+    {
+      "id": "16e10442",
+      "image": "img/16e10442.png",
+      "image_sha": "77632d04c21560c90621afe28f2228fb9c8c07ac",
+      "url": "https://www.radiodos.com.ar/218676-corrientes-licita-una-obra-de-defensa-costera-y-terraplen-para-prolongar-la-costanera-sur",
+      "title": "Corrientes licita una obra de defensa costera y terraplén para prolongar la Costanera Sur",
+      "volanta": "AVANCE",
+      "date": "2026-12-16T13:06:48+00:00"
+    },
     {
       "id": "570f59dd",
       "image": "img/570f59dd.png",
@@ -531,15 +540,6 @@
       "title": "Karina Jelinek contó cómo David Beckham intentó conquistarla: \"No lo podía creer\"",
       "volanta": "¿QUÉ PASÓ?",
       "date": "2026-12-14T13:07:28+00:00"
-    },
-    {
-      "id": "58df8bce",
-      "image": "img/58df8bce.png",
-      "image_sha": "bf11066fcba5fb15ec8b0931128e2c18ca03a52a",
-      "url": "https://www.radiodos.com.ar/218549-apartan-a-policias-tras-denuncia-por-presunto-abuso-a-una-mujer-en-el-interior-de-corrientes",
-      "title": "Apartan a policías tras denuncia por presunto abuso a una mujer en el interior de Corrientes",
-      "volanta": "DECISIÓN",
-      "date": "2026-12-14T12:19:36+00:00"
     }
   ]
 }
