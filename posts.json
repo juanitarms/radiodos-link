@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-16T22:51:09+00:00",
+  "updated": "2026-12-16T22:54:54+00:00",
   "posts": [
+    {
+      "id": "0373c0da",
+      "image": "img/0373c0da.png",
+      "image_sha": "120170ec8fc4e8046a4497155ddf9da0bf7b7dad",
+      "url": "https://www.radiodos.com.ar/218730-caso-denisse-los-jovenes-imputados-seguiran-detenidos",
+      "title": "Caso Denisse: los jóvenes imputados seguirán detenidos",
+      "volanta": "chaco",
+      "date": "2026-12-16T22:54:54+00:00"
+    },
     {
       "id": "9ed2a718",
       "image": "img/9ed2a718.png",
@@ -531,15 +540,6 @@
       "title": "Palmeiras rechazó una oferta desde Europa por el Flaco López y pide más dinero",
       "volanta": "mercado de pases",
       "date": "2026-12-14T23:51:58+00:00"
-    },
-    {
-      "id": "4538cb73",
-      "image": "img/4538cb73.png",
-      "image_sha": "94f4636c09ace4409068f6f836289f3c5fd8e96a",
-      "url": "https://www.radiodos.com.ar/218600-corrientes-demoraron-a-dos-menores-que-hacian-maniobras-peligrosas-en-moto",
-      "title": "Corrientes: demoraron a dos menores que hacían maniobras peligrosas en moto",
-      "volanta": "Imprudencia vial",
-      "date": "2026-12-14T21:48:17+00:00"
     }
   ]
 }
