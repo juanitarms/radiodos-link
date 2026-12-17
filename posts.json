@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T16:26:04+00:00",
+  "updated": "2026-12-17T16:26:50+00:00",
   "posts": [
+    {
+      "id": "ca3c667b",
+      "image": "img/ca3c667b.png",
+      "image_sha": "c18762fc91179eecdfd285343a1ab8fdc0200d85",
+      "url": "https://www.radiodos.com.ar/218766-ni-nacho-viale-confia-en-la-palabra-de-mirtha-legrand-cuando-anticipa-su-retiro-no-le-creas",
+      "title": "Ni Nacho Viale confía en la palabra de Mirtha Legrand cuando anticipa su retiro: \"No le creas\"",
+      "volanta": "¿SERÁ CIERTO?",
+      "date": "2026-12-17T16:26:50+00:00"
+    },
     {
       "id": "7bef218c",
       "image": "img/7bef218c.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio de Libres intervino en los barrios afectados por la tormenta del sábado",
       "volanta": "ASISTENCIA",
       "date": "2026-12-15T12:32:37+00:00"
-    },
-    {
-      "id": "fe012b9f",
-      "image": "img/fe012b9f.png",
-      "image_sha": "7357c21f594e2fe509bf565d111745ffbfa69b20",
-      "url": "https://www.radiodos.com.ar/218609-evaluan-el-uso-de-bloques-de-tierra-estabilizada-en-las-construcciones",
-      "title": "Evalúan el uso de Bloques de Tierra Estabilizada en las construcciones",
-      "volanta": "UNNE",
-      "date": "2026-12-15T11:48:45+00:00"
     }
   ]
 }
