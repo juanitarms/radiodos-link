@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T23:04:42+00:00",
+  "updated": "2026-12-17T23:05:52+00:00",
   "posts": [
+    {
+      "id": "be199ac3",
+      "image": "img/be199ac3.png",
+      "image_sha": "9fbe504b3120f6b55d6a2903bc748d68277fac7e",
+      "url": "https://www.radiodos.com.ar/218785-el-arzobispo-de-cordoba-apunto-contra-chiqui-tapia-por-la-ludopatia",
+      "title": "El arzobispo de Córdoba apuntó contra Chiqui Tapia por la ludopatía",
+      "volanta": "duras palabras",
+      "date": "2026-12-17T23:05:52+00:00"
+    },
     {
       "id": "fd379f99",
       "image": "img/fd379f99.png",
@@ -531,15 +540,6 @@
       "title": "Juan Rodríguez anticipa una charla histórica sobre el chamamé y la identidad de Gobernador Virasoro",
       "volanta": "CULTURA",
       "date": "2026-12-15T19:38:26+00:00"
-    },
-    {
-      "id": "ca48c947",
-      "image": "img/ca48c947.png",
-      "image_sha": "9cbff038364296999e8601208117a906da03f5bf",
-      "url": "https://www.radiodos.com.ar/218651-mas-de-100-alumnos-recibieron-las-distinciones-al-mejor-companero-y-mejor-promedio",
-      "title": "Más de 100 alumnos recibieron las distinciones al Mejor Compañero y Mejor Promedio",
-      "volanta": "ESCUELAS PÚBLICAS Y PRIVADAS",
-      "date": "2026-12-15T17:47:36+00:00"
     }
   ]
 }
