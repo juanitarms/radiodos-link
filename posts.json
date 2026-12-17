@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T12:01:43+00:00",
+  "updated": "2026-12-17T12:37:32+00:00",
   "posts": [
+    {
+      "id": "cad1a32f",
+      "image": "img/cad1a32f.png",
+      "image_sha": "cf8b80414947284c24ec441e48209163d0dc7ecc",
+      "url": "https://www.radiodos.com.ar/218745-muerte-de-bartlett-manana-se-conocera-el-veredicto-en-el-juicio-a-los-dos-policias-acusados",
+      "title": "Muerte de Bartlett: mañana se conocerá el veredicto en el juicio a los dos policías acusados",
+      "volanta": "GOYA",
+      "date": "2026-12-17T12:37:32+00:00"
+    },
     {
       "id": "eac00360",
       "image": "img/eac00360.png",
@@ -531,15 +540,6 @@
       "title": "Yacyretá advierte que sus cuencas de afluentes aumentaron considerablemente por las lluvias",
       "volanta": "CRECIENTE",
       "date": "2026-12-15T11:14:28+00:00"
-    },
-    {
-      "id": "18728467",
-      "image": "img/18728467.png",
-      "image_sha": "f603db88ab869fda5cdbbd0053e611ca8f0109f6",
-      "url": "https://www.radiodos.com.ar/218605-millonario-robo-en-una-estacion-de-servicios-de-corrientes-se-habrian-llevado-25-m-de-pesos",
-      "title": "Millonario robo en una estación de servicios de Corrientes: se habrían llevado 25 M de pesos",
-      "volanta": "POR UN BOQUETE",
-      "date": "2026-12-15T10:40:57+00:00"
     }
   ]
 }
