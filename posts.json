@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T12:37:32+00:00",
+  "updated": "2026-12-17T16:26:04+00:00",
   "posts": [
+    {
+      "id": "7bef218c",
+      "image": "img/7bef218c.png",
+      "image_sha": "77eb42f1926582e3879dd8098b64ffa54540523d",
+      "url": "https://www.radiodos.com.ar/218769-corrientes-fortalece-la-inclusion-digital-con-nuevas-experiencias-tecnologicas",
+      "title": "Corrientes fortalece la inclusión digital con nuevas experiencias tecnológicas",
+      "volanta": "\"Más Cerca de la Tecnología”",
+      "date": "2026-12-17T16:26:04+00:00"
+    },
     {
       "id": "cad1a32f",
       "image": "img/cad1a32f.png",
@@ -531,15 +540,6 @@
       "title": "Evalúan el uso de Bloques de Tierra Estabilizada en las construcciones",
       "volanta": "UNNE",
       "date": "2026-12-15T11:48:45+00:00"
-    },
-    {
-      "id": "9033b62c",
-      "image": "img/9033b62c.png",
-      "image_sha": "e7d96a1fb68462c43f44bc0d77dcc8dc19e2fe4d",
-      "url": "https://www.radiodos.com.ar/218607-yacyreta-advierte-que-sus-cuencas-de-afluentes-aumentaron-considerablemente-por-las-lluvias",
-      "title": "Yacyretá advierte que sus cuencas de afluentes aumentaron considerablemente por las lluvias",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-15T11:14:28+00:00"
     }
   ]
 }
