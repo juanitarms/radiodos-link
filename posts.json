@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T20:19:44+00:00",
+  "updated": "2026-12-17T21:03:29+00:00",
   "posts": [
+    {
+      "id": "b626743f",
+      "image": "img/b626743f.png",
+      "image_sha": "60bafeebf4b104ac8f7572842d6a9a1a36bea707",
+      "url": "https://www.radiodos.com.ar/218776-corrientes-escapo-de-la-policia-con-las-esposas-puestas",
+      "title": "Corrientes: escapó de la Policía con las esposas puestas",
+      "volanta": "SIGUE PRÓFUGO",
+      "date": "2026-12-17T21:03:29+00:00"
+    },
     {
       "id": "d5a92c8b",
       "image": "img/d5a92c8b.png",
@@ -531,15 +540,6 @@
       "title": "Un adolescente correntino falleció en Misiones tras permanecer internado una semana",
       "volanta": "GOBERNADOR VIRASORO",
       "date": "2026-12-15T14:32:42+00:00"
-    },
-    {
-      "id": "95932b52",
-      "image": "img/95932b52.png",
-      "image_sha": "6dbe14dfda427335e1fbc9e11fd7f77b53a56e0a",
-      "url": "https://www.radiodos.com.ar/218634-mirtha-legrand-y-susana-gimenez-se-reencontraran-en-television-como-fue-su-ultima-vez-juntas",
-      "title": "Mirtha Legrand y Susana Giménez se reencontrarán en televisión: cómo fue su última vez juntas",
-      "volanta": "DOS DIVAS",
-      "date": "2026-12-15T14:17:59+00:00"
     }
   ]
 }
