@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T23:04:06+00:00",
+  "updated": "2026-12-17T23:04:42+00:00",
   "posts": [
+    {
+      "id": "fd379f99",
+      "image": "img/fd379f99.png",
+      "image_sha": "0587522b087585543ac6d4103eb50bdd14dbbc99",
+      "url": "https://www.radiodos.com.ar/218783-rigen-alertas-amarilla-y-naranja-por-tormentas-fuertes-para-este-viernes",
+      "title": "Rigen alertas amarilla y naranja por tormentas fuertes para este viernes",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-17T23:04:42+00:00"
+    },
     {
       "id": "742df86a",
       "image": "img/742df86a.png",
@@ -531,15 +540,6 @@
       "title": "Más de 100 alumnos recibieron las distinciones al Mejor Compañero y Mejor Promedio",
       "volanta": "ESCUELAS PÚBLICAS Y PRIVADAS",
       "date": "2026-12-15T17:47:36+00:00"
-    },
-    {
-      "id": "1a565300",
-      "image": "img/1a565300.png",
-      "image_sha": "bc515a79c863c3e1b9cdafcdf1e851f487b5a4c5",
-      "url": "https://www.radiodos.com.ar/218652-salvador-giletto-estamos-convencidos-de-lo-que-hacemos",
-      "title": "Salvador Giletto: \"Estamos convencidos de lo que hacemos\"",
-      "volanta": "CON LA MENTE EN EL JUEGO",
-      "date": "2026-12-15T17:46:39+00:00"
     }
   ]
 }
