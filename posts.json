@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T10:33:36+00:00",
+  "updated": "2026-12-17T11:07:39+00:00",
   "posts": [
+    {
+      "id": "e00ea956",
+      "image": "img/e00ea956.png",
+      "image_sha": "e8a875c72f61877ffa646215f234dd899128304e",
+      "url": "https://www.radiodos.com.ar/218737-el-puerto-de-corrientes-volvio-a-superar-el-nivel-de-evacuacion-y-continua-en-ascenso",
+      "title": "El puerto de Corrientes volvió a superar el nivel de evacuación y continúa en ascenso",
+      "volanta": "Está en 7,20 metros",
+      "date": "2026-12-17T11:07:39+00:00"
+    },
     {
       "id": "2ce17d65",
       "image": "img/2ce17d65.png",
@@ -531,15 +540,6 @@
       "title": "Un conocido meteorólogo de TV sufrió un grave accidente en Corrientes: \"Volví a nacer\"",
       "volanta": "RUTA 118",
       "date": "2026-12-15T10:19:29+00:00"
-    },
-    {
-      "id": "5c7b8691",
-      "image": "img/5c7b8691.png",
-      "image_sha": "e61b8a952149d68673bc60f38870dd309ee3e8a6",
-      "url": "https://www.radiodos.com.ar/218603-argentina-y-estados-unidos-firmaron-un-memorando-de-entendimiento-sobre-prosperidad-tecnologica-en-el-marco-del-g20",
-      "title": "Argentina y Estados Unidos firmaron un Memorando de Entendimiento sobre Prosperidad Tecnológica en el marco del G20",
-      "volanta": "acuerdo",
-      "date": "2026-12-14T23:55:13+00:00"
     }
   ]
 }
