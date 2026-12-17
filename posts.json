@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T21:58:30+00:00",
+  "updated": "2026-12-17T21:59:16+00:00",
   "posts": [
+    {
+      "id": "be168dff",
+      "image": "img/be168dff.png",
+      "image_sha": "1835087475e97d8c2700b46d05fd06d5e78d0cc5",
+      "url": "https://www.radiodos.com.ar/218781-trasladaron-a-chaco-al-hombre-detenido-en-corrientes-por-presunto-abuso-sexual-contra-su-hijastra",
+      "title": "Trasladaron a Chaco al hombre detenido en Corrientes por presunto abuso sexual contra su hijastra",
+      "volanta": "investigación",
+      "date": "2026-12-17T21:59:16+00:00"
+    },
     {
       "id": "ec856233",
       "image": "img/ec856233.png",
@@ -531,15 +540,6 @@
       "title": "Joaquín Espíndola es el nuevo DT de Boca Unidos",
       "volanta": "FÚTBOL LOCAL",
       "date": "2026-12-15T16:24:43+00:00"
-    },
-    {
-      "id": "75bf0ade",
-      "image": "img/75bf0ade.png",
-      "image_sha": "8177a2f9a51762529e58dab7e7f8163651d2437b",
-      "url": "https://www.radiodos.com.ar/218648-tienda-mas-banco-celebra-las-fiestas-con-hasta-24-cuotas-sin-interes-descuentos-y-envios-gratis",
-      "title": "Tienda Más BanCo celebra las fiestas con hasta 24 cuotas sin interés, descuentos y envíos gratis",
-      "volanta": "ESPECIAL FIESTAS",
-      "date": "2026-12-15T16:24:00+00:00"
     }
   ]
 }
