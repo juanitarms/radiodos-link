@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T17:21:57+00:00",
+  "updated": "2026-12-17T17:22:39+00:00",
   "posts": [
+    {
+      "id": "40241bdc",
+      "image": "img/40241bdc.png",
+      "image_sha": "57d19ebf284ba2681f9af90310bd24376c70a6fd",
+      "url": "https://www.radiodos.com.ar/218772-circuito-verano-y-carnaval-reune-la-oferta-comercial-y-turistica-de-paso-de-los-libres",
+      "title": "\"Circuito Verano y Carnaval\" reúne la oferta comercial y turística de Paso de los Libres",
+      "volanta": "TEMPORADA 2027",
+      "date": "2026-12-17T17:22:39+00:00"
+    },
     {
       "id": "a14d2f9d",
       "image": "img/a14d2f9d.png",
@@ -531,15 +540,6 @@
       "title": "Desde este miércoles se paga el Plus Alimentar a la AUH",
       "volanta": "DE INTERES",
       "date": "2026-12-15T13:37:32+00:00"
-    },
-    {
-      "id": "1b3e9728",
-      "image": "img/1b3e9728.png",
-      "image_sha": "c33a7efbf71d0ce1604b7afb89df296307095a33",
-      "url": "https://www.radiodos.com.ar/218628-bono-extraordinario-de-fin-ano-para-judiciales-sera-de-600-mil-en-tres-cuotas",
-      "title": "Bono extraordinario de fin año para judiciales: será de $600 mil en tres cuotas",
-      "volanta": "PODER JUDICIAL",
-      "date": "2026-12-15T13:19:22+00:00"
     }
   ]
 }
