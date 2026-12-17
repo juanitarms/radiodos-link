@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T21:04:28+00:00",
+  "updated": "2026-12-17T21:06:52+00:00",
   "posts": [
+    {
+      "id": "30680ae4",
+      "image": "img/30680ae4.png",
+      "image_sha": "2cb15206b13c94132cab346c2b4bc3504342be3e",
+      "url": "https://www.radiodos.com.ar/218777-el-gobernador-j-p-valdes-inauguro-una-planta-solar-fotovoltaica-en-corrientes",
+      "title": "El gobernador J P Valdés inauguró una Planta Solar Fotovoltaica en Corrientes",
+      "volanta": "EN SANTA  CATALINA",
+      "date": "2026-12-17T21:06:52+00:00"
+    },
     {
       "id": "e13d0dee",
       "image": "img/e13d0dee.png",
@@ -531,15 +540,6 @@
       "title": "La ANMAT prohibió la venta de ciertos péptidos y productos para adelgazar",
       "volanta": "OFICIAL",
       "date": "2026-12-15T15:13:33+00:00"
-    },
-    {
-      "id": "7b6ccccc",
-      "image": "img/7b6ccccc.png",
-      "image_sha": "9caadf4ef962b3a904865fefafc23b33464f356c",
-      "url": "https://www.radiodos.com.ar/218635-alejandro-sanz-vuelve-a-argentina-cuando-es-el-show-y-como-sacar-las-entradas",
-      "title": "Alejandro Sanz vuelve a Argentina: cuándo es el show y cómo sacar las entradas",
-      "volanta": "IMPERDIBLE",
-      "date": "2026-12-15T14:48:05+00:00"
     }
   ]
 }
