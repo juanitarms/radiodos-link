@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T11:07:39+00:00",
+  "updated": "2026-12-17T12:01:43+00:00",
   "posts": [
+    {
+      "id": "eac00360",
+      "image": "img/eac00360.png",
+      "image_sha": "46f41c15e043b5e10b332a6e29a2d23e6a2e0a52",
+      "url": "https://www.radiodos.com.ar/218740-un-poste-de-servicios-telefonicos-cayo-sobre-un-camion-cisterna-en-el-interior-de-corrientes",
+      "title": "Un poste de servicios telefónicos cayó sobre un camión cisterna en el interior de Corrientes",
+      "volanta": "PUDO SER PEOR",
+      "date": "2026-12-17T12:01:43+00:00"
+    },
     {
       "id": "e00ea956",
       "image": "img/e00ea956.png",
@@ -531,15 +540,6 @@
       "title": "Millonario robo en una estación de servicios de Corrientes: se habrían llevado 25 M de pesos",
       "volanta": "POR UN BOQUETE",
       "date": "2026-12-15T10:40:57+00:00"
-    },
-    {
-      "id": "67f5553c",
-      "image": "img/67f5553c.png",
-      "image_sha": "117806d0487daabca78f8740501a10277e58a8a5",
-      "url": "https://www.radiodos.com.ar/218606-un-conocido-meteorologo-de-tv-sufrio-un-grave-accidente-en-corrientes-volvi-a-nacer",
-      "title": "Un conocido meteorólogo de TV sufrió un grave accidente en Corrientes: \"Volví a nacer\"",
-      "volanta": "RUTA 118",
-      "date": "2026-12-15T10:19:29+00:00"
     }
   ]
 }
