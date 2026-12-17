@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T21:59:16+00:00",
+  "updated": "2026-12-17T23:04:06+00:00",
   "posts": [
+    {
+      "id": "742df86a",
+      "image": "img/742df86a.png",
+      "image_sha": "4177d388524ac28e46ce3c28ad1509088e5e8add",
+      "url": "https://www.radiodos.com.ar/218782-un-motociclista-fue-hospitalizado-tras-chocar-contra-un-auto-sobre-ruta-12",
+      "title": "Un motociclista fue hospitalizado tras chocar contra un auto sobre Ruta 12",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-17T23:04:06+00:00"
+    },
     {
       "id": "be168dff",
       "image": "img/be168dff.png",
@@ -531,15 +540,6 @@
       "title": "Salvador Giletto: \"Estamos convencidos de lo que hacemos\"",
       "volanta": "CON LA MENTE EN EL JUEGO",
       "date": "2026-12-15T17:46:39+00:00"
-    },
-    {
-      "id": "6319c42a",
-      "image": "img/6319c42a.png",
-      "image_sha": "7bc217bf70d7eb0d3229e4d08b27aef0313259aa",
-      "url": "https://www.radiodos.com.ar/218647-joaquin-espindola-es-el-nuevo-dt-de-boca-unidos",
-      "title": "Joaquín Espíndola es el nuevo DT de Boca Unidos",
-      "volanta": "FÚTBOL LOCAL",
-      "date": "2026-12-15T16:24:43+00:00"
     }
   ]
 }
