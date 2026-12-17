@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T16:27:34+00:00",
+  "updated": "2026-12-17T17:21:57+00:00",
   "posts": [
+    {
+      "id": "a14d2f9d",
+      "image": "img/a14d2f9d.png",
+      "image_sha": "26dade6171ce16ca86ed9febccf58e391154010c",
+      "url": "https://www.radiodos.com.ar/218773-una-investigacion-de-la-unne-aporta-a-optimizar-el-monitoreo-de-mosquitos-de-dos-especies-de-importancia-sanitaria",
+      "title": "Una investigación de la UNNE aporta a optimizar el monitoreo de mosquitos de dos especies de importancia sanitaria",
+      "volanta": "PUBLICADO EN REVISTA INTERNACIONAL",
+      "date": "2026-12-17T17:21:57+00:00"
+    },
     {
       "id": "140c4cf7",
       "image": "img/140c4cf7.png",
@@ -531,15 +540,6 @@
       "title": "Bono extraordinario de fin año para judiciales: será de $600 mil en tres cuotas",
       "volanta": "PODER JUDICIAL",
       "date": "2026-12-15T13:19:22+00:00"
-    },
-    {
-      "id": "d7a4f78a",
-      "image": "img/d7a4f78a.png",
-      "image_sha": "6baf5ba519cd38e673200fb64567b0531181aa37",
-      "url": "https://www.radiodos.com.ar/218619-murio-ramiro-el-nene-de-10-anos-que-fue-baleado-en-la-cabeza-en-san-fernando",
-      "title": "Murió Ramiro, el nene de 10 años que fue baleado en la cabeza en San Fernando",
-      "volanta": "LAMENTABLE",
-      "date": "2026-12-15T13:00:29+00:00"
     }
   ]
 }
