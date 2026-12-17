@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-17T21:07:30+00:00",
+  "updated": "2026-12-17T21:58:30+00:00",
   "posts": [
+    {
+      "id": "ec856233",
+      "image": "img/ec856233.png",
+      "image_sha": "5fb3b01424f37824451f7a09dca94104022c9f11",
+      "url": "https://www.radiodos.com.ar/218780-impuestos-municipales-2027-el-concejo-aprobo-una-actualizacion-promedio-del-29",
+      "title": "Impuestos municipales 2027: el Concejo aprobó una actualización promedio del 29%",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-17T21:58:30+00:00"
+    },
     {
       "id": "ec5d26f5",
       "image": "img/ec5d26f5.png",
@@ -531,15 +540,6 @@
       "title": "Tienda Más BanCo celebra las fiestas con hasta 24 cuotas sin interés, descuentos y envíos gratis",
       "volanta": "ESPECIAL FIESTAS",
       "date": "2026-12-15T16:24:00+00:00"
-    },
-    {
-      "id": "e4e98cf4",
-      "image": "img/e4e98cf4.png",
-      "image_sha": "e30211fe44804b1f4307774eab604a86169d4592",
-      "url": "https://www.radiodos.com.ar/218649-brasil-hallaron-muerta-a-la-joven-argentina-que-habia-desaparecido-tras-un-temporal",
-      "title": "Brasil: hallaron muerta a la joven argentina que había desaparecido tras un temporal",
-      "volanta": "BUSCADA",
-      "date": "2026-12-15T16:23:19+00:00"
     }
   ]
 }
