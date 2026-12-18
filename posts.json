@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T16:34:27+00:00",
+  "updated": "2026-12-18T18:11:11+00:00",
   "posts": [
+    {
+      "id": "beb61f37",
+      "image": "img/beb61f37.png",
+      "image_sha": "590ca08f0d1ca704afe4cd3adf3d6a0c1882fdc8",
+      "url": "https://www.radiodos.com.ar/218827-caso-bartlett-condenaron-a-prision-perpetua-a-los-dos-policias-por-homicidio-agravado",
+      "title": "Caso Bartlett: Condenaron a prisión perpetua a los dos policías por homicidio agravado",
+      "volanta": "GOYA",
+      "date": "2026-12-18T18:11:11+00:00"
+    },
     {
       "id": "98317cf2",
       "image": "img/98317cf2.png",
@@ -531,15 +540,6 @@
       "title": "Monseñor Andrés Stanovnik celebra 25 años de ministerio episcopal al servicio de la Iglesia",
       "volanta": "A LAS 20",
       "date": "2026-12-16T12:48:02+00:00"
-    },
-    {
-      "id": "329811a1",
-      "image": "img/329811a1.png",
-      "image_sha": "38682845d93a281a7d5a194bc0f764749fe4c75e",
-      "url": "https://www.radiodos.com.ar/218677-entre-el-18-y-23-provincia-paga-medio-aguinaldo-y-plus-extraordinario-a-estatales-de-corrientes",
-      "title": "Entre el 18 y 23, Provincia paga medio aguinaldo y Plus Extraordinario a estatales de Corrientes",
-      "volanta": "CRONOGRAMA CONFIRMADO",
-      "date": "2026-12-16T12:17:35+00:00"
     }
   ]
 }
