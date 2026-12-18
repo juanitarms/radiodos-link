@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T11:34:19+00:00",
+  "updated": "2026-12-18T11:51:54+00:00",
   "posts": [
+    {
+      "id": "8dfabc36",
+      "image": "img/8dfabc36.png",
+      "image_sha": "65ab466b520a1f7d11dbdc5b17029e0a8fb89ac7",
+      "url": "https://www.radiodos.com.ar/218796-el-mercado-navideno-se-realizara-este-fin-de-semana-en-la-costanera",
+      "title": "El Mercado Navideño se realizará este fin de semana en la Costanera",
+      "volanta": "AGENDA DE ACTIVIDADES PARA LAS FIESTAS",
+      "date": "2026-12-18T11:51:54+00:00"
+    },
     {
       "id": "bf87a0c3",
       "image": "img/bf87a0c3.png",
@@ -531,15 +540,6 @@
       "title": "Intentaron robar una moto en Cazadores Correntinos y cayeron tras una persecución policial",
       "volanta": "CORRIENTES",
       "date": "2026-12-15T21:14:07+00:00"
-    },
-    {
-      "id": "a0122051",
-      "image": "img/a0122051.png",
-      "image_sha": "141f8204b754baa708edc7ea3dd23c126f13bc12",
-      "url": "https://www.radiodos.com.ar/218657-tres-arzobispos-de-corrientes-se-mostraron-juntos-en-el-encuentro-de-sacerdotes",
-      "title": "Tres arzobispos de Corrientes se mostraron juntos en el encuentro de sacerdotes",
-      "volanta": "REUNION DE FE",
-      "date": "2026-12-15T21:13:34+00:00"
     }
   ]
 }
