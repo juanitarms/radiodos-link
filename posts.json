@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T13:04:59+00:00",
+  "updated": "2026-12-18T13:17:57+00:00",
   "posts": [
+    {
+      "id": "64bfb47c",
+      "image": "img/64bfb47c.png",
+      "image_sha": "9c13ba5c71b914e97c8a82ed857e8b48f426ceb4",
+      "url": "https://www.radiodos.com.ar/218808-javier-milei-defendio-en-miami-su-programa-economico-y-hablo-del-estancamiento-de-occidente",
+      "title": "Javier Milei defendió en Miami su programa económico y habló del \"estancamiento de Occidente\"",
+      "volanta": "America Business Forum 2026",
+      "date": "2026-12-18T13:17:57+00:00"
+    },
     {
       "id": "79de78b2",
       "image": "img/79de78b2.png",
@@ -531,15 +540,6 @@
       "title": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
       "volanta": "medida de fuerza",
       "date": "2026-12-15T22:16:22+00:00"
-    },
-    {
-      "id": "b71d4700",
-      "image": "img/b71d4700.png",
-      "image_sha": "7c3b758d8de689a57836a103732acc41576fe2cb",
-      "url": "https://www.radiodos.com.ar/218661-una-familia-necesito-casi-17-millones-en-noviembre-para-no-ser-pobre",
-      "title": "Una familia necesitó casi $1,7 millones en noviembre para no ser pobre",
-      "volanta": "datos oficiales",
-      "date": "2026-12-15T22:13:20+00:00"
     }
   ]
 }
