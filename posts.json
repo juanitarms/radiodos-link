@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T20:03:52+00:00",
+  "updated": "2026-12-18T20:04:32+00:00",
   "posts": [
+    {
+      "id": "d4c9ea91",
+      "image": "img/d4c9ea91.png",
+      "image_sha": "35a2f8a6f126876faaa7d2bc036f9da3007645db",
+      "url": "https://www.radiodos.com.ar/218831-vamos-azules-realizo-su-encuentro-de-cierre-de-ano-junto-a-dirigentes-y-referentes-de-vamos-corrientes",
+      "title": "Vamos Azules realizó su encuentro de cierre de año junto a dirigentes y referentes de Vamos Corrientes",
+      "volanta": "ENCUENTRO MULTITUDINARIO",
+      "date": "2026-12-18T20:04:32+00:00"
+    },
     {
       "id": "8bcfb3d0",
       "image": "img/8bcfb3d0.png",
@@ -531,15 +540,6 @@
       "title": "El cambio estético de Tini Stoessel y Rodrigo de Paul antes de su esperado casamiento: el antes y después",
       "volanta": "ULTIMANDO DETALLES",
       "date": "2026-12-16T14:22:30+00:00"
-    },
-    {
-      "id": "c32311e7",
-      "image": "img/c32311e7.png",
-      "image_sha": "0411487af1bbc0ed76ef04abe9444fc2f1f060e3",
-      "url": "https://www.radiodos.com.ar/218695-patricia-bullrich-volvio-a-diferenciarse-del-gobierno-y-pidio-medidas-para-impulsar-la-economia",
-      "title": "Patricia Bullrich volvió a diferenciarse del Gobierno y pidió medidas para impulsar la economía",
-      "volanta": "RECLAMOS",
-      "date": "2026-12-16T13:58:10+00:00"
     }
   ]
 }
