@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T21:11:52+00:00",
+  "updated": "2026-12-18T21:12:27+00:00",
   "posts": [
+    {
+      "id": "e9d596a3",
+      "image": "img/e9d596a3.png",
+      "image_sha": "51f9e38d0b34ab0b2f6b1f55f1cbe6b47e51ba9c",
+      "url": "https://www.radiodos.com.ar/218833-el-desempleo-subio-al-83-en-el-tercer-trimestre-y-afecta-a-mas-de-12-millones-de-argentinos",
+      "title": "El desempleo subió al 8,3% en el tercer trimestre y afecta a más de 1,2 millones de argentinos",
+      "volanta": "crisis",
+      "date": "2026-12-18T21:12:27+00:00"
+    },
     {
       "id": "448506d3",
       "image": "img/448506d3.png",
@@ -531,15 +540,6 @@
       "title": "El Indec asegura que bajó la carne y por esa razón cayó la Canasta Básica Alimentaria en noviembre",
       "volanta": "ECONOMÍA",
       "date": "2026-12-16T15:06:19+00:00"
-    },
-    {
-      "id": "7c72a3ba",
-      "image": "img/7c72a3ba.png",
-      "image_sha": "478c26fc48d8a48d84d17bb5b9a9f88e7b197b18",
-      "url": "https://www.radiodos.com.ar/218705-fieston-damas-gratis-tocara-en-la-despedida-de-carlos-tevez-en-la-bombonera",
-      "title": "Fiestón: Damas Gratis tocará en la despedida de Carlos Tevez en la Bombonera",
-      "volanta": "CUMBIA ASEGURADA",
-      "date": "2026-12-16T14:42:13+00:00"
     }
   ]
 }
