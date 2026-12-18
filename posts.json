@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T13:17:57+00:00",
+  "updated": "2026-12-18T13:33:49+00:00",
   "posts": [
+    {
+      "id": "75436846",
+      "image": "img/75436846.png",
+      "image_sha": "878e2dfc261193f5d4203a1d01cc38b1b5dc9f56",
+      "url": "https://www.radiodos.com.ar/218809-benjamin-vicuna-reacciono-al-embarazo-de-la-china-suarez-y-mauro-icardi-no-es-mi",
+      "title": "Benjamín Vicuña reaccionó al embarazo de la China Suárez y Mauro Icardi: \"No es mi...\"",
+      "volanta": "¿QUÉ DIJO?",
+      "date": "2026-12-18T13:33:49+00:00"
+    },
     {
       "id": "64bfb47c",
       "image": "img/64bfb47c.png",
@@ -531,15 +540,6 @@
       "title": "Trofeo de Campeones: Conocé al árbitro del partido",
       "volanta": "19 de diciembre a las 19.30 horas",
       "date": "2026-12-15T22:17:05+00:00"
-    },
-    {
-      "id": "23a446e4",
-      "image": "img/23a446e4.png",
-      "image_sha": "877380d6440d1640bbe4277925f9f9034b51779f",
-      "url": "https://www.radiodos.com.ar/218663-ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt",
-      "title": "ATE convocó a un paro nacional de 24 horas el mismo día de la huelga parcial de la CGT",
-      "volanta": "medida de fuerza",
-      "date": "2026-12-15T22:16:22+00:00"
     }
   ]
 }
