@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T10:33:59+00:00",
+  "updated": "2026-12-18T11:19:38+00:00",
   "posts": [
+    {
+      "id": "1230a774",
+      "image": "img/1230a774.png",
+      "image_sha": "9ed9e5a5150c60885fada4dd1821174cb0503ffe",
+      "url": "https://www.radiodos.com.ar/218792-juicio-loan-pena-mira-a-la-camara-y-deci-que-tenes-miedo",
+      "title": "Juicio Loan Peña: \"Mirá a la cámara y decí que tenés miedo\"",
+      "volanta": "Audiencia 52",
+      "date": "2026-12-18T11:19:38+00:00"
+    },
     {
       "id": "d1b6ce4f",
       "image": "img/d1b6ce4f.png",
@@ -531,15 +540,6 @@
       "title": "Los operativos de descacharrados llegan a los barrios ribereños",
       "volanta": "este fin de semana",
       "date": "2026-12-15T21:12:23+00:00"
-    },
-    {
-      "id": "44e7cd80",
-      "image": "img/44e7cd80.png",
-      "image_sha": "5694097979b7ebfad41a23d50a34701fbd85a74c",
-      "url": "https://www.radiodos.com.ar/218656-la-inflacion-de-noviembre-fue-del-15-es-la-mas-baja-del-ano-2026",
-      "title": "La inflación de noviembre fue del 1,5%: es la más baja del año 2026",
-      "volanta": "DATOS DEL INDEC",
-      "date": "2026-12-15T21:11:45+00:00"
     }
   ]
 }
