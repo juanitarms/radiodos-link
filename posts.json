@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T21:12:27+00:00",
+  "updated": "2026-12-18T21:13:03+00:00",
   "posts": [
+    {
+      "id": "44350223",
+      "image": "img/44350223.png",
+      "image_sha": "f87011d6128a064e4257f73304b465f2dd5b3ffb",
+      "url": "https://www.radiodos.com.ar/218837-formosa-alberdi-inhabilitaron-el-paso-fronterizo-por-la-crecida-del-rio-paraguay",
+      "title": "Formosa-Alberdi: inhabilitaron el paso fronterizo por la crecida del río Paraguay",
+      "volanta": "AHORA",
+      "date": "2026-12-18T21:13:03+00:00"
+    },
     {
       "id": "e9d596a3",
       "image": "img/e9d596a3.png",
@@ -531,15 +540,6 @@
       "title": "Defensa Civil rescató un zorrito que deambulaba por el centro de Paso de los Libres",
       "volanta": "RÁPIDA ACCIÓN",
       "date": "2026-12-16T16:26:46+00:00"
-    },
-    {
-      "id": "4088395e",
-      "image": "img/4088395e.png",
-      "image_sha": "809bffd7658e710e6f1a43f59f045349925f8bb1",
-      "url": "https://www.radiodos.com.ar/218694-el-indec-asegura-que-bajo-la-carne-y-por-esa-razon-cayo-la-canasta-basica-alimentaria-en-noviembre",
-      "title": "El Indec asegura que bajó la carne y por esa razón cayó la Canasta Básica Alimentaria en noviembre",
-      "volanta": "ECONOMÍA",
-      "date": "2026-12-16T15:06:19+00:00"
     }
   ]
 }
