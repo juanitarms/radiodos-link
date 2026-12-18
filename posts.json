@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T19:01:56+00:00",
+  "updated": "2026-12-18T20:03:52+00:00",
   "posts": [
+    {
+      "id": "8bcfb3d0",
+      "image": "img/8bcfb3d0.png",
+      "image_sha": "c8f52755e44b1ff63f68372b12c3205080034cc7",
+      "url": "https://www.radiodos.com.ar/218832-el-gobernador-j-p-valdes-entrego-maquinarias-para-comunas-del-interior",
+      "title": "El gobernador J P Valdés entregó maquinarias para comunas del interior",
+      "volanta": "ESTE MEDIODÍA",
+      "date": "2026-12-18T20:03:52+00:00"
+    },
     {
       "id": "776e59e3",
       "image": "img/776e59e3.png",
@@ -531,15 +540,6 @@
       "title": "Patricia Bullrich volvió a diferenciarse del Gobierno y pidió medidas para impulsar la economía",
       "volanta": "RECLAMOS",
       "date": "2026-12-16T13:58:10+00:00"
-    },
-    {
-      "id": "b4b1459e",
-      "image": "img/b4b1459e.png",
-      "image_sha": "7d285340a299da70dc8c2aa7f4accba6b5721b91",
-      "url": "https://www.radiodos.com.ar/218685-se-encuentran-habilitadas-las-tarjetas-sapucay",
-      "title": "Se encuentran habilitadas las Tarjetas Sapucay",
-      "volanta": "Gobierno de Corrientes",
-      "date": "2026-12-16T13:24:03+00:00"
     }
   ]
 }
