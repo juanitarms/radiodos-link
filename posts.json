@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T20:04:32+00:00",
+  "updated": "2026-12-18T21:11:52+00:00",
   "posts": [
+    {
+      "id": "448506d3",
+      "image": "img/448506d3.png",
+      "image_sha": "4f8b9a88d2dad0602443c7154e94abdfed8dc389",
+      "url": "https://www.radiodos.com.ar/218834-temporal-en-el-nea-cayo-un-enorme-cartel-sobre-viviendas-en-el-barrio-adyacente-al-puente-corrientes-chaco",
+      "title": "Temporal en el NEA:  cayó un enorme cartel sobre viviendas en el barrio adyacente al puente Corrientes-Chaco",
+      "volanta": "ESTA SIESTA",
+      "date": "2026-12-18T21:11:52+00:00"
+    },
     {
       "id": "d4c9ea91",
       "image": "img/d4c9ea91.png",
@@ -531,15 +540,6 @@
       "title": "Fiestón: Damas Gratis tocará en la despedida de Carlos Tevez en la Bombonera",
       "volanta": "CUMBIA ASEGURADA",
       "date": "2026-12-16T14:42:13+00:00"
-    },
-    {
-      "id": "08e918c2",
-      "image": "img/08e918c2.png",
-      "image_sha": "5cbe4b034513fd21f144a4f4be1c86fb204d76fb",
-      "url": "https://www.radiodos.com.ar/218701-el-cambio-estetico-de-tini-stoessel-y-rodrigo-de-paul-antes-de-su-esperado-casamiento-el-antes-y-despues",
-      "title": "El cambio estético de Tini Stoessel y Rodrigo de Paul antes de su esperado casamiento: el antes y después",
-      "volanta": "ULTIMANDO DETALLES",
-      "date": "2026-12-16T14:22:30+00:00"
     }
   ]
 }
