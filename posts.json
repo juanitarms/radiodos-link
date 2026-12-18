@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T11:19:38+00:00",
+  "updated": "2026-12-18T11:34:19+00:00",
   "posts": [
+    {
+      "id": "bf87a0c3",
+      "image": "img/bf87a0c3.png",
+      "image_sha": "542e052ffba671160387bcb5d0c1e5a067026d71",
+      "url": "https://www.radiodos.com.ar/218791-el-rio-parana-alcanzo-los-749-metros-en-corrientes-y-es-la-marca-maxima-del-ano",
+      "title": "El río Paraná alcanzó los 7,49 metros en Corrientes y es la marca máxima del año",
+      "volanta": "FENOMENO DEL NIÑO",
+      "date": "2026-12-18T11:34:19+00:00"
+    },
     {
       "id": "1230a774",
       "image": "img/1230a774.png",
@@ -531,15 +540,6 @@
       "title": "Tres arzobispos de Corrientes se mostraron juntos en el encuentro de sacerdotes",
       "volanta": "REUNION DE FE",
       "date": "2026-12-15T21:13:34+00:00"
-    },
-    {
-      "id": "d9f67a4e",
-      "image": "img/d9f67a4e.png",
-      "image_sha": "bed90ab7314349ae425bcb83f5bef331d8d9412f",
-      "url": "https://www.radiodos.com.ar/218658-los-operativos-de-descacharrados-llegan-a-los-barrios-riberenos",
-      "title": "Los operativos de descacharrados llegan a los barrios ribereños",
-      "volanta": "este fin de semana",
-      "date": "2026-12-15T21:12:23+00:00"
     }
   ]
 }
