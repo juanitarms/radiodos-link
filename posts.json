@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T16:33:55+00:00",
+  "updated": "2026-12-18T16:34:27+00:00",
   "posts": [
+    {
+      "id": "98317cf2",
+      "image": "img/98317cf2.png",
+      "image_sha": "e845fd6095a0fe35f6adda38c5bfce244a765a24",
+      "url": "https://www.radiodos.com.ar/218828-cordoba-encontraron-sin-vida-al-adolescente-de-16-anos-que-cayo-al-rio-suquia",
+      "title": "Córdoba: encontraron sin vida al adolescente de 16 años que cayó al río Suquía",
+      "volanta": "TRAGEDIA",
+      "date": "2026-12-18T16:34:27+00:00"
+    },
     {
       "id": "dc2222b5",
       "image": "img/dc2222b5.png",
@@ -531,15 +540,6 @@
       "title": "Entre el 18 y 23, Provincia paga medio aguinaldo y Plus Extraordinario a estatales de Corrientes",
       "volanta": "CRONOGRAMA CONFIRMADO",
       "date": "2026-12-16T12:17:35+00:00"
-    },
-    {
-      "id": "56ad0ee1",
-      "image": "img/56ad0ee1.png",
-      "image_sha": "616997e0ee856c0928ebd721f9493978dc594427",
-      "url": "https://www.radiodos.com.ar/218674-el-gobierno-de-corrientes-establecio-la-feria-administrativa-de-fin-de-ano",
-      "title": "El Gobierno de Corrientes estableció la feria administrativa de fin de año",
-      "volanta": "DE INTERES",
-      "date": "2026-12-16T11:55:38+00:00"
     }
   ]
 }
