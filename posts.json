@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T16:33:10+00:00",
+  "updated": "2026-12-18T16:33:55+00:00",
   "posts": [
+    {
+      "id": "dc2222b5",
+      "image": "img/dc2222b5.png",
+      "image_sha": "4c0000abc514e880c35034b71031bc24f736a546",
+      "url": "https://www.radiodos.com.ar/218818-corrientes-sigue-siendo-escenario-de-nuevas-inversiones-y-propuestas-destaco-el-intendente",
+      "title": "\"Corrientes sigue siendo escenario de nuevas inversiones y propuestas\", destacó el intendente",
+      "volanta": "IMPULSO A LA ACTIVIDAD COMERCIAL EN LA CIUDAD",
+      "date": "2026-12-18T16:33:55+00:00"
+    },
     {
       "id": "e8d92bf6",
       "image": "img/e8d92bf6.png",
@@ -531,15 +540,6 @@
       "title": "El Gobierno de Corrientes estableció la feria administrativa de fin de año",
       "volanta": "DE INTERES",
       "date": "2026-12-16T11:55:38+00:00"
-    },
-    {
-      "id": "4093ca79",
-      "image": "img/4093ca79.png",
-      "image_sha": "ec4d508a5827f70fbfe6503549149f21d6b58c5a",
-      "url": "https://www.radiodos.com.ar/218670-la-poceada-correntina-un-apostador-gano-mas-de-300-millones",
-      "title": "La Poceada Correntina: un apostador ganó más de $300 millones",
-      "volanta": "EN CAPITAL",
-      "date": "2026-12-16T11:37:43+00:00"
     }
   ]
 }
