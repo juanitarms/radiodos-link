@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T15:08:33+00:00",
+  "updated": "2026-12-18T16:33:10+00:00",
   "posts": [
+    {
+      "id": "e8d92bf6",
+      "image": "img/e8d92bf6.png",
+      "image_sha": "03011a585870656032477b55b2840527c35da7d2",
+      "url": "https://www.radiodos.com.ar/218819-ahora-por-la-crecida-del-rio-parana-evacuan-las-oficinas-municipales-de-paso-de-la-patria",
+      "title": "Ahora: por la crecida del río Paraná evacúan las oficinas municipales de Paso de la Patria",
+      "volanta": "IMAGENES DESOLADORAS",
+      "date": "2026-12-18T16:33:10+00:00"
+    },
     {
       "id": "afd3667d",
       "image": "img/afd3667d.png",
@@ -531,15 +540,6 @@
       "title": "La Poceada Correntina: un apostador ganó más de $300 millones",
       "volanta": "EN CAPITAL",
       "date": "2026-12-16T11:37:43+00:00"
-    },
-    {
-      "id": "e4a109e2",
-      "image": "img/e4a109e2.png",
-      "image_sha": "817a48068fd88dfb53ff5608e5896a0de4711169",
-      "url": "https://www.radiodos.com.ar/218669-el-nino-seguira-activo-durante-el-verano-y-la-crecida-de-los-rios-mantendra-en-alerta-a-la-region",
-      "title": "El Niño seguirá activo durante el verano y la crecida de los ríos mantendrá en alerta a la región",
-      "volanta": "INUNDACIONES",
-      "date": "2026-12-16T11:07:39+00:00"
     }
   ]
 }
