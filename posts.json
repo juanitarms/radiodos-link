@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T13:33:49+00:00",
+  "updated": "2026-12-18T13:59:45+00:00",
   "posts": [
+    {
+      "id": "28018248",
+      "image": "img/28018248.png",
+      "image_sha": "b5266b7a99d32f9d65c0ed18bbd99e548c9df113",
+      "url": "https://www.radiodos.com.ar/218814-skene-cierra-su-ano-con-la-presentacion-de-corsarios",
+      "title": "Skené cierra su año con la presentación de \"Corsarios\"",
+      "volanta": "TEATRO",
+      "date": "2026-12-18T13:59:45+00:00"
+    },
     {
       "id": "75436846",
       "image": "img/75436846.png",
@@ -531,15 +540,6 @@
       "title": "Detuvieron en el barrio Esperanza a un hombre buscado en el Chaco por abuso sexual",
       "volanta": "CORRIENTES",
       "date": "2026-12-15T22:17:46+00:00"
-    },
-    {
-      "id": "244af3e3",
-      "image": "img/244af3e3.png",
-      "image_sha": "9f4cf1b951de47638f23ad1f4794b0614174a9b8",
-      "url": "https://www.radiodos.com.ar/218662-trofeo-de-campeones-conoce-al-arbitro-del-partido",
-      "title": "Trofeo de Campeones: Conocé al árbitro del partido",
-      "volanta": "19 de diciembre a las 19.30 horas",
-      "date": "2026-12-15T22:17:05+00:00"
     }
   ]
 }
