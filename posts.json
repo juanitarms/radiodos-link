@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T14:55:00+00:00",
+  "updated": "2026-12-18T15:08:33+00:00",
   "posts": [
+    {
+      "id": "afd3667d",
+      "image": "img/afd3667d.png",
+      "image_sha": "2aa12d5c2665ecb948102646f356243ebafd92a3",
+      "url": "https://www.radiodos.com.ar/218823-barranqueras-el-parana-supero-los-720-metros-y-sigue-sobre-evacuacion",
+      "title": "Barranqueras: El Paraná superó los 7,20 metros y sigue sobre evacuación",
+      "volanta": "CHACO",
+      "date": "2026-12-18T15:08:33+00:00"
+    },
     {
       "id": "e968f16e",
       "image": "img/e968f16e.png",
@@ -531,15 +540,6 @@
       "title": "El Niño seguirá activo durante el verano y la crecida de los ríos mantendrá en alerta a la región",
       "volanta": "INUNDACIONES",
       "date": "2026-12-16T11:07:39+00:00"
-    },
-    {
-      "id": "fdd6b714",
-      "image": "img/fdd6b714.png",
-      "image_sha": "c01e8c232623a59e6a2ab5981d300d72090f940b",
-      "url": "https://www.radiodos.com.ar/218667-la-final-entre-mandiyu-y-boca-unidos-se-jugara-en-el-leoncio-benitez",
-      "title": "La final entre Mandiyú y Boca Unidos se jugará en el Leoncio Benítez",
-      "volanta": "este sábado",
-      "date": "2026-12-15T23:07:44+00:00"
     }
   ]
 }
