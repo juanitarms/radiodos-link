@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T13:19:42+00:00",
+  "updated": "2026-12-19T19:09:14+00:00",
   "posts": [
+    {
+      "id": "bc94bebc",
+      "image": "img/bc94bebc.png",
+      "image_sha": "6e33bc89f2e769469a5b9dce43e26d2e7808c8a8",
+      "url": "https://www.radiodos.com.ar/218852-balearon-a-un-hombre-en-un-barrio-de-corrientes-le-habrian-intentado-robar-la-moto",
+      "title": "Balearon a un hombre en un barrio de Corrientes: le habrían intentado robar la moto",
+      "volanta": "ESTA MAÑANA",
+      "date": "2026-12-19T19:09:14+00:00"
+    },
     {
       "id": "92b2697a",
       "image": "img/92b2697a.png",
@@ -531,15 +540,6 @@
       "title": "Duki presenta en Corrientes \"Otra noche en Argentina\": 23 provincias, 23 shows, una sola gira",
       "volanta": "Y en Chaco",
       "date": "2026-12-16T18:00:02+00:00"
-    },
-    {
-      "id": "71ffcdd1",
-      "image": "img/71ffcdd1.png",
-      "image_sha": "77e754be2cfceccdf97d108175af219bdd2a18a4",
-      "url": "https://www.radiodos.com.ar/218708-independiente-suena-con-repatriar-a-nicolas-tagliafico-el-factor-clave-en-la-negociacion",
-      "title": "Independiente sueña con repatriar a Nicolás Tagliafico: el factor clave en la negociación",
-      "volanta": "¿VUELVE?",
-      "date": "2026-12-16T16:27:34+00:00"
     }
   ]
 }
