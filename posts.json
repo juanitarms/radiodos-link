@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T19:09:14+00:00",
+  "updated": "2026-12-19T19:10:35+00:00",
   "posts": [
+    {
+      "id": "221dce36",
+      "image": "img/221dce36.png",
+      "image_sha": "9184cdd28d50d78ab05c6dda9b1dd30dd67e9521",
+      "url": "https://www.radiodos.com.ar/218848-el-agua-del-rio-parana-comenzo-a-ingresar-en-algunos-sectores-de-la-costanera-de-corrientes",
+      "title": "El agua del río Paraná comenzó a ingresar en algunos sectores de la Costanera de Corrientes",
+      "volanta": "SIN TREGUA",
+      "date": "2026-12-19T19:10:35+00:00"
+    },
     {
       "id": "bc94bebc",
       "image": "img/bc94bebc.png",
@@ -531,15 +540,6 @@
       "title": "Un rescate entre camalotes: Prefectura salvó crías de carpincho",
       "volanta": "En Misiones",
       "date": "2026-12-16T18:00:36+00:00"
-    },
-    {
-      "id": "d51340a9",
-      "image": "img/d51340a9.png",
-      "image_sha": "084ca6b01a1d1a8882311d909ffca3caf1aeed75",
-      "url": "https://www.radiodos.com.ar/218712-duki-presenta-en-corrientes-otra-noche-en-argentina-23-provincias-23-shows-una-sola-gira",
-      "title": "Duki presenta en Corrientes \"Otra noche en Argentina\": 23 provincias, 23 shows, una sola gira",
-      "volanta": "Y en Chaco",
-      "date": "2026-12-16T18:00:02+00:00"
     }
   ]
 }
