@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-18T21:13:03+00:00",
+  "updated": "2026-12-19T13:19:42+00:00",
   "posts": [
+    {
+      "id": "92b2697a",
+      "image": "img/92b2697a.png",
+      "image_sha": "6d3315f250026da191f4f6ebb4ce2a43cc8eb74e",
+      "url": "https://www.radiodos.com.ar/218844-lnb-regatas-corrientes-le-gano-a-independiente-en-el-suplementario",
+      "title": "LNB: Regatas Corrientes le ganó a Independiente en el suplementario",
+      "volanta": "SUFRIDO",
+      "date": "2026-12-19T13:19:42+00:00"
+    },
     {
       "id": "44350223",
       "image": "img/44350223.png",
@@ -531,15 +540,6 @@
       "title": "Independiente sueña con repatriar a Nicolás Tagliafico: el factor clave en la negociación",
       "volanta": "¿VUELVE?",
       "date": "2026-12-16T16:27:34+00:00"
-    },
-    {
-      "id": "3efa34f4",
-      "image": "img/3efa34f4.png",
-      "image_sha": "d0d6bf40ddaae26e63460b29803706e86758da3f",
-      "url": "https://www.radiodos.com.ar/218709-defensa-civil-rescato-un-zorrito-que-deambulaba-por-el-centro-de-paso-de-los-libres",
-      "title": "Defensa Civil rescató un zorrito que deambulaba por el centro de Paso de los Libres",
-      "volanta": "RÁPIDA ACCIÓN",
-      "date": "2026-12-16T16:26:46+00:00"
     }
   ]
 }
