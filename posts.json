@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T18:26:29+00:00",
+  "updated": "2026-12-20T18:27:01+00:00",
   "posts": [
+    {
+      "id": "a7cc1386",
+      "image": "img/a7cc1386.png",
+      "image_sha": "09457dde5f67ecd69e36c0801e3340b0c5c0dd88",
+      "url": "https://www.radiodos.com.ar/218874-gustavo-valdes-el-radicalismo-tiene-que-volver-a-ofrecer-a-la-sociedad-una-alternativa-real-de-poder",
+      "title": "Gustavo Valdés: \"El radicalismo tiene que volver a ofrecer a la sociedad una alternativa real de poder\"",
+      "volanta": "LO BUENO, LO MALO Y LO FEO",
+      "date": "2026-12-20T18:27:01+00:00"
+    },
     {
       "id": "b703203d",
       "image": "img/b703203d.png",
@@ -531,15 +540,6 @@
       "title": "JP Valdés verificó el avance de las obras de defensa en Paso de la Patria",
       "volanta": "TRABAJOS CONTRA EL FENOMENO DEL NIÑO",
       "date": "2026-12-16T20:58:28+00:00"
-    },
-    {
-      "id": "62a9af55",
-      "image": "img/62a9af55.png",
-      "image_sha": "aa9d4eb0f2287d6d5604b7ff8986ca9745aa5152",
-      "url": "https://www.radiodos.com.ar/218719-diputados-de-la-nacion-aprobaron-la-reforma-politica-y-no-habra-paso-en-2027",
-      "title": "Diputados de la Nación aprobaron la reforma política y no habrá PASO en 2027",
-      "volanta": "HACE INSTANTES",
-      "date": "2026-12-16T20:45:25+00:00"
     }
   ]
 }
