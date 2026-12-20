@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T21:10:16+00:00",
+  "updated": "2026-12-20T21:10:51+00:00",
   "posts": [
+    {
+      "id": "f4398037",
+      "image": "img/f4398037.png",
+      "image_sha": "90d8f9e9cc21a7c0c58ab5b0e9f1453fdbc3f8a5",
+      "url": "https://www.radiodos.com.ar/218873-crece-el-rio-parana-y-preocupan-los-niveles-en-itati-paso-de-la-patria-y-corrientes",
+      "title": "Crece el río Paraná y preocupan los niveles en Itatí, Paso de la Patria y Corrientes",
+      "volanta": "CRECIDA HISTÓRICA",
+      "date": "2026-12-20T21:10:51+00:00"
+    },
     {
       "id": "18b71cf0",
       "image": "img/18b71cf0.png",
@@ -531,15 +540,6 @@
       "title": "Alertan que el salario mínimo vital y móvil tendría que estar arriba de los $3 millones",
       "volanta": "crisis",
       "date": "2026-12-16T21:04:07+00:00"
-    },
-    {
-      "id": "79698d2f",
-      "image": "img/79698d2f.png",
-      "image_sha": "8a3e50b5981793f11fb4d1003a28ac890bcda129",
-      "url": "https://www.radiodos.com.ar/218721-itati-vuelve-a-tener-evacuados-por-la-creciente-del-rio-parana-en-corrientes",
-      "title": "Itatí vuelve a tener evacuados por la creciente del río Paraná en Corrientes",
-      "volanta": "AHORA",
-      "date": "2026-12-16T21:03:29+00:00"
     }
   ]
 }
