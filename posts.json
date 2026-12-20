@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T18:27:01+00:00",
+  "updated": "2026-12-20T21:10:16+00:00",
   "posts": [
+    {
+      "id": "18b71cf0",
+      "image": "img/18b71cf0.png",
+      "image_sha": "ffba3062e83dcd249e3bf3e83f7a417a59c270f4",
+      "url": "https://www.radiodos.com.ar/218871-dos-detenidos-con-73-dosis-de-cocaina-en-el-barrio-loma-linda",
+      "title": "Dos detenidos con 73 dosis de cocaína en el barrio Loma Linda",
+      "volanta": "ALLANAMIENTO",
+      "date": "2026-12-20T21:10:16+00:00"
+    },
     {
       "id": "a7cc1386",
       "image": "img/a7cc1386.png",
@@ -531,15 +540,6 @@
       "title": "Itatí vuelve a tener evacuados por la creciente del río Paraná en Corrientes",
       "volanta": "AHORA",
       "date": "2026-12-16T21:03:29+00:00"
-    },
-    {
-      "id": "ac2c77bd",
-      "image": "img/ac2c77bd.png",
-      "image_sha": "a147df61ce47901bbea6a558bc86732a89e91799",
-      "url": "https://www.radiodos.com.ar/218722-jp-valdes-verifico-el-avance-de-las-obras-de-defensa-en-paso-de-la-patria",
-      "title": "JP Valdés verificó el avance de las obras de defensa en Paso de la Patria",
-      "volanta": "TRABAJOS CONTRA EL FENOMENO DEL NIÑO",
-      "date": "2026-12-16T20:58:28+00:00"
     }
   ]
 }
