@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-19T19:10:35+00:00",
+  "updated": "2026-12-20T16:42:20+00:00",
   "posts": [
+    {
+      "id": "c23b302e",
+      "image": "img/c23b302e.png",
+      "image_sha": "f70a8d9ee3dd76a0f9541c5aa4c930cb2651c907",
+      "url": "https://www.radiodos.com.ar/218872-el-papa-leon-xiv-pidio-avanzar-hacia-una-paz-definitiva-entre-rusia-y-ucrania",
+      "title": "El papa León XIV pidió avanzar hacia una paz definitiva entre Rusia y Ucrania",
+      "volanta": "VATICANO",
+      "date": "2026-12-20T16:42:20+00:00"
+    },
     {
       "id": "221dce36",
       "image": "img/221dce36.png",
@@ -531,15 +540,6 @@
       "title": "Mirtha Legrand fue condecorada por España y sorprendió al anunciar su retiro: \"Me despido\"",
       "volanta": "En la Embajada Española",
       "date": "2026-12-16T18:01:13+00:00"
-    },
-    {
-      "id": "e57e5e8f",
-      "image": "img/e57e5e8f.png",
-      "image_sha": "e59fbd6fea108cf56a5839027d7623068c16eb63",
-      "url": "https://www.radiodos.com.ar/218711-un-rescate-entre-camalotes-prefectura-salvo-crias-de-carpincho",
-      "title": "Un rescate entre camalotes: Prefectura salvó crías de carpincho",
-      "volanta": "En Misiones",
-      "date": "2026-12-16T18:00:36+00:00"
     }
   ]
 }
