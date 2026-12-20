@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T16:42:20+00:00",
+  "updated": "2026-12-20T18:26:29+00:00",
   "posts": [
+    {
+      "id": "b703203d",
+      "image": "img/b703203d.png",
+      "image_sha": "f5cc9551d0c779358a797f01a57c600d0dc0fffb",
+      "url": "https://www.radiodos.com.ar/218875-premios-curuzu-de-los-milagros-la-fiesta-del-deporte-definio-a-sus-nominados",
+      "title": "Premios Curuzú de los Milagros: la Fiesta del Deporte definió a sus nominados",
+      "volanta": "22 de diciembre",
+      "date": "2026-12-20T18:26:29+00:00"
+    },
     {
       "id": "c23b302e",
       "image": "img/c23b302e.png",
@@ -531,15 +540,6 @@
       "title": "Diputados de la Nación aprobaron la reforma política y no habrá PASO en 2027",
       "volanta": "HACE INSTANTES",
       "date": "2026-12-16T20:45:25+00:00"
-    },
-    {
-      "id": "8cafe7b6",
-      "image": "img/8cafe7b6.png",
-      "image_sha": "16feca9db264eee71aa2c9e2c3fd34f0a592d87e",
-      "url": "https://www.radiodos.com.ar/218714-mirtha-legrand-fue-condecorada-por-espana-y-sorprendio-al-anunciar-su-retiro-me-despido",
-      "title": "Mirtha Legrand fue condecorada por España y sorprendió al anunciar su retiro: \"Me despido\"",
-      "volanta": "En la Embajada Española",
-      "date": "2026-12-16T18:01:13+00:00"
     }
   ]
 }
