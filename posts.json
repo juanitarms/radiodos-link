@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T12:20:37+00:00",
+  "updated": "2026-12-21T12:45:52+00:00",
   "posts": [
+    {
+      "id": "1bb11166",
+      "image": "img/1bb11166.png",
+      "image_sha": "265d613b1e559d1aa38884638c9271d2795d2d4a",
+      "url": "https://www.radiodos.com.ar/218893-efectivos-reanimaron-a-un-bebe-de-un-ano-en-una-comisaria",
+      "title": "Efectivos reanimaron a un bebé de un año en una comisaría",
+      "volanta": "COMISARÍA DECIMOTERCERA",
+      "date": "2026-12-21T12:45:52+00:00"
+    },
     {
       "id": "16238b99",
       "image": "img/16238b99.png",
@@ -531,15 +540,6 @@
       "title": "Convocatoria abierta para formar parte del Ballet de la 36º Fiesta del Chamamé",
       "volanta": "corrientes",
       "date": "2026-12-16T22:49:49+00:00"
-    },
-    {
-      "id": "61340645",
-      "image": "img/61340645.png",
-      "image_sha": "57a81afda543b64debcdf920ac74bfae81fc076a",
-      "url": "https://www.radiodos.com.ar/218725-riquelme-tras-un-2026-tricampeon-voy-a-estar-en-boca-hasta-que-el-hincha-quiera",
-      "title": "Riquelme, tras un 2026 tricampeón: \"Voy a estar en Boca hasta que el hincha quiera\"",
-      "volanta": "Cerrando el año",
-      "date": "2026-12-16T22:48:22+00:00"
     }
   ]
 }
