@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T12:45:52+00:00",
+  "updated": "2026-12-21T13:15:22+00:00",
   "posts": [
+    {
+      "id": "e4eb3355",
+      "image": "img/e4eb3355.png",
+      "image_sha": "913e32fa3f65ddcdb34043b89b8c7b6b9d3c2ce9",
+      "url": "https://www.radiodos.com.ar/218899-alerta-amarilla-en-gran-parte-del-territorio-provincial-para-hoy-y-manana",
+      "title": "Alerta amarilla en gran parte del territorio provincial para hoy y mañana",
+      "volanta": "PRONÓSTICO",
+      "date": "2026-12-21T13:15:22+00:00"
+    },
     {
       "id": "1bb11166",
       "image": "img/1bb11166.png",
@@ -531,15 +540,6 @@
       "title": "Secuestraron cocaína, dinero en efectivo y detuvieron a un hombre",
       "volanta": "corrientes",
       "date": "2026-12-16T22:50:32+00:00"
-    },
-    {
-      "id": "63de6e45",
-      "image": "img/63de6e45.png",
-      "image_sha": "56cf1bb4b50502973c32d0254dbf67aa79b13d3f",
-      "url": "https://www.radiodos.com.ar/218727-convocatoria-abierta-para-formar-parte-del-ballet-de-la-36-fiesta-del-chamame",
-      "title": "Convocatoria abierta para formar parte del Ballet de la 36º Fiesta del Chamamé",
-      "volanta": "corrientes",
-      "date": "2026-12-16T22:49:49+00:00"
     }
   ]
 }
