@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T19:05:51+00:00",
+  "updated": "2026-12-21T19:39:25+00:00",
   "posts": [
+    {
+      "id": "b0b6b825",
+      "image": "img/b0b6b825.png",
+      "image_sha": "b31409d8d3917c14486576c767d522b8f496e4c8",
+      "url": "https://www.radiodos.com.ar/218932-el-municipio-de-corrientes-asiste-a-mas-de-1000-vecinos-afectados-por-la-creciente-del-parana",
+      "title": "El Municipio de Corrientes asiste a más de 1.000 vecinos afectados por la creciente del Paraná",
+      "volanta": "EMERGENCIA",
+      "date": "2026-12-21T19:39:25+00:00"
+    },
     {
       "id": "58672380",
       "image": "img/58672380.png",
@@ -531,15 +540,6 @@
       "title": "La Municipalidad de Corrientes paga el aguinaldo antes de la Navidad",
       "volanta": "DE INTERES",
       "date": "2026-12-17T20:19:44+00:00"
-    },
-    {
-      "id": "40241bdc",
-      "image": "img/40241bdc.png",
-      "image_sha": "57d19ebf284ba2681f9af90310bd24376c70a6fd",
-      "url": "https://www.radiodos.com.ar/218772-circuito-verano-y-carnaval-reune-la-oferta-comercial-y-turistica-de-paso-de-los-libres",
-      "title": "\"Circuito Verano y Carnaval\" reúne la oferta comercial y turística de Paso de los Libres",
-      "volanta": "TEMPORADA 2027",
-      "date": "2026-12-17T17:22:39+00:00"
     }
   ]
 }
