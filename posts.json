@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T14:23:35+00:00",
+  "updated": "2026-12-21T14:49:26+00:00",
   "posts": [
+    {
+      "id": "59474654",
+      "image": "img/59474654.png",
+      "image_sha": "8db064698e425bb2aaa91099a44e8ec75c85999b",
+      "url": "https://www.radiodos.com.ar/218920-el-doctor-horacio-ortega-juro-como-ministro-del-superior-tribunal-de-justicia-de-corrientes",
+      "title": "El doctor Horacio Ortega juró como ministro del Superior Tribunal de Justicia de Corrientes",
+      "volanta": "ACTO INSTITUCIONAL",
+      "date": "2026-12-21T14:49:26+00:00"
+    },
     {
       "id": "c5054f82",
       "image": "img/c5054f82.png",
@@ -531,15 +540,6 @@
       "title": "Demoraron a un hombre que hurtó pantalones de un negocio con el \"cuento del tío\"",
       "volanta": "Fue filmado",
       "date": "2026-12-17T10:33:36+00:00"
-    },
-    {
-      "id": "a514f8dd",
-      "image": "img/a514f8dd.png",
-      "image_sha": "95ae00c1447b477d646e880fe4a0661e65004982",
-      "url": "https://www.radiodos.com.ar/218734-choque-entre-un-auto-y-una-moto-dos-personas-fueron-trasladadas-al-hospital",
-      "title": "Choque entre un auto y una moto: dos personas fueron trasladadas al hospital",
-      "volanta": "Corrientes",
-      "date": "2026-12-16T22:55:26+00:00"
     }
   ]
 }
