@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T22:48:50+00:00",
+  "updated": "2026-12-21T23:14:48+00:00",
   "posts": [
+    {
+      "id": "d9eea643",
+      "image": "img/d9eea643.png",
+      "image_sha": "9ede5f4eb27fd697274f8b6e8636ed7cbabed256",
+      "url": "https://www.radiodos.com.ar/218945-corrientes-murio-un-joven-que-habia-sido-atacado-a-golpes-tras-una-fiesta",
+      "title": "Corrientes: murió un joven que había sido atacado a golpes tras una fiesta",
+      "volanta": "LOCAL",
+      "date": "2026-12-21T23:14:48+00:00"
+    },
     {
       "id": "f5c535e2",
       "image": "img/f5c535e2.png",
@@ -531,15 +540,6 @@
       "title": "El Mercado Navideño se realizará este fin de semana en la Costanera",
       "volanta": "AGENDA DE ACTIVIDADES PARA LAS FIESTAS",
       "date": "2026-12-18T11:51:54+00:00"
-    },
-    {
-      "id": "bf87a0c3",
-      "image": "img/bf87a0c3.png",
-      "image_sha": "542e052ffba671160387bcb5d0c1e5a067026d71",
-      "url": "https://www.radiodos.com.ar/218791-el-rio-parana-alcanzo-los-749-metros-en-corrientes-y-es-la-marca-maxima-del-ano",
-      "title": "El río Paraná alcanzó los 7,49 metros en Corrientes y es la marca máxima del año",
-      "volanta": "FENOMENO DEL NIÑO",
-      "date": "2026-12-18T11:34:19+00:00"
     }
   ]
 }
