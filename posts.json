@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T16:39:31+00:00",
+  "updated": "2026-12-21T16:40:12+00:00",
   "posts": [
+    {
+      "id": "c302bddd",
+      "image": "img/c302bddd.png",
+      "image_sha": "1952b1b381eb8e268b500b0663fc5df84002af12",
+      "url": "https://www.radiodos.com.ar/218924-en-dos-operativos-secuestran-160-animales-bovinos-carne-vacuna-y-detienen-a-dos-hombres",
+      "title": "En dos operativos secuestran 160 animales bovinos, carne vacuna y detienen a dos hombres",
+      "volanta": "GOYA- ESQUINA",
+      "date": "2026-12-21T16:40:12+00:00"
+    },
     {
       "id": "04842f6d",
       "image": "img/04842f6d.png",
@@ -531,15 +540,6 @@
       "title": "Muerte de Bartlett: mañana se conocerá el veredicto en el juicio a los dos policías acusados",
       "volanta": "GOYA",
       "date": "2026-12-17T12:37:32+00:00"
-    },
-    {
-      "id": "eac00360",
-      "image": "img/eac00360.png",
-      "image_sha": "46f41c15e043b5e10b332a6e29a2d23e6a2e0a52",
-      "url": "https://www.radiodos.com.ar/218740-un-poste-de-servicios-telefonicos-cayo-sobre-un-camion-cisterna-en-el-interior-de-corrientes",
-      "title": "Un poste de servicios telefónicos cayó sobre un camión cisterna en el interior de Corrientes",
-      "volanta": "PUDO SER PEOR",
-      "date": "2026-12-17T12:01:43+00:00"
     }
   ]
 }
