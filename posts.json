@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T22:45:00+00:00",
+  "updated": "2026-12-21T22:45:57+00:00",
   "posts": [
+    {
+      "id": "de015e2f",
+      "image": "img/de015e2f.png",
+      "image_sha": "1070d9adc60a3514cd4421354f305177f5a3147c",
+      "url": "https://www.radiodos.com.ar/218941-desde-la-abcc-dirigir-en-la-liga-argentina-o-la-liga-nacional-seria-un-sueno-y-trabajo-para-eso",
+      "title": "Desde la ABCC: \"Dirigir en la Liga Argentina o la Liga Nacional sería un sueño y trabajo para eso\"",
+      "volanta": "Sería una volcada fenomenal",
+      "date": "2026-12-21T22:45:57+00:00"
+    },
     {
       "id": "de4f82e1",
       "image": "img/de4f82e1.png",
@@ -531,15 +540,6 @@
       "title": "Intentó faenar cuatro vacas de un vecino en el matadero y quedó aprehendido",
       "volanta": "goya",
       "date": "2026-12-17T23:06:36+00:00"
-    },
-    {
-      "id": "be199ac3",
-      "image": "img/be199ac3.png",
-      "image_sha": "9fbe504b3120f6b55d6a2903bc748d68277fac7e",
-      "url": "https://www.radiodos.com.ar/218785-el-arzobispo-de-cordoba-apunto-contra-chiqui-tapia-por-la-ludopatia",
-      "title": "El arzobispo de Córdoba apuntó contra Chiqui Tapia por la ludopatía",
-      "volanta": "duras palabras",
-      "date": "2026-12-17T23:05:52+00:00"
     }
   ]
 }
