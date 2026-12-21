@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T22:46:54+00:00",
+  "updated": "2026-12-21T22:47:27+00:00",
   "posts": [
+    {
+      "id": "6275e0d7",
+      "image": "img/6275e0d7.png",
+      "image_sha": "95837c2ef0f3bc9ca348bdbe1a8c4eaaaaeb2b32",
+      "url": "https://www.radiodos.com.ar/218944-coninagro-revelo-el-retroceso-de-la-yerba-mate-frente-a-los-insumos",
+      "title": "Coninagro reveló el retroceso de la yerba mate frente a los insumos",
+      "volanta": "Golpe a la economía regional",
+      "date": "2026-12-21T22:47:27+00:00"
+    },
     {
       "id": "db4a9043",
       "image": "img/db4a9043.png",
@@ -531,15 +540,6 @@
       "title": "Juicio Loan Peña: \"Mirá a la cámara y decí que tenés miedo\"",
       "volanta": "Audiencia 52",
       "date": "2026-12-18T11:19:38+00:00"
-    },
-    {
-      "id": "d1b6ce4f",
-      "image": "img/d1b6ce4f.png",
-      "image_sha": "fb49900b7044af48f35ae55d6b6b2db43288fdf5",
-      "url": "https://www.radiodos.com.ar/218787-policias-y-contrabandistas-a-los-tiros-en-una-ruta-de-corrientes",
-      "title": "Policias y contrabandistas a los tiros en una ruta de Corrientes",
-      "volanta": "OPERATIVO",
-      "date": "2026-12-18T10:33:59+00:00"
     }
   ]
 }
