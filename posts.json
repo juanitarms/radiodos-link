@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T22:38:05+00:00",
+  "updated": "2026-12-21T22:45:00+00:00",
   "posts": [
+    {
+      "id": "de4f82e1",
+      "image": "img/de4f82e1.png",
+      "image_sha": "725c9033784f3abc56ffd674e0ecb1af27d1ecc5",
+      "url": "https://www.radiodos.com.ar/218943-el-gobierno-dicto-la-conciliacion-obligatoria-y-habra-vuelos-durante-las-fiestas",
+      "title": "El Gobierno dictó la conciliación obligatoria y habrá vuelos durante las fiestas",
+      "volanta": "Aerolíneas Argentinas",
+      "date": "2026-12-21T22:45:00+00:00"
+    },
     {
       "id": "fa3506d5",
       "image": "img/fa3506d5.png",
@@ -531,15 +540,6 @@
       "title": "El arzobispo de Córdoba apuntó contra Chiqui Tapia por la ludopatía",
       "volanta": "duras palabras",
       "date": "2026-12-17T23:05:52+00:00"
-    },
-    {
-      "id": "fd379f99",
-      "image": "img/fd379f99.png",
-      "image_sha": "0587522b087585543ac6d4103eb50bdd14dbbc99",
-      "url": "https://www.radiodos.com.ar/218783-rigen-alertas-amarilla-y-naranja-por-tormentas-fuertes-para-este-viernes",
-      "title": "Rigen alertas amarilla y naranja por tormentas fuertes para este viernes",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-17T23:04:42+00:00"
     }
   ]
 }
