@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T19:39:25+00:00",
+  "updated": "2026-12-21T20:38:55+00:00",
   "posts": [
+    {
+      "id": "43d53a4f",
+      "image": "img/43d53a4f.png",
+      "image_sha": "b78f877bef55e68c93033bfa7b3f6a4a0c191d98",
+      "url": "https://www.radiodos.com.ar/218935-inundaciones-en-corrientes-el-80-de-la-poblacion-de-paso-de-la-patria-esta-afectado-por-el-desborde-del-rio-parana",
+      "title": "Inundaciones en Corrientes: el 80% de la población de Paso de la Patria está afectado por el desborde del río Paraná",
+      "volanta": "EFECTO DEL NIÑO",
+      "date": "2026-12-21T20:38:55+00:00"
+    },
     {
       "id": "b0b6b825",
       "image": "img/b0b6b825.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: escapó de la Policía con las esposas puestas",
       "volanta": "SIGUE PRÓFUGO",
       "date": "2026-12-17T21:03:29+00:00"
-    },
-    {
-      "id": "d5a92c8b",
-      "image": "img/d5a92c8b.png",
-      "image_sha": "107fb522f389d1a6e66e793cc23dc7dbe4ca1939",
-      "url": "https://www.radiodos.com.ar/218775-la-municipalidad-de-corrientes-paga-el-aguinaldo-antes-de-la-navidad",
-      "title": "La Municipalidad de Corrientes paga el aguinaldo antes de la Navidad",
-      "volanta": "DE INTERES",
-      "date": "2026-12-17T20:19:44+00:00"
     }
   ]
 }
