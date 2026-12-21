@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T14:49:26+00:00",
+  "updated": "2026-12-21T15:18:30+00:00",
   "posts": [
+    {
+      "id": "d4f9204e",
+      "image": "img/d4f9204e.png",
+      "image_sha": "dddf8b2be2ef0e34495fcabf5d23e8a10841bd42",
+      "url": "https://www.radiodos.com.ar/218922-discapacidad-el-gobierno-subio-un-150-los-valores-de-las-prestaciones-del-nomenclador-nacional",
+      "title": "Discapacidad: el Gobierno subió un 1,50% los valores de las prestaciones del nomenclador nacional",
+      "volanta": "NOVEDAD",
+      "date": "2026-12-21T15:18:30+00:00"
+    },
     {
       "id": "59474654",
       "image": "img/59474654.png",
@@ -531,15 +540,6 @@
       "title": "El puerto de Corrientes volvió a superar el nivel de evacuación y continúa en ascenso",
       "volanta": "Está en 7,20 metros",
       "date": "2026-12-17T11:07:39+00:00"
-    },
-    {
-      "id": "2ce17d65",
-      "image": "img/2ce17d65.png",
-      "image_sha": "494a60c2be4782a89616809076c7f951243442ad",
-      "url": "https://www.radiodos.com.ar/218735-demoraron-a-un-hombre-que-hurto-pantalones-de-un-negocio-con-el-cuento-del-tio",
-      "title": "Demoraron a un hombre que hurtó pantalones de un negocio con el \"cuento del tío\"",
-      "volanta": "Fue filmado",
-      "date": "2026-12-17T10:33:36+00:00"
     }
   ]
 }
