@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T13:33:31+00:00",
+  "updated": "2026-12-21T14:23:35+00:00",
   "posts": [
+    {
+      "id": "c5054f82",
+      "image": "img/c5054f82.png",
+      "image_sha": "8c150e8b5b0879013d0c4df724c1bc375e98b984",
+      "url": "https://www.radiodos.com.ar/218913-se-incendio-un-auto-en-la-ruta-n-14-la-familia-logro-bajarse-a-tiempo",
+      "title": "Se incendió un auto en la Ruta N°14: la familia logró bajarse a tiempo",
+      "volanta": "ACCIDENTE",
+      "date": "2026-12-21T14:23:35+00:00"
+    },
     {
       "id": "9525d0d7",
       "image": "img/9525d0d7.png",
@@ -531,15 +540,6 @@
       "title": "Choque entre un auto y una moto: dos personas fueron trasladadas al hospital",
       "volanta": "Corrientes",
       "date": "2026-12-16T22:55:26+00:00"
-    },
-    {
-      "id": "0373c0da",
-      "image": "img/0373c0da.png",
-      "image_sha": "120170ec8fc4e8046a4497155ddf9da0bf7b7dad",
-      "url": "https://www.radiodos.com.ar/218730-caso-denisse-los-jovenes-imputados-seguiran-detenidos",
-      "title": "Caso Denisse: los jóvenes imputados seguirán detenidos",
-      "volanta": "chaco",
-      "date": "2026-12-16T22:54:54+00:00"
     }
   ]
 }
