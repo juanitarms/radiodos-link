@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T21:21:57+00:00",
+  "updated": "2026-12-21T21:25:30+00:00",
   "posts": [
+    {
+      "id": "403e0989",
+      "image": "img/403e0989.png",
+      "image_sha": "1c76fad9cd95fd5ed3207cb87e46724008866142",
+      "url": "https://www.radiodos.com.ar/218938-stefano-di-carlo-la-idea-de-ponzio-fue-mia-apuntamos-a-construir-un-proceso-largo",
+      "title": "Stefano Di Carlo: \"La idea de Ponzio fue mía, apuntamos a construir un proceso largo\"",
+      "volanta": "Tras obtener el Trofeo de Campeones",
+      "date": "2026-12-21T21:25:30+00:00"
+    },
     {
       "id": "f7057ce4",
       "image": "img/f7057ce4.png",
@@ -531,15 +540,6 @@
       "title": "Un motociclista fue hospitalizado tras chocar contra un auto sobre Ruta 12",
       "volanta": "CORRIENTES",
       "date": "2026-12-17T23:04:06+00:00"
-    },
-    {
-      "id": "be168dff",
-      "image": "img/be168dff.png",
-      "image_sha": "1835087475e97d8c2700b46d05fd06d5e78d0cc5",
-      "url": "https://www.radiodos.com.ar/218781-trasladaron-a-chaco-al-hombre-detenido-en-corrientes-por-presunto-abuso-sexual-contra-su-hijastra",
-      "title": "Trasladaron a Chaco al hombre detenido en Corrientes por presunto abuso sexual contra su hijastra",
-      "volanta": "investigación",
-      "date": "2026-12-17T21:59:16+00:00"
     }
   ]
 }
