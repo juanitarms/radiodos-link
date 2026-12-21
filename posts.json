@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T16:40:43+00:00",
+  "updated": "2026-12-21T18:09:40+00:00",
   "posts": [
+    {
+      "id": "41806b71",
+      "image": "img/41806b71.png",
+      "image_sha": "6cb98025cc4055971e4a5e960f68ea049af28feb",
+      "url": "https://www.radiodos.com.ar/218930-reconocimiento-historico-manu-ginobili-ingresara-al-salon-de-la-fama-de-la-fiba-en-2027",
+      "title": "Reconocimiento histórico: Manu Ginóbili ingresará al Salón de la Fama de la FIBA en 2027",
+      "volanta": "MERECIDO",
+      "date": "2026-12-21T18:09:40+00:00"
+    },
     {
       "id": "859c90fa",
       "image": "img/859c90fa.png",
@@ -531,15 +540,6 @@
       "title": "Ni Nacho Viale confía en la palabra de Mirtha Legrand cuando anticipa su retiro: \"No le creas\"",
       "volanta": "¿SERÁ CIERTO?",
       "date": "2026-12-17T16:26:50+00:00"
-    },
-    {
-      "id": "7bef218c",
-      "image": "img/7bef218c.png",
-      "image_sha": "77eb42f1926582e3879dd8098b64ffa54540523d",
-      "url": "https://www.radiodos.com.ar/218769-corrientes-fortalece-la-inclusion-digital-con-nuevas-experiencias-tecnologicas",
-      "title": "Corrientes fortalece la inclusión digital con nuevas experiencias tecnológicas",
-      "volanta": "\"Más Cerca de la Tecnología”",
-      "date": "2026-12-17T16:26:04+00:00"
     }
   ]
 }
