@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T15:18:30+00:00",
+  "updated": "2026-12-21T16:39:31+00:00",
   "posts": [
+    {
+      "id": "04842f6d",
+      "image": "img/04842f6d.png",
+      "image_sha": "ef3835345ee64ddd69f3041b94539ee9156c43ed",
+      "url": "https://www.radiodos.com.ar/218926-nuevo-ciclo-y-vuelta-a-casa-newells-confirmo-a-eduardo-berizzo-como-entrenador",
+      "title": "Nuevo ciclo y vuelta a casa: Newell's confirmó a Eduardo Berizzo como entrenador",
+      "volanta": "BIENVENIDO",
+      "date": "2026-12-21T16:39:31+00:00"
+    },
     {
       "id": "d4f9204e",
       "image": "img/d4f9204e.png",
@@ -531,15 +540,6 @@
       "title": "Un poste de servicios telefónicos cayó sobre un camión cisterna en el interior de Corrientes",
       "volanta": "PUDO SER PEOR",
       "date": "2026-12-17T12:01:43+00:00"
-    },
-    {
-      "id": "e00ea956",
-      "image": "img/e00ea956.png",
-      "image_sha": "e8a875c72f61877ffa646215f234dd899128304e",
-      "url": "https://www.radiodos.com.ar/218737-el-puerto-de-corrientes-volvio-a-superar-el-nivel-de-evacuacion-y-continua-en-ascenso",
-      "title": "El puerto de Corrientes volvió a superar el nivel de evacuación y continúa en ascenso",
-      "volanta": "Está en 7,20 metros",
-      "date": "2026-12-17T11:07:39+00:00"
     }
   ]
 }
