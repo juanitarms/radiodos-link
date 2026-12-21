@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T20:38:55+00:00",
+  "updated": "2026-12-21T20:39:31+00:00",
   "posts": [
+    {
+      "id": "42c25816",
+      "image": "img/42c25816.png",
+      "image_sha": "31aa2a4ae27b8f7f6fa711c93ea5a313caf53ada",
+      "url": "https://www.radiodos.com.ar/218934-la-actividad-economica-permanece-estancada-y-cayo-18-interanual-en-octubre",
+      "title": "La actividad económica permanece estancada y cayó 1,8% interanual en octubre",
+      "volanta": "no remonta",
+      "date": "2026-12-21T20:39:31+00:00"
+    },
     {
       "id": "43d53a4f",
       "image": "img/43d53a4f.png",
@@ -531,15 +540,6 @@
       "title": "No hubo variación y la inflación mayorista fue del 0% en noviembre",
       "volanta": "datos oficiales",
       "date": "2026-12-17T21:04:28+00:00"
-    },
-    {
-      "id": "b626743f",
-      "image": "img/b626743f.png",
-      "image_sha": "60bafeebf4b104ac8f7572842d6a9a1a36bea707",
-      "url": "https://www.radiodos.com.ar/218776-corrientes-escapo-de-la-policia-con-las-esposas-puestas",
-      "title": "Corrientes: escapó de la Policía con las esposas puestas",
-      "volanta": "SIGUE PRÓFUGO",
-      "date": "2026-12-17T21:03:29+00:00"
     }
   ]
 }
