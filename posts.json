@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-21T21:20:23+00:00",
+  "updated": "2026-12-21T21:21:07+00:00",
   "posts": [
+    {
+      "id": "fe9d18a1",
+      "image": "img/fe9d18a1.png",
+      "image_sha": "8d38c4aab39b7b1b13f19a6f36c21d2c9e746d4f",
+      "url": "https://www.radiodos.com.ar/218933-jorge-sola-tras-la-medida-de-fuerza-si-profundizan-el-plan-economico-profundizaremos-la-lucha",
+      "title": "Jorge Sola tras la medida de fuerza: \"Si profundizan el plan económico, profundizaremos la lucha\"",
+      "volanta": "Realizado hoy",
+      "date": "2026-12-21T21:21:07+00:00"
+    },
     {
       "id": "dd98e89d",
       "image": "img/dd98e89d.png",
@@ -531,15 +540,6 @@
       "title": "Impuestos municipales 2027: el Concejo aprobó una actualización promedio del 29%",
       "volanta": "CORRIENTES",
       "date": "2026-12-17T21:58:30+00:00"
-    },
-    {
-      "id": "ec5d26f5",
-      "image": "img/ec5d26f5.png",
-      "image_sha": "639c23d4252c6bd57957dc88285cbd288b18280b",
-      "url": "https://www.radiodos.com.ar/218779-cristian-pavon-rechazo-a-racing-y-jugara-en-otro-equipo-del-futbol-argentino",
-      "title": "Cristian Pavón rechazó a Racing y jugará en otro equipo del fútbol argentino",
-      "volanta": "mercado de pases",
-      "date": "2026-12-17T21:07:30+00:00"
     }
   ]
 }
