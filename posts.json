@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-20T21:10:51+00:00",
+  "updated": "2026-12-21T10:41:10+00:00",
   "posts": [
+    {
+      "id": "37438bac",
+      "image": "img/37438bac.png",
+      "image_sha": "e102dd07b7fc651c8d086345c39ed471dc511129",
+      "url": "https://www.radiodos.com.ar/218883-dos-conductores-alcoholizados-uno-volco-y-el-otro-armando-amenazo-a-los-inspectores-con-un-cuchillo",
+      "title": "Dos conductores alcoholizados: uno volcó y el otro armando, amenazó a los inspectores con un cuchillo",
+      "volanta": "Fin de semana de excesos",
+      "date": "2026-12-21T10:41:10+00:00"
+    },
     {
       "id": "f4398037",
       "image": "img/f4398037.png",
@@ -531,15 +540,6 @@
       "title": "El Hospital Escuela de Corrientes fue distinguido entre los 10 hospitales líderes en donación de órganos en el país",
       "volanta": "ORGULLO CORRENTINO",
       "date": "2026-12-16T21:04:36+00:00"
-    },
-    {
-      "id": "beb1ac31",
-      "image": "img/beb1ac31.png",
-      "image_sha": "49f2ae0a0354234480d15661906a50fcee5af700",
-      "url": "https://www.radiodos.com.ar/218720-alertan-que-el-salario-minimo-vital-y-movil-tendria-que-estar-arriba-de-los-3-millones",
-      "title": "Alertan que el salario mínimo vital y móvil tendría que estar arriba de los $3 millones",
-      "volanta": "crisis",
-      "date": "2026-12-16T21:04:07+00:00"
     }
   ]
 }
