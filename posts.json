@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T16:29:27+00:00",
+  "updated": "2026-12-22T18:22:02+00:00",
   "posts": [
+    {
+      "id": "f6b87aaf",
+      "image": "img/f6b87aaf.png",
+      "image_sha": "b3a5d5e1dd4c53950b4dda57f352ee1d9a5367c5",
+      "url": "https://www.radiodos.com.ar/218996-celina-y-renato-novatti-padre-e-hija-juntos-en-el-basquet-visitaron-deporteados",
+      "title": "Celina y Renato Novatti, padre e hija juntos en el básquet visitaron Deporteados",
+      "volanta": "NOTA EN ESTUDIOS",
+      "date": "2026-12-22T18:22:02+00:00"
+    },
     {
       "id": "25e32b2e",
       "image": "img/25e32b2e.png",
@@ -531,15 +540,6 @@
       "title": "Juan Pablo Valdés confirmó que el puerto de Corrientes pasará a jurisdicción provincial",
       "volanta": "DESDE EL CORSÓDROMO",
       "date": "2026-12-18T18:11:54+00:00"
-    },
-    {
-      "id": "beb61f37",
-      "image": "img/beb61f37.png",
-      "image_sha": "590ca08f0d1ca704afe4cd3adf3d6a0c1882fdc8",
-      "url": "https://www.radiodos.com.ar/218827-caso-bartlett-condenaron-a-prision-perpetua-a-los-dos-policias-por-homicidio-agravado",
-      "title": "Caso Bartlett: Condenaron a prisión perpetua a los dos policías por homicidio agravado",
-      "volanta": "GOYA",
-      "date": "2026-12-18T18:11:11+00:00"
     }
   ]
 }
