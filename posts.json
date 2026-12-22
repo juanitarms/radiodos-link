@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T10:56:49+00:00",
+  "updated": "2026-12-22T11:35:37+00:00",
   "posts": [
+    {
+      "id": "f1571b65",
+      "image": "img/f1571b65.png",
+      "image_sha": "d25cbc3866a795bf699b7ad35da67eba7fbbd75b",
+      "url": "https://www.radiodos.com.ar/218952-inundaciones-en-corrientes-en-zonas-suburbanas-de-itati-mas-de-60-familias-estan-aisladas",
+      "title": "Inundaciones en Corrientes: en zonas suburbanas de Itatí más de 60 familias están aisladas",
+      "volanta": "DESASTRE",
+      "date": "2026-12-22T11:35:37+00:00"
+    },
     {
       "id": "7fd02d65",
       "image": "img/7fd02d65.png",
@@ -531,15 +540,6 @@
       "title": "Javier Milei defendió en Miami su programa económico y habló del \"estancamiento de Occidente\"",
       "volanta": "America Business Forum 2026",
       "date": "2026-12-18T13:17:57+00:00"
-    },
-    {
-      "id": "79de78b2",
-      "image": "img/79de78b2.png",
-      "image_sha": "b1a268d1a460a86a7a4c0e00ec6790db6b65dae2",
-      "url": "https://www.radiodos.com.ar/218810-rompio-el-silencio-la-china-suarez-tras-el-escandalo-por-su-embarazo-que-dijo",
-      "title": "Rompió el silencio la China Suárez tras el escándalo por su embarazo: qué dijo",
-      "volanta": "LA PALABRA MÁS ESPERADA",
-      "date": "2026-12-18T13:04:59+00:00"
     }
   ]
 }
