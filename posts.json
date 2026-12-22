@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T13:41:51+00:00",
+  "updated": "2026-12-22T14:19:00+00:00",
   "posts": [
+    {
+      "id": "6ce44baa",
+      "image": "img/6ce44baa.png",
+      "image_sha": "2aa610cd342d85033967b9037ee3f62a0e5ede7d",
+      "url": "https://www.radiodos.com.ar/218965-cruce-a-paraguay-habilitaron-el-paso-ayolas-ituzaingo-como-opcion-ante-el-cierre-clorinda-puerto-falcon",
+      "title": "Cruce a Paraguay: habilitaron el paso Ayolas - Ituzaingó como opción ante el cierre Clorinda-Puerto Falcón",
+      "volanta": "CRECIENTE",
+      "date": "2026-12-22T14:19:00+00:00"
+    },
     {
       "id": "d9099498",
       "image": "img/d9099498.png",
@@ -531,15 +540,6 @@
       "title": "Barranqueras: El Paraná superó los 7,20 metros y sigue sobre evacuación",
       "volanta": "CHACO",
       "date": "2026-12-18T15:08:33+00:00"
-    },
-    {
-      "id": "e968f16e",
-      "image": "img/e968f16e.png",
-      "image_sha": "442dbcd5f40a3c022dfabffc6ae9f154789d3784",
-      "url": "https://www.radiodos.com.ar/218822-cuatro-anos-de-qatar-2022-la-conquista-que-corono-a-argentina",
-      "title": "Cuatro años de Qatar 2022, la conquista que coronó a Argentina",
-      "volanta": "INOLVIDABLE",
-      "date": "2026-12-18T14:55:00+00:00"
     }
   ]
 }
