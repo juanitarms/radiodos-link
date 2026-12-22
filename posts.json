@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T14:19:00+00:00",
+  "updated": "2026-12-22T14:50:49+00:00",
   "posts": [
+    {
+      "id": "d8686ec3",
+      "image": "img/d8686ec3.png",
+      "image_sha": "923f806e64330b5416719186e0a7fed6e5fd2652",
+      "url": "https://www.radiodos.com.ar/218973-el-estado-provincial-tomo-posesion-del-puerto-de-la-ciudad-de-corrientes",
+      "title": "El estado provincial tomó posesión del Puerto de la ciudad de Corrientes",
+      "volanta": "AVANCE",
+      "date": "2026-12-22T14:50:49+00:00"
+    },
     {
       "id": "6ce44baa",
       "image": "img/6ce44baa.png",
@@ -531,15 +540,6 @@
       "title": "Ahora: por la crecida del río Paraná evacúan las oficinas municipales de Paso de la Patria",
       "volanta": "IMAGENES DESOLADORAS",
       "date": "2026-12-18T16:33:10+00:00"
-    },
-    {
-      "id": "afd3667d",
-      "image": "img/afd3667d.png",
-      "image_sha": "2aa12d5c2665ecb948102646f356243ebafd92a3",
-      "url": "https://www.radiodos.com.ar/218823-barranqueras-el-parana-supero-los-720-metros-y-sigue-sobre-evacuacion",
-      "title": "Barranqueras: El Paraná superó los 7,20 metros y sigue sobre evacuación",
-      "volanta": "CHACO",
-      "date": "2026-12-18T15:08:33+00:00"
     }
   ]
 }
