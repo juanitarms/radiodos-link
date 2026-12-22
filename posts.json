@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:35:46+00:00",
+  "updated": "2026-12-22T22:36:24+00:00",
   "posts": [
+    {
+      "id": "aa5f0436",
+      "image": "img/aa5f0436.png",
+      "image_sha": "4f6b82baeea37f849933c3b41b0e9d2dc0ecff47",
+      "url": "https://www.radiodos.com.ar/219004-caso-nanci-godoy-liberaron-a-ezequiel-bordon-uno-de-los-primeros-detenidos-por-el-crimen",
+      "title": "Caso Nanci Godoy: liberaron a Ezequiel Bordón, uno de los primeros detenidos por el crimen",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-22T22:36:24+00:00"
+    },
     {
       "id": "32777e05",
       "image": "img/32777e05.png",
@@ -531,15 +540,6 @@
       "title": "Balearon a un hombre en un barrio de Corrientes: le habrían intentado robar la moto",
       "volanta": "ESTA MAÑANA",
       "date": "2026-12-19T19:09:14+00:00"
-    },
-    {
-      "id": "92b2697a",
-      "image": "img/92b2697a.png",
-      "image_sha": "6d3315f250026da191f4f6ebb4ce2a43cc8eb74e",
-      "url": "https://www.radiodos.com.ar/218844-lnb-regatas-corrientes-le-gano-a-independiente-en-el-suplementario",
-      "title": "LNB: Regatas Corrientes le ganó a Independiente en el suplementario",
-      "volanta": "SUFRIDO",
-      "date": "2026-12-19T13:19:42+00:00"
     }
   ]
 }
