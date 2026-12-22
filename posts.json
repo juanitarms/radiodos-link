@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T16:28:54+00:00",
+  "updated": "2026-12-22T16:29:27+00:00",
   "posts": [
+    {
+      "id": "25e32b2e",
+      "image": "img/25e32b2e.png",
+      "image_sha": "79be658ee79d4668c6c7b4a1e4e1253f9a5bce84",
+      "url": "https://www.radiodos.com.ar/218981-corrientes-suma-una-nueva-institucion-universitaria-con-foco-en-ciencias-empresariales",
+      "title": "Corrientes suma una nueva institución universitaria con foco en ciencias empresariales",
+      "volanta": "NOVEDAD",
+      "date": "2026-12-22T16:29:27+00:00"
+    },
     {
       "id": "e780a0b4",
       "image": "img/e780a0b4.png",
@@ -531,15 +540,6 @@
       "title": "Caso Bartlett: Condenaron a prisión perpetua a los dos policías por homicidio agravado",
       "volanta": "GOYA",
       "date": "2026-12-18T18:11:11+00:00"
-    },
-    {
-      "id": "98317cf2",
-      "image": "img/98317cf2.png",
-      "image_sha": "e845fd6095a0fe35f6adda38c5bfce244a765a24",
-      "url": "https://www.radiodos.com.ar/218828-cordoba-encontraron-sin-vida-al-adolescente-de-16-anos-que-cayo-al-rio-suquia",
-      "title": "Córdoba: encontraron sin vida al adolescente de 16 años que cayó al río Suquía",
-      "volanta": "TRAGEDIA",
-      "date": "2026-12-18T16:34:27+00:00"
     }
   ]
 }
