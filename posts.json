@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T20:03:32+00:00",
+  "updated": "2026-12-22T20:04:11+00:00",
   "posts": [
+    {
+      "id": "09331333",
+      "image": "img/09331333.png",
+      "image_sha": "9e29cfe4eef564cd16f8e4fdd8f6ea53b151f7df",
+      "url": "https://www.radiodos.com.ar/219000-goya-enorme-arbol-cayo-sobre-un-puesto-de-la-feria-en-la-plaza-principal",
+      "title": "Goya: enorme árbol cayó sobre un puesto de la feria en la plaza principal",
+      "volanta": "PUSO SER UNA TRAGEDIA",
+      "date": "2026-12-22T20:04:11+00:00"
+    },
     {
       "id": "d8451a60",
       "image": "img/d8451a60.png",
@@ -531,15 +540,6 @@
       "title": "Temporal en el NEA:  cayó un enorme cartel sobre viviendas en el barrio adyacente al puente Corrientes-Chaco",
       "volanta": "ESTA SIESTA",
       "date": "2026-12-18T21:11:52+00:00"
-    },
-    {
-      "id": "d4c9ea91",
-      "image": "img/d4c9ea91.png",
-      "image_sha": "35a2f8a6f126876faaa7d2bc036f9da3007645db",
-      "url": "https://www.radiodos.com.ar/218831-vamos-azules-realizo-su-encuentro-de-cierre-de-ano-junto-a-dirigentes-y-referentes-de-vamos-corrientes",
-      "title": "Vamos Azules realizó su encuentro de cierre de año junto a dirigentes y referentes de Vamos Corrientes",
-      "volanta": "ENCUENTRO MULTITUDINARIO",
-      "date": "2026-12-18T20:04:32+00:00"
     }
   ]
 }
