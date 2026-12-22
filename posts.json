@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:37:34+00:00",
+  "updated": "2026-12-22T22:38:05+00:00",
   "posts": [
+    {
+      "id": "43752bd9",
+      "image": "img/43752bd9.png",
+      "image_sha": "54dd378535d3e2d89d472e4652cc370f3e47cbb5",
+      "url": "https://www.radiodos.com.ar/219006-lanzan-colecta-para-preparar-400-porciones-de-arroz-con-pollo-para-los-afectadas-por-inundaciones",
+      "title": "Lanzan colecta para preparar 400 porciones de arroz con pollo para los afectadas por inundaciones",
+      "volanta": "Navidad SOLIDARIA",
+      "date": "2026-12-22T22:38:05+00:00"
+    },
     {
       "id": "2e654c11",
       "image": "img/2e654c11.png",
@@ -531,15 +540,6 @@
       "title": "Premios Curuzú de los Milagros: la Fiesta del Deporte definió a sus nominados",
       "volanta": "22 de diciembre",
       "date": "2026-12-20T18:26:29+00:00"
-    },
-    {
-      "id": "c23b302e",
-      "image": "img/c23b302e.png",
-      "image_sha": "f70a8d9ee3dd76a0f9541c5aa4c930cb2651c907",
-      "url": "https://www.radiodos.com.ar/218872-el-papa-leon-xiv-pidio-avanzar-hacia-una-paz-definitiva-entre-rusia-y-ucrania",
-      "title": "El papa León XIV pidió avanzar hacia una paz definitiva entre Rusia y Ucrania",
-      "volanta": "VATICANO",
-      "date": "2026-12-20T16:42:20+00:00"
     }
   ]
 }
