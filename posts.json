@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:37:01+00:00",
+  "updated": "2026-12-22T22:37:34+00:00",
   "posts": [
+    {
+      "id": "2e654c11",
+      "image": "img/2e654c11.png",
+      "image_sha": "7911afb08d878ca0a9563e86abce78644ccf3a10",
+      "url": "https://www.radiodos.com.ar/219002-la-camara-de-diputados-de-la-nacion-convirtio-en-ley-el-nuevo-regimen-de-cabotaje-y-marina-mercante",
+      "title": "La Cámara de Diputados de la Nación convirtió en ley el nuevo Régimen de Cabotaje y Marina Mercante",
+      "volanta": "ADELANTO",
+      "date": "2026-12-22T22:37:34+00:00"
+    },
     {
       "id": "7bbfe96c",
       "image": "img/7bbfe96c.png",
@@ -531,15 +540,6 @@
       "title": "El papa León XIV pidió avanzar hacia una paz definitiva entre Rusia y Ucrania",
       "volanta": "VATICANO",
       "date": "2026-12-20T16:42:20+00:00"
-    },
-    {
-      "id": "221dce36",
-      "image": "img/221dce36.png",
-      "image_sha": "9184cdd28d50d78ab05c6dda9b1dd30dd67e9521",
-      "url": "https://www.radiodos.com.ar/218848-el-agua-del-rio-parana-comenzo-a-ingresar-en-algunos-sectores-de-la-costanera-de-corrientes",
-      "title": "El agua del río Paraná comenzó a ingresar en algunos sectores de la Costanera de Corrientes",
-      "volanta": "SIN TREGUA",
-      "date": "2026-12-19T19:10:35+00:00"
     }
   ]
 }
