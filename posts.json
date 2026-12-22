@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T12:12:45+00:00",
+  "updated": "2026-12-22T12:29:05+00:00",
   "posts": [
+    {
+      "id": "28090460",
+      "image": "img/28090460.png",
+      "image_sha": "cdb9dcab8b40c290dcad1ab4c59ae52833aef324",
+      "url": "https://www.radiodos.com.ar/218958-penultimo-recorrido-del-ano-de-las-ferias-de-la-ciudad",
+      "title": "Penúltimo recorrido del año de las Ferias de la Ciudad",
+      "volanta": "ECONOMÍA FAMILIAR",
+      "date": "2026-12-22T12:29:05+00:00"
+    },
     {
       "id": "619ebe60",
       "image": "img/619ebe60.png",
@@ -531,15 +540,6 @@
       "title": "Skené cierra su año con la presentación de \"Corsarios\"",
       "volanta": "TEATRO",
       "date": "2026-12-18T13:59:45+00:00"
-    },
-    {
-      "id": "75436846",
-      "image": "img/75436846.png",
-      "image_sha": "878e2dfc261193f5d4203a1d01cc38b1b5dc9f56",
-      "url": "https://www.radiodos.com.ar/218809-benjamin-vicuna-reacciono-al-embarazo-de-la-china-suarez-y-mauro-icardi-no-es-mi",
-      "title": "Benjamín Vicuña reaccionó al embarazo de la China Suárez y Mauro Icardi: \"No es mi...\"",
-      "volanta": "¿QUÉ DIJO?",
-      "date": "2026-12-18T13:33:49+00:00"
     }
   ]
 }
