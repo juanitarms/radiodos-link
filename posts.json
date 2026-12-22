@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T18:22:02+00:00",
+  "updated": "2026-12-22T18:22:38+00:00",
   "posts": [
+    {
+      "id": "d451e0e5",
+      "image": "img/d451e0e5.png",
+      "image_sha": "78ce129d14e2d020d4036bd77ed37b64568d276c",
+      "url": "https://www.radiodos.com.ar/218995-la-corte-suprema-fallo-contra-gildo-insfran-y-no-podra-presentarse-como-candidato-a-gobernador-de-formosa",
+      "title": "La Corte Suprema falló contra Gildo Insfrán y no podrá presentarse como candidato a gobernador de Formosa",
+      "volanta": "JUSTICIA",
+      "date": "2026-12-22T18:22:38+00:00"
+    },
     {
       "id": "f6b87aaf",
       "image": "img/f6b87aaf.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio presenta un programa para fortalecer la integración de las instituciones locales",
       "volanta": "PARTICIPACIÓN Y ARTICULACIÓN COMUNITARIA",
       "date": "2026-12-18T19:01:56+00:00"
-    },
-    {
-      "id": "2ff06ccd",
-      "image": "img/2ff06ccd.png",
-      "image_sha": "235962012ada38fc13af4932511994e64d52b0db",
-      "url": "https://www.radiodos.com.ar/218826-juan-pablo-valdes-confirmo-que-el-puerto-de-corrientes-pasara-a-jurisdiccion-provincial",
-      "title": "Juan Pablo Valdés confirmó que el puerto de Corrientes pasará a jurisdicción provincial",
-      "volanta": "DESDE EL CORSÓDROMO",
-      "date": "2026-12-18T18:11:54+00:00"
     }
   ]
 }
