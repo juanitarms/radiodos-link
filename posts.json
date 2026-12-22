@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:35:11+00:00",
+  "updated": "2026-12-22T22:35:46+00:00",
   "posts": [
+    {
+      "id": "32777e05",
+      "image": "img/32777e05.png",
+      "image_sha": "a326866ffe30636fc09b1e6dddbbbf3d3d875191",
+      "url": "https://www.radiodos.com.ar/219003-un-camionero-murio-tras-ser-atacado-por-cuatro-pitbull",
+      "title": "Un camionero murió tras ser atacado por cuatro pitbull",
+      "volanta": "HORROR",
+      "date": "2026-12-22T22:35:46+00:00"
+    },
     {
       "id": "39ddb51a",
       "image": "img/39ddb51a.png",
@@ -531,15 +540,6 @@
       "title": "LNB: Regatas Corrientes le ganó a Independiente en el suplementario",
       "volanta": "SUFRIDO",
       "date": "2026-12-19T13:19:42+00:00"
-    },
-    {
-      "id": "44350223",
-      "image": "img/44350223.png",
-      "image_sha": "f87011d6128a064e4257f73304b465f2dd5b3ffb",
-      "url": "https://www.radiodos.com.ar/218837-formosa-alberdi-inhabilitaron-el-paso-fronterizo-por-la-crecida-del-rio-paraguay",
-      "title": "Formosa-Alberdi: inhabilitaron el paso fronterizo por la crecida del río Paraguay",
-      "volanta": "AHORA",
-      "date": "2026-12-18T21:13:03+00:00"
     }
   ]
 }
