@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T12:29:05+00:00",
+  "updated": "2026-12-22T13:14:30+00:00",
   "posts": [
+    {
+      "id": "bbd90797",
+      "image": "img/bbd90797.png",
+      "image_sha": "8face8d0f8c887566abfb595d1f828b2dc103763",
+      "url": "https://www.radiodos.com.ar/218959-paso-de-los-libres-mantienem-cerrado-el-acceso-a-la-costanera-por-la-creciente-del-rio-uruguay",
+      "title": "PASO DE LOS LIBRES: MANTIENE CERRADO EL ACCESO A LA COSTANERA POR LA CRECIENTE DEL RÍO URUGUAY",
+      "volanta": "ALERTA",
+      "date": "2026-12-22T13:14:30+00:00"
+    },
     {
       "id": "28090460",
       "image": "img/28090460.png",
@@ -531,15 +540,6 @@
       "title": "Alquileres en el NEA subieron 52,6% en 2026 y casi duplicaron a la inflación general",
       "volanta": "ECONOMÍA",
       "date": "2026-12-18T14:30:34+00:00"
-    },
-    {
-      "id": "28018248",
-      "image": "img/28018248.png",
-      "image_sha": "b5266b7a99d32f9d65c0ed18bbd99e548c9df113",
-      "url": "https://www.radiodos.com.ar/218814-skene-cierra-su-ano-con-la-presentacion-de-corsarios",
-      "title": "Skené cierra su año con la presentación de \"Corsarios\"",
-      "volanta": "TEATRO",
-      "date": "2026-12-18T13:59:45+00:00"
     }
   ]
 }
