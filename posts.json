@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:38:05+00:00",
+  "updated": "2026-12-22T22:38:38+00:00",
   "posts": [
+    {
+      "id": "73709638",
+      "image": "img/73709638.png",
+      "image_sha": "99216dd56af748ef8e33fafadaad49debd1d7b4f",
+      "url": "https://www.radiodos.com.ar/219007-reconocido-exfutbolista-revelo-que-tuvo-un-romance-con-la-vicepresidenta-victoria-villarruel-fue-una-linda-relacion",
+      "title": "Reconocido exfutbolista reveló que tuvo un romance con la vicepresidenta Victoria Villarruel: \"Fue una linda relación\"",
+      "volanta": "sorpresa",
+      "date": "2026-12-22T22:38:38+00:00"
+    },
     {
       "id": "43752bd9",
       "image": "img/43752bd9.png",
@@ -531,15 +540,6 @@
       "title": "Gustavo Valdés: \"El radicalismo tiene que volver a ofrecer a la sociedad una alternativa real de poder\"",
       "volanta": "LO BUENO, LO MALO Y LO FEO",
       "date": "2026-12-20T18:27:01+00:00"
-    },
-    {
-      "id": "b703203d",
-      "image": "img/b703203d.png",
-      "image_sha": "f5cc9551d0c779358a797f01a57c600d0dc0fffb",
-      "url": "https://www.radiodos.com.ar/218875-premios-curuzu-de-los-milagros-la-fiesta-del-deporte-definio-a-sus-nominados",
-      "title": "Premios Curuzú de los Milagros: la Fiesta del Deporte definió a sus nominados",
-      "volanta": "22 de diciembre",
-      "date": "2026-12-20T18:26:29+00:00"
     }
   ]
 }
