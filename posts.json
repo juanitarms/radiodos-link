@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T14:50:49+00:00",
+  "updated": "2026-12-22T15:12:24+00:00",
   "posts": [
+    {
+      "id": "1836375c",
+      "image": "img/1836375c.png",
+      "image_sha": "53230b82374a86d5df1a811d195c592c503c654d",
+      "url": "https://www.radiodos.com.ar/218962-la-unne-propone-63-experiencias-de-investigacion-para-estudiantes-secundarios-en-2027",
+      "title": "La UNNE propone 63 experiencias de investigación para estudiantes secundarios en 2027",
+      "volanta": "PASANTÍAS",
+      "date": "2026-12-22T15:12:24+00:00"
+    },
     {
       "id": "d8686ec3",
       "image": "img/d8686ec3.png",
@@ -531,15 +540,6 @@
       "title": "\"Corrientes sigue siendo escenario de nuevas inversiones y propuestas\", destacó el intendente",
       "volanta": "IMPULSO A LA ACTIVIDAD COMERCIAL EN LA CIUDAD",
       "date": "2026-12-18T16:33:55+00:00"
-    },
-    {
-      "id": "e8d92bf6",
-      "image": "img/e8d92bf6.png",
-      "image_sha": "03011a585870656032477b55b2840527c35da7d2",
-      "url": "https://www.radiodos.com.ar/218819-ahora-por-la-crecida-del-rio-parana-evacuan-las-oficinas-municipales-de-paso-de-la-patria",
-      "title": "Ahora: por la crecida del río Paraná evacúan las oficinas municipales de Paso de la Patria",
-      "volanta": "IMAGENES DESOLADORAS",
-      "date": "2026-12-18T16:33:10+00:00"
     }
   ]
 }
