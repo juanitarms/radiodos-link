@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:36:24+00:00",
+  "updated": "2026-12-22T22:37:01+00:00",
   "posts": [
+    {
+      "id": "7bbfe96c",
+      "image": "img/7bbfe96c.png",
+      "image_sha": "49e2a39d441b52ec86a3f375c402a56859addea2",
+      "url": "https://www.radiodos.com.ar/219005-el-consumo-masivo-se-mantuvo-al-alza-por-segundo-mes-consecutivo",
+      "title": "El consumo masivo se mantuvo al alza por segundo mes consecutivo",
+      "volanta": "DATOS OFICIALES",
+      "date": "2026-12-22T22:37:01+00:00"
+    },
     {
       "id": "aa5f0436",
       "image": "img/aa5f0436.png",
@@ -531,15 +540,6 @@
       "title": "El agua del río Paraná comenzó a ingresar en algunos sectores de la Costanera de Corrientes",
       "volanta": "SIN TREGUA",
       "date": "2026-12-19T19:10:35+00:00"
-    },
-    {
-      "id": "bc94bebc",
-      "image": "img/bc94bebc.png",
-      "image_sha": "6e33bc89f2e769469a5b9dce43e26d2e7808c8a8",
-      "url": "https://www.radiodos.com.ar/218852-balearon-a-un-hombre-en-un-barrio-de-corrientes-le-habrian-intentado-robar-la-moto",
-      "title": "Balearon a un hombre en un barrio de Corrientes: le habrían intentado robar la moto",
-      "volanta": "ESTA MAÑANA",
-      "date": "2026-12-19T19:09:14+00:00"
     }
   ]
 }
