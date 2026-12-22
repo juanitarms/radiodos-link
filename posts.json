@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T18:22:38+00:00",
+  "updated": "2026-12-22T20:03:00+00:00",
   "posts": [
+    {
+      "id": "e30e2dc3",
+      "image": "img/e30e2dc3.png",
+      "image_sha": "3bc9d60037fea7bb08bb429b7f6f9d27683bec5a",
+      "url": "https://www.radiodos.com.ar/218998-el-agua-del-rio-parana-comenzo-a-llegar-a-la-plaza-principal-de-paso-de-la-patria",
+      "title": "El agua del río Paraná comenzó a llegar a la plaza principal de Paso de la Patria",
+      "volanta": "IMPRESIONANTE",
+      "date": "2026-12-22T20:03:00+00:00"
+    },
     {
       "id": "d451e0e5",
       "image": "img/d451e0e5.png",
@@ -531,15 +540,6 @@
       "title": "El gobernador J P Valdés entregó maquinarias para comunas del interior",
       "volanta": "ESTE MEDIODÍA",
       "date": "2026-12-18T20:03:52+00:00"
-    },
-    {
-      "id": "776e59e3",
-      "image": "img/776e59e3.png",
-      "image_sha": "a407ae594ca41936e8077a0f41b58d6b24f6f838",
-      "url": "https://www.radiodos.com.ar/218825-el-municipio-presenta-un-programa-para-fortalecer-la-integracion-de-las-instituciones-locales",
-      "title": "El Municipio presenta un programa para fortalecer la integración de las instituciones locales",
-      "volanta": "PARTICIPACIÓN Y ARTICULACIÓN COMUNITARIA",
-      "date": "2026-12-18T19:01:56+00:00"
     }
   ]
 }
