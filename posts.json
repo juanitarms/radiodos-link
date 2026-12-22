@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T11:35:37+00:00",
+  "updated": "2026-12-22T12:12:45+00:00",
   "posts": [
+    {
+      "id": "619ebe60",
+      "image": "img/619ebe60.png",
+      "image_sha": "a7e4751168e63cb8cfc435b4930d280444c1a465",
+      "url": "https://www.radiodos.com.ar/218954-goya-la-edicion-de-oro-del-mundial-de-pesca-ya-tiene-su-grilla-oficial-de-artistas",
+      "title": "Goya: la Edición de Oro del Mundial de Pesca ya tiene su grilla oficial de artistas",
+      "volanta": "DE LUJO",
+      "date": "2026-12-22T12:12:45+00:00"
+    },
     {
       "id": "f1571b65",
       "image": "img/f1571b65.png",
@@ -531,15 +540,6 @@
       "title": "Benjamín Vicuña reaccionó al embarazo de la China Suárez y Mauro Icardi: \"No es mi...\"",
       "volanta": "¿QUÉ DIJO?",
       "date": "2026-12-18T13:33:49+00:00"
-    },
-    {
-      "id": "64bfb47c",
-      "image": "img/64bfb47c.png",
-      "image_sha": "9c13ba5c71b914e97c8a82ed857e8b48f426ceb4",
-      "url": "https://www.radiodos.com.ar/218808-javier-milei-defendio-en-miami-su-programa-economico-y-hablo-del-estancamiento-de-occidente",
-      "title": "Javier Milei defendió en Miami su programa económico y habló del \"estancamiento de Occidente\"",
-      "volanta": "America Business Forum 2026",
-      "date": "2026-12-18T13:17:57+00:00"
     }
   ]
 }
