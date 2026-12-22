@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T20:03:00+00:00",
+  "updated": "2026-12-22T20:03:32+00:00",
   "posts": [
+    {
+      "id": "d8451a60",
+      "image": "img/d8451a60.png",
+      "image_sha": "4dbb8fbe305b65251b994e821390f63aba4ab469",
+      "url": "https://www.radiodos.com.ar/219001-desbordo-el-rio-santa-lucia-y-ya-hay-una-familia-evacuada-en-localidad-del-interior-de-corrientes",
+      "title": "Desbordó el río Santa Lucía y ya hay una familia evacuada en localidad del interior de Corrientes",
+      "volanta": "FENOMENO DEL NIÑO",
+      "date": "2026-12-22T20:03:32+00:00"
+    },
     {
       "id": "e30e2dc3",
       "image": "img/e30e2dc3.png",
@@ -531,15 +540,6 @@
       "title": "Vamos Azules realizó su encuentro de cierre de año junto a dirigentes y referentes de Vamos Corrientes",
       "volanta": "ENCUENTRO MULTITUDINARIO",
       "date": "2026-12-18T20:04:32+00:00"
-    },
-    {
-      "id": "8bcfb3d0",
-      "image": "img/8bcfb3d0.png",
-      "image_sha": "c8f52755e44b1ff63f68372b12c3205080034cc7",
-      "url": "https://www.radiodos.com.ar/218832-el-gobernador-j-p-valdes-entrego-maquinarias-para-comunas-del-interior",
-      "title": "El gobernador J P Valdés entregó maquinarias para comunas del interior",
-      "volanta": "ESTE MEDIODÍA",
-      "date": "2026-12-18T20:03:52+00:00"
     }
   ]
 }
