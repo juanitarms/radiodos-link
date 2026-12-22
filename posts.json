@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T20:19:36+00:00",
+  "updated": "2026-12-22T22:35:11+00:00",
   "posts": [
+    {
+      "id": "39ddb51a",
+      "image": "img/39ddb51a.png",
+      "image_sha": "7538c17427ec5b413a4979cf7fb7a4323bd82f13",
+      "url": "https://www.radiodos.com.ar/218972-otra-cadena-de-electrodomesticos-cierra-en-corrientes-y-habria-mas-de-un-centenar-de-despedidos",
+      "title": "Otra cadena de electrodomésticos cierra en Corrientes y habría más de un centenar de despedidos",
+      "volanta": "DESASTRE",
+      "date": "2026-12-22T22:35:11+00:00"
+    },
     {
       "id": "661bf9ec",
       "image": "img/661bf9ec.png",
@@ -531,15 +540,6 @@
       "title": "Formosa-Alberdi: inhabilitaron el paso fronterizo por la crecida del río Paraguay",
       "volanta": "AHORA",
       "date": "2026-12-18T21:13:03+00:00"
-    },
-    {
-      "id": "e9d596a3",
-      "image": "img/e9d596a3.png",
-      "image_sha": "51f9e38d0b34ab0b2f6b1f55f1cbe6b47e51ba9c",
-      "url": "https://www.radiodos.com.ar/218833-el-desempleo-subio-al-83-en-el-tercer-trimestre-y-afecta-a-mas-de-12-millones-de-argentinos",
-      "title": "El desempleo subió al 8,3% en el tercer trimestre y afecta a más de 1,2 millones de argentinos",
-      "volanta": "crisis",
-      "date": "2026-12-18T21:12:27+00:00"
     }
   ]
 }
