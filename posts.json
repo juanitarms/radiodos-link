@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T20:04:11+00:00",
+  "updated": "2026-12-22T20:19:36+00:00",
   "posts": [
+    {
+      "id": "661bf9ec",
+      "image": "img/661bf9ec.png",
+      "image_sha": "0ea765f57b658aaca39f6c0bbe7957abf5855c92",
+      "url": "https://www.radiodos.com.ar/218997-jose-pereyra-no-soy-un-escritor-nato-encontrar-palabras-lindas-y-poeticas-es-todo-un-desafio",
+      "title": "José Pereyra: \"No soy un escritor nato, encontrar palabras lindas y poéticas es todo un desafío\"",
+      "volanta": "De los números a las letras",
+      "date": "2026-12-22T20:19:36+00:00"
+    },
     {
       "id": "09331333",
       "image": "img/09331333.png",
@@ -531,15 +540,6 @@
       "title": "El desempleo subió al 8,3% en el tercer trimestre y afecta a más de 1,2 millones de argentinos",
       "volanta": "crisis",
       "date": "2026-12-18T21:12:27+00:00"
-    },
-    {
-      "id": "448506d3",
-      "image": "img/448506d3.png",
-      "image_sha": "4f8b9a88d2dad0602443c7154e94abdfed8dc389",
-      "url": "https://www.radiodos.com.ar/218834-temporal-en-el-nea-cayo-un-enorme-cartel-sobre-viviendas-en-el-barrio-adyacente-al-puente-corrientes-chaco",
-      "title": "Temporal en el NEA:  cayó un enorme cartel sobre viviendas en el barrio adyacente al puente Corrientes-Chaco",
-      "volanta": "ESTA SIESTA",
-      "date": "2026-12-18T21:11:52+00:00"
     }
   ]
 }
