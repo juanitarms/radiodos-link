@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T21:00:27+00:00",
+  "updated": "2026-12-23T21:01:51+00:00",
   "posts": [
+    {
+      "id": "8ad73841",
+      "image": "img/8ad73841.png",
+      "image_sha": "956c76d45f6409e839b5408ec5ce05e8e7f66c22",
+      "url": "https://www.radiodos.com.ar/219062-una-localidad-correntina-rozo-los-50-grados-de-sensacion-termica",
+      "title": "Una localidad correntina rozó los 50 grados de sensación térmica",
+      "volanta": "calor extremo",
+      "date": "2026-12-23T21:01:51+00:00"
+    },
     {
       "id": "11955e8a",
       "image": "img/11955e8a.png",
@@ -531,15 +540,6 @@
       "title": "Buscan a una adolescente que no volvió a su hogar desde el sábado",
       "volanta": "MERCEDES",
       "date": "2026-12-21T19:05:04+00:00"
-    },
-    {
-      "id": "191a545c",
-      "image": "img/191a545c.png",
-      "image_sha": "ef13d8fe3d74c366deaf111a005b33bf5f2fc13a",
-      "url": "https://www.radiodos.com.ar/218931-alerta-amarilla-por-calor-extremo-en-corrientes-la-maxima-llegara-a-36-c",
-      "title": "Alerta amarilla por calor extremo en Corrientes: la máxima llegará a 36 °C",
-      "volanta": "Pronóstico",
-      "date": "2026-12-21T18:10:11+00:00"
     }
   ]
 }
