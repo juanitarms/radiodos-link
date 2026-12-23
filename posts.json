@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T13:24:51+00:00",
+  "updated": "2026-12-23T13:45:50+00:00",
   "posts": [
+    {
+      "id": "6492cc81",
+      "image": "img/6492cc81.png",
+      "image_sha": "e6e5dcf0801a756ef184c47671803d768fa97fb4",
+      "url": "https://www.radiodos.com.ar/219039-griffin-el-equipo-esta-yendo-en-una-buena-direccion",
+      "title": "Griffin: \"El equipo está yendo en una buena dirección\"",
+      "volanta": "Liga Nacional de Básquet",
+      "date": "2026-12-23T13:45:50+00:00"
+    },
     {
       "id": "06da76de",
       "image": "img/06da76de.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: asueto administrativo para el 23 y 31 de diciembre",
       "volanta": "DECRETO DEL GOBERNADOR",
       "date": "2026-12-21T13:32:06+00:00"
-    },
-    {
-      "id": "e4eb3355",
-      "image": "img/e4eb3355.png",
-      "image_sha": "913e32fa3f65ddcdb34043b89b8c7b6b9d3c2ce9",
-      "url": "https://www.radiodos.com.ar/218899-alerta-amarilla-en-gran-parte-del-territorio-provincial-para-hoy-y-manana",
-      "title": "Alerta amarilla en gran parte del territorio provincial para hoy y mañana",
-      "volanta": "PRONÓSTICO",
-      "date": "2026-12-21T13:15:22+00:00"
     }
   ]
 }
