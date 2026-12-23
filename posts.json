@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T18:38:34+00:00",
+  "updated": "2026-12-23T20:59:53+00:00",
   "posts": [
+    {
+      "id": "1da4f179",
+      "image": "img/1da4f179.png",
+      "image_sha": "1f3d7299342c28aaaf3d80b2e2c79569b0f0a424",
+      "url": "https://www.radiodos.com.ar/219058-paraguay-declaro-la-catastrofe-climatica-por-el-nino-al-menos-26-muertos-y-mas-de-42000-familias-afectadas",
+      "title": "Paraguay declaró la catástrofe climática por El Niño: al menos 26 muertos y más de 42.000 familias afectadas",
+      "volanta": "catástrofe",
+      "date": "2026-12-23T20:59:53+00:00"
+    },
     {
       "id": "7c62147f",
       "image": "img/7c62147f.png",
@@ -531,15 +540,6 @@
       "title": "Reconocimiento histórico: Manu Ginóbili ingresará al Salón de la Fama de la FIBA en 2027",
       "volanta": "MERECIDO",
       "date": "2026-12-21T18:09:40+00:00"
-    },
-    {
-      "id": "859c90fa",
-      "image": "img/859c90fa.png",
-      "image_sha": "f3f5171804f5ab88b30ea28f5fe903126b995ebd",
-      "url": "https://www.radiodos.com.ar/218925-el-municipio-de-capital-asiste-a-mas-de-1000-vecinos-afectados-por-la-creciente-del-parana",
-      "title": "El Municipio de Capital asiste a más de 1.000 vecinos afectados por la creciente del Paraná",
-      "volanta": "ACCIONES COORDINADAS CON PROVINCIA",
-      "date": "2026-12-21T16:40:43+00:00"
     }
   ]
 }
