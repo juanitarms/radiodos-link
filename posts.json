@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T18:04:23+00:00",
+  "updated": "2026-12-23T18:38:34+00:00",
   "posts": [
+    {
+      "id": "7c62147f",
+      "image": "img/7c62147f.png",
+      "image_sha": "596c2f88bf04eb3b8c4eebabc015225e4fa40f8b",
+      "url": "https://www.radiodos.com.ar/219049-la-pobreza-alcanza-a-casi-el-40-por-ciento-de-la-poblacion-urbana-del-pais-segun-la-universidad-di-tella",
+      "title": "La pobreza alcanza a casi el 40 por ciento de la población urbana del país, según la Universidad Di Tella",
+      "volanta": "CRISIS",
+      "date": "2026-12-23T18:38:34+00:00"
+    },
     {
       "id": "b71b2f1f",
       "image": "img/b71b2f1f.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio de Capital asiste a más de 1.000 vecinos afectados por la creciente del Paraná",
       "volanta": "ACCIONES COORDINADAS CON PROVINCIA",
       "date": "2026-12-21T16:40:43+00:00"
-    },
-    {
-      "id": "c302bddd",
-      "image": "img/c302bddd.png",
-      "image_sha": "1952b1b381eb8e268b500b0663fc5df84002af12",
-      "url": "https://www.radiodos.com.ar/218924-en-dos-operativos-secuestran-160-animales-bovinos-carne-vacuna-y-detienen-a-dos-hombres",
-      "title": "En dos operativos secuestran 160 animales bovinos, carne vacuna y detienen a dos hombres",
-      "volanta": "GOYA- ESQUINA",
-      "date": "2026-12-21T16:40:12+00:00"
     }
   ]
 }
