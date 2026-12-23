@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T11:50:44+00:00",
+  "updated": "2026-12-23T12:15:56+00:00",
   "posts": [
+    {
+      "id": "07ba8429",
+      "image": "img/07ba8429.png",
+      "image_sha": "cbc134e6ffc5baecfb60c2521f51bea808278526",
+      "url": "https://www.radiodos.com.ar/219023-corrientes-salio-al-patio-de-su-casa-y-fue-mordido-por-una-yarara",
+      "title": "Corrientes: salió al patio de su casa y fue mordido por una yarará",
+      "volanta": "SORPRESA",
+      "date": "2026-12-23T12:15:56+00:00"
+    },
     {
       "id": "809d3c5a",
       "image": "img/809d3c5a.png",
@@ -531,15 +540,6 @@
       "title": "Buscan a un adolescente que no volvió a su domicilio del barrio Juan XXIII",
       "volanta": "COMISARIA PRIMERA DE LA MUJER Y EL MENOR",
       "date": "2026-12-21T12:20:37+00:00"
-    },
-    {
-      "id": "630cb0ef",
-      "image": "img/630cb0ef.png",
-      "image_sha": "dd71e4ad626290f9176705efac30456ed38d3faa",
-      "url": "https://www.radiodos.com.ar/218885-serios-desmoromientos-en-la-costa-de-una-localidad-de-corrientes-por-el-embate-del-rio-parana",
-      "title": "Serios desmoromientos en la costa de una localidad de Corrientes por el embate del río Paraná",
-      "volanta": "FENÓMENO DEL NIÑO",
-      "date": "2026-12-21T12:07:38+00:00"
     }
   ]
 }
