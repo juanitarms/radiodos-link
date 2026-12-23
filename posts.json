@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T21:01:51+00:00",
+  "updated": "2026-12-23T21:05:20+00:00",
   "posts": [
+    {
+      "id": "c39e5d56",
+      "image": "img/c39e5d56.png",
+      "image_sha": "434812231af00cffa0d0b1e5594c3a5146abc820",
+      "url": "https://www.radiodos.com.ar/219059-san-lorenzo-inaugura-un-mural-en-homenaje-a-jose-manuel-flaco-lopez-con-su-presencia",
+      "title": "San Lorenzo inaugura un mural en homenaje a José Manuel \"Flaco\" López con su presencia",
+      "volanta": "Vierne 25 a las 20 horas",
+      "date": "2026-12-23T21:05:20+00:00"
+    },
     {
       "id": "8ad73841",
       "image": "img/8ad73841.png",
@@ -531,15 +540,6 @@
       "title": "Conmoción: un hombre murió tras ser golpeado y atropellado en medio de una pelea",
       "volanta": "EL BOLSÓN",
       "date": "2026-12-21T19:05:51+00:00"
-    },
-    {
-      "id": "647ac5f0",
-      "image": "img/647ac5f0.png",
-      "image_sha": "4dd11b0d7dcdbb49edd0d213e8370e529840bf19",
-      "url": "https://www.radiodos.com.ar/218929-buscan-a-una-adolescente-que-no-volvio-a-su-hogar-desde-el-sabado",
-      "title": "Buscan a una adolescente que no volvió a su hogar desde el sábado",
-      "volanta": "MERCEDES",
-      "date": "2026-12-21T19:05:04+00:00"
     }
   ]
 }
