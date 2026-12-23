@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T11:10:35+00:00",
+  "updated": "2026-12-23T11:50:44+00:00",
   "posts": [
+    {
+      "id": "809d3c5a",
+      "image": "img/809d3c5a.png",
+      "image_sha": "648c82b3da88a55c3d1c94a4153914dc67cd39f4",
+      "url": "https://www.radiodos.com.ar/219019-un-apostador-de-monte-caseros-gano-mas-de-178-millones-en-la-poceada",
+      "title": "Un apostador de Monte Caseros ganó más de $178 millones en la Poceada",
+      "volanta": "NUEVO MILLONARIO",
+      "date": "2026-12-23T11:50:44+00:00"
+    },
     {
       "id": "69adb318",
       "image": "img/69adb318.png",
@@ -531,15 +540,6 @@
       "title": "Serios desmoromientos en la costa de una localidad de Corrientes por el embate del río Paraná",
       "volanta": "FENÓMENO DEL NIÑO",
       "date": "2026-12-21T12:07:38+00:00"
-    },
-    {
-      "id": "37438bac",
-      "image": "img/37438bac.png",
-      "image_sha": "e102dd07b7fc651c8d086345c39ed471dc511129",
-      "url": "https://www.radiodos.com.ar/218883-dos-conductores-alcoholizados-uno-volco-y-el-otro-armando-amenazo-a-los-inspectores-con-un-cuchillo",
-      "title": "Dos conductores alcoholizados: uno volcó y el otro armando, amenazó a los inspectores con un cuchillo",
-      "volanta": "Fin de semana de excesos",
-      "date": "2026-12-21T10:41:10+00:00"
     }
   ]
 }
