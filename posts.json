@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T17:02:07+00:00",
+  "updated": "2026-12-23T18:04:23+00:00",
   "posts": [
+    {
+      "id": "b71b2f1f",
+      "image": "img/b71b2f1f.png",
+      "image_sha": "c6138fd9e3c09f3ab46cb4ade7cec5feba9b137a",
+      "url": "https://www.radiodos.com.ar/219054-femicidio-mato-a-su-pareja-escondio-el-cuerpo-en-un-pozo-ciego-e-intento-suicidarse",
+      "title": "Femicidio: mató a su pareja, escondió el cuerpo en un pozo ciego e intentó suicidarse",
+      "volanta": "DOCK SUD",
+      "date": "2026-12-23T18:04:23+00:00"
+    },
     {
       "id": "1f77d16c",
       "image": "img/1f77d16c.png",
@@ -531,15 +540,6 @@
       "title": "En dos operativos secuestran 160 animales bovinos, carne vacuna y detienen a dos hombres",
       "volanta": "GOYA- ESQUINA",
       "date": "2026-12-21T16:40:12+00:00"
-    },
-    {
-      "id": "04842f6d",
-      "image": "img/04842f6d.png",
-      "image_sha": "ef3835345ee64ddd69f3041b94539ee9156c43ed",
-      "url": "https://www.radiodos.com.ar/218926-nuevo-ciclo-y-vuelta-a-casa-newells-confirmo-a-eduardo-berizzo-como-entrenador",
-      "title": "Nuevo ciclo y vuelta a casa: Newell's confirmó a Eduardo Berizzo como entrenador",
-      "volanta": "BIENVENIDO",
-      "date": "2026-12-21T16:39:31+00:00"
     }
   ]
 }
