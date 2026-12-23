@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-22T22:39:14+00:00",
+  "updated": "2026-12-23T10:38:44+00:00",
   "posts": [
+    {
+      "id": "1e7422a8",
+      "image": "img/1e7422a8.png",
+      "image_sha": "ae792a5cb2e166e2ee332be9898f673bbbee926b",
+      "url": "https://www.radiodos.com.ar/219015-ituzaingo-ayolas-amplian-el-horario-de-cruce-fronterizo-entre-argentina-y-paraguay",
+      "title": "Ituzaingó-Ayolas: amplían el horario de cruce fronterizo entre Argentina y Paraguay",
+      "volanta": "A PARTIR DE HOY",
+      "date": "2026-12-23T10:38:44+00:00"
+    },
     {
       "id": "17383e77",
       "image": "img/17383e77.png",
@@ -531,15 +540,6 @@
       "title": "Crece el río Paraná y preocupan los niveles en Itatí, Paso de la Patria y Corrientes",
       "volanta": "CRECIDA HISTÓRICA",
       "date": "2026-12-20T21:10:51+00:00"
-    },
-    {
-      "id": "18b71cf0",
-      "image": "img/18b71cf0.png",
-      "image_sha": "ffba3062e83dcd249e3bf3e83f7a417a59c270f4",
-      "url": "https://www.radiodos.com.ar/218871-dos-detenidos-con-73-dosis-de-cocaina-en-el-barrio-loma-linda",
-      "title": "Dos detenidos con 73 dosis de cocaína en el barrio Loma Linda",
-      "volanta": "ALLANAMIENTO",
-      "date": "2026-12-20T21:10:16+00:00"
     }
   ]
 }
