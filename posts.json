@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T10:38:44+00:00",
+  "updated": "2026-12-23T11:10:35+00:00",
   "posts": [
+    {
+      "id": "69adb318",
+      "image": "img/69adb318.png",
+      "image_sha": "5f274e060f11449b955ef83021c3c6f4739e710f",
+      "url": "https://www.radiodos.com.ar/219016-inundaciones-en-corrientes-se-incrementa-la-cantidad-de-evacuados-y-familias-afectadas-en-varias-localidades",
+      "title": "Inundaciones en Corrientes: se incrementa la cantidad de evacuados y familias afectadas en varias localidades",
+      "volanta": "CRECIENTE",
+      "date": "2026-12-23T11:10:35+00:00"
+    },
     {
       "id": "1e7422a8",
       "image": "img/1e7422a8.png",
@@ -531,15 +540,6 @@
       "title": "Dos conductores alcoholizados: uno volcó y el otro armando, amenazó a los inspectores con un cuchillo",
       "volanta": "Fin de semana de excesos",
       "date": "2026-12-21T10:41:10+00:00"
-    },
-    {
-      "id": "f4398037",
-      "image": "img/f4398037.png",
-      "image_sha": "90d8f9e9cc21a7c0c58ab5b0e9f1453fdbc3f8a5",
-      "url": "https://www.radiodos.com.ar/218873-crece-el-rio-parana-y-preocupan-los-niveles-en-itati-paso-de-la-patria-y-corrientes",
-      "title": "Crece el río Paraná y preocupan los niveles en Itatí, Paso de la Patria y Corrientes",
-      "volanta": "CRECIDA HISTÓRICA",
-      "date": "2026-12-20T21:10:51+00:00"
     }
   ]
 }
