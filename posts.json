@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T12:57:19+00:00",
+  "updated": "2026-12-23T13:24:51+00:00",
   "posts": [
+    {
+      "id": "06da76de",
+      "image": "img/06da76de.png",
+      "image_sha": "ecf38bfef0347f3499a897b73cf871d46cc0061d",
+      "url": "https://www.radiodos.com.ar/219035-diego-leuco-y-sofi-martinez-se-reconciliaron-decidieron-volver-a-apostar-al-amor",
+      "title": "Diego Leuco y Sofi Martínez se reconciliaron: \"Decidieron volver a apostar al amor\"",
+      "volanta": "AL FIN",
+      "date": "2026-12-23T13:24:51+00:00"
+    },
     {
       "id": "55be46dd",
       "image": "img/55be46dd.png",
@@ -531,15 +540,6 @@
       "title": "Alerta amarilla en gran parte del territorio provincial para hoy y mañana",
       "volanta": "PRONÓSTICO",
       "date": "2026-12-21T13:15:22+00:00"
-    },
-    {
-      "id": "1bb11166",
-      "image": "img/1bb11166.png",
-      "image_sha": "265d613b1e559d1aa38884638c9271d2795d2d4a",
-      "url": "https://www.radiodos.com.ar/218893-efectivos-reanimaron-a-un-bebe-de-un-ano-en-una-comisaria",
-      "title": "Efectivos reanimaron a un bebé de un año en una comisaría",
-      "volanta": "COMISARÍA DECIMOTERCERA",
-      "date": "2026-12-21T12:45:52+00:00"
     }
   ]
 }
