@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T20:59:53+00:00",
+  "updated": "2026-12-23T21:00:27+00:00",
   "posts": [
+    {
+      "id": "11955e8a",
+      "image": "img/11955e8a.png",
+      "image_sha": "b84a56805a39785ee95ad52f4810cbf81b848066",
+      "url": "https://www.radiodos.com.ar/219060-la-seleccion-argentina-jugara-tres-amistosos-en-el-continente-asiatico",
+      "title": "La Selección argentina jugará tres amistosos en el continente asiático",
+      "volanta": "agenda",
+      "date": "2026-12-23T21:00:27+00:00"
+    },
     {
       "id": "1da4f179",
       "image": "img/1da4f179.png",
@@ -531,15 +540,6 @@
       "title": "Alerta amarilla por calor extremo en Corrientes: la máxima llegará a 36 °C",
       "volanta": "Pronóstico",
       "date": "2026-12-21T18:10:11+00:00"
-    },
-    {
-      "id": "41806b71",
-      "image": "img/41806b71.png",
-      "image_sha": "6cb98025cc4055971e4a5e960f68ea049af28feb",
-      "url": "https://www.radiodos.com.ar/218930-reconocimiento-historico-manu-ginobili-ingresara-al-salon-de-la-fama-de-la-fiba-en-2027",
-      "title": "Reconocimiento histórico: Manu Ginóbili ingresará al Salón de la Fama de la FIBA en 2027",
-      "volanta": "MERECIDO",
-      "date": "2026-12-21T18:09:40+00:00"
     }
   ]
 }
