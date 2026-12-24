@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T16:53:10+00:00",
+  "updated": "2026-12-24T21:12:42+00:00",
   "posts": [
+    {
+      "id": "b62ff3d7",
+      "image": "img/b62ff3d7.png",
+      "image_sha": "2e61cb475759b67f9ef5821e1f427b5b5df334bc",
+      "url": "https://www.radiodos.com.ar/219102-una-familia-realiza-meriendas-solidarias-para-los-vecinos-afectados-por-la-crecida",
+      "title": "Una familia realiza meriendas solidarias para los vecinos afectados por la crecida",
+      "volanta": "Paso de la Patria",
+      "date": "2026-12-24T21:12:42+00:00"
+    },
     {
       "id": "f3ec08dd",
       "image": "img/f3ec08dd.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: murió un joven que había sido atacado a golpes tras una fiesta",
       "volanta": "VIOLENCIA EXTREMA",
       "date": "2026-12-21T22:46:54+00:00"
-    },
-    {
-      "id": "de015e2f",
-      "image": "img/de015e2f.png",
-      "image_sha": "1070d9adc60a3514cd4421354f305177f5a3147c",
-      "url": "https://www.radiodos.com.ar/218941-desde-la-abcc-dirigir-en-la-liga-argentina-o-la-liga-nacional-seria-un-sueno-y-trabajo-para-eso",
-      "title": "Desde la ABCC: \"Dirigir en la Liga Argentina o la Liga Nacional sería un sueño y trabajo para eso\"",
-      "volanta": "Sería una volcada fenomenal",
-      "date": "2026-12-21T22:45:57+00:00"
     }
   ]
 }
