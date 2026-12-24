@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T13:47:22+00:00",
+  "updated": "2026-12-24T14:33:24+00:00",
   "posts": [
+    {
+      "id": "4a4e4615",
+      "image": "img/4a4e4615.png",
+      "image_sha": "9a0edc227355b8938821b05cc5d4477f4ede5c72",
+      "url": "https://www.radiodos.com.ar/219094-alerta-por-la-aparicion-de-alacranes-debido-al-calor-que-hacer-si-pican-a-una-persona",
+      "title": "Alerta por la aparición de alacranes debido al calor: qué hacer si pican a una persona",
+      "volanta": "En el AMBA",
+      "date": "2026-12-24T14:33:24+00:00"
+    },
     {
       "id": "59d494e6",
       "image": "img/59d494e6.png",
@@ -531,15 +540,6 @@
       "title": "Stefano Di Carlo: \"La idea de Ponzio fue mía, apuntamos a construir un proceso largo\"",
       "volanta": "Tras obtener el Trofeo de Campeones",
       "date": "2026-12-21T21:25:30+00:00"
-    },
-    {
-      "id": "f7057ce4",
-      "image": "img/f7057ce4.png",
-      "image_sha": "99dc67367f0059a06d9a669483838c2e1d289398",
-      "url": "https://www.radiodos.com.ar/218939-imputaron-al-presunto-administrador-de-un-grupo-de-telegram-que-difundia-material-de-abuso-sexual-infantil",
-      "title": "Imputaron al presunto administrador de un grupo de Telegram que difundía material de abuso sexual infantil",
-      "volanta": "SAN JUAN",
-      "date": "2026-12-21T21:21:57+00:00"
     }
   ]
 }
