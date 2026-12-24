@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T12:52:27+00:00",
+  "updated": "2026-12-24T13:17:34+00:00",
   "posts": [
+    {
+      "id": "5a15a333",
+      "image": "img/5a15a333.png",
+      "image_sha": "d1e5c292f1759f315bb44d4765041d6bb864feb5",
+      "url": "https://www.radiodos.com.ar/219072-empedrado-el-agua-supero-la-defensa-y-ya-hay-evacuados-en-zonas-riberenas",
+      "title": "Empedrado: el agua superó la defensa y ya hay evacuados en zonas ribereñas",
+      "volanta": "SIN PLAYAS",
+      "date": "2026-12-24T13:17:34+00:00"
+    },
     {
       "id": "9ae7926f",
       "image": "img/9ae7926f.png",
@@ -531,15 +540,6 @@
       "title": "Jorge Sola tras la medida de fuerza: \"Si profundizan el plan económico, profundizaremos la lucha\"",
       "volanta": "Realizado hoy",
       "date": "2026-12-21T21:21:07+00:00"
-    },
-    {
-      "id": "dd98e89d",
-      "image": "img/dd98e89d.png",
-      "image_sha": "189456ff2e238eb0d07c892bab9153c857ee30cc",
-      "url": "https://www.radiodos.com.ar/218936-el-arzobispo-de-corrientes-visito-a-familias-afectadas-por-la-inundacion",
-      "title": "El Arzobispo de Corrientes visitó a familias afectadas por la inundación",
-      "volanta": "CERCANIA",
-      "date": "2026-12-21T21:20:23+00:00"
     }
   ]
 }
