@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T12:05:56+00:00",
+  "updated": "2026-12-24T12:36:56+00:00",
   "posts": [
+    {
+      "id": "806560aa",
+      "image": "img/806560aa.png",
+      "image_sha": "f3c2ccf7c81927c526bf3df0ac8f8856c74efbce",
+      "url": "https://www.radiodos.com.ar/219076-caso-nanci-dejaron-en-libertad-al-primer-detenido-de-la-causa",
+      "title": "Caso Nanci: dejaron en libertad al primer detenido de la causa",
+      "volanta": "Por unanimidad",
+      "date": "2026-12-24T12:36:56+00:00"
+    },
     {
       "id": "6f450cb0",
       "image": "img/6f450cb0.png",
@@ -531,15 +540,6 @@
       "title": "Secuestraron alrededor de 160 vacunos en dos allanamientos rurales por abigeato",
       "volanta": "goya",
       "date": "2026-12-21T21:18:23+00:00"
-    },
-    {
-      "id": "42c25816",
-      "image": "img/42c25816.png",
-      "image_sha": "31aa2a4ae27b8f7f6fa711c93ea5a313caf53ada",
-      "url": "https://www.radiodos.com.ar/218934-la-actividad-economica-permanece-estancada-y-cayo-18-interanual-en-octubre",
-      "title": "La actividad económica permanece estancada y cayó 1,8% interanual en octubre",
-      "volanta": "no remonta",
-      "date": "2026-12-21T20:39:31+00:00"
     }
   ]
 }
