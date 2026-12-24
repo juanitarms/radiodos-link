@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T11:33:53+00:00",
+  "updated": "2026-12-24T11:47:13+00:00",
   "posts": [
+    {
+      "id": "438da6d9",
+      "image": "img/438da6d9.png",
+      "image_sha": "1e5420c55bbf57aff546a31930ced28f7d921b0e",
+      "url": "https://www.radiodos.com.ar/219065-corrientes-pronostican-temperaturas-extremas-y-una-nochebuena-con-mucho-calor",
+      "title": "Corrientes: pronostican temperaturas extremas y una Nochebuena con mucho calor",
+      "volanta": "CLIMA",
+      "date": "2026-12-24T11:47:13+00:00"
+    },
     {
       "id": "65b667e9",
       "image": "img/65b667e9.png",
@@ -531,15 +540,6 @@
       "title": "Inundaciones en Corrientes: el 80% de la población de Paso de la Patria está afectado por el desborde del río Paraná",
       "volanta": "EFECTO DEL NIÑO",
       "date": "2026-12-21T20:38:55+00:00"
-    },
-    {
-      "id": "b0b6b825",
-      "image": "img/b0b6b825.png",
-      "image_sha": "b31409d8d3917c14486576c767d522b8f496e4c8",
-      "url": "https://www.radiodos.com.ar/218932-el-municipio-de-corrientes-asiste-a-mas-de-1000-vecinos-afectados-por-la-creciente-del-parana",
-      "title": "El Municipio de Corrientes asiste a más de 1.000 vecinos afectados por la creciente del Paraná",
-      "volanta": "EMERGENCIA",
-      "date": "2026-12-21T19:39:25+00:00"
     }
   ]
 }
