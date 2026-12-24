@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T13:17:34+00:00",
+  "updated": "2026-12-24T13:47:22+00:00",
   "posts": [
+    {
+      "id": "59d494e6",
+      "image": "img/59d494e6.png",
+      "image_sha": "53848d38edc928ba1d9ff74ab1e52c5ee0030c25",
+      "url": "https://www.radiodos.com.ar/219085-el-municipio-realiza-tareas-para-fortalecer-la-defensa-del-parque-mitre-y-mitigar-el-impacto-del-agua",
+      "title": "El Municipio realiza tareas para fortalecer la defensa del Parque Mitre y mitigar el impacto del agua",
+      "volanta": "MEJOR INFRAESTRUCTURA",
+      "date": "2026-12-24T13:47:22+00:00"
+    },
     {
       "id": "5a15a333",
       "image": "img/5a15a333.png",
@@ -531,15 +540,6 @@
       "title": "Imputaron al presunto administrador de un grupo de Telegram que difundía material de abuso sexual infantil",
       "volanta": "SAN JUAN",
       "date": "2026-12-21T21:21:57+00:00"
-    },
-    {
-      "id": "fe9d18a1",
-      "image": "img/fe9d18a1.png",
-      "image_sha": "8d38c4aab39b7b1b13f19a6f36c21d2c9e746d4f",
-      "url": "https://www.radiodos.com.ar/218933-jorge-sola-tras-la-medida-de-fuerza-si-profundizan-el-plan-economico-profundizaremos-la-lucha",
-      "title": "Jorge Sola tras la medida de fuerza: \"Si profundizan el plan económico, profundizaremos la lucha\"",
-      "volanta": "Realizado hoy",
-      "date": "2026-12-21T21:21:07+00:00"
     }
   ]
 }
