@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T11:47:13+00:00",
+  "updated": "2026-12-24T12:05:56+00:00",
   "posts": [
+    {
+      "id": "6f450cb0",
+      "image": "img/6f450cb0.png",
+      "image_sha": "a20aef48a24c397852ff1216eed8cd2d52a966b2",
+      "url": "https://www.radiodos.com.ar/219070-nea-ropa-y-calzado-subieron-125",
+      "title": "NEA: ropa y calzado subieron 12,5%",
+      "volanta": "NÚMEROS ANUALES",
+      "date": "2026-12-24T12:05:56+00:00"
+    },
     {
       "id": "438da6d9",
       "image": "img/438da6d9.png",
@@ -531,15 +540,6 @@
       "title": "La actividad económica permanece estancada y cayó 1,8% interanual en octubre",
       "volanta": "no remonta",
       "date": "2026-12-21T20:39:31+00:00"
-    },
-    {
-      "id": "43d53a4f",
-      "image": "img/43d53a4f.png",
-      "image_sha": "b78f877bef55e68c93033bfa7b3f6a4a0c191d98",
-      "url": "https://www.radiodos.com.ar/218935-inundaciones-en-corrientes-el-80-de-la-poblacion-de-paso-de-la-patria-esta-afectado-por-el-desborde-del-rio-parana",
-      "title": "Inundaciones en Corrientes: el 80% de la población de Paso de la Patria está afectado por el desborde del río Paraná",
-      "volanta": "EFECTO DEL NIÑO",
-      "date": "2026-12-21T20:38:55+00:00"
     }
   ]
 }
