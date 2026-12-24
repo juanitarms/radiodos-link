@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T16:52:28+00:00",
+  "updated": "2026-12-24T16:53:10+00:00",
   "posts": [
+    {
+      "id": "f3ec08dd",
+      "image": "img/f3ec08dd.png",
+      "image_sha": "ce74538b8cf408a7beece703ec48d766aec057d3",
+      "url": "https://www.radiodos.com.ar/219095-angel-de-brito-se-despidio-de-lam-despues-de-10-anos-hoy-termino",
+      "title": "Ángel de Brito se despidió de LAM después de 10 años: \"Hoy termino\"",
+      "volanta": "SORPRESA",
+      "date": "2026-12-24T16:53:10+00:00"
+    },
     {
       "id": "3fa6a819",
       "image": "img/3fa6a819.png",
@@ -531,15 +540,6 @@
       "title": "Desde la ABCC: \"Dirigir en la Liga Argentina o la Liga Nacional sería un sueño y trabajo para eso\"",
       "volanta": "Sería una volcada fenomenal",
       "date": "2026-12-21T22:45:57+00:00"
-    },
-    {
-      "id": "de4f82e1",
-      "image": "img/de4f82e1.png",
-      "image_sha": "725c9033784f3abc56ffd674e0ecb1af27d1ecc5",
-      "url": "https://www.radiodos.com.ar/218943-el-gobierno-dicto-la-conciliacion-obligatoria-y-habra-vuelos-durante-las-fiestas",
-      "title": "El Gobierno dictó la conciliación obligatoria y habrá vuelos durante las fiestas",
-      "volanta": "Aerolíneas Argentinas",
-      "date": "2026-12-21T22:45:00+00:00"
     }
   ]
 }
