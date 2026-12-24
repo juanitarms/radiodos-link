@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-23T21:05:20+00:00",
+  "updated": "2026-12-24T11:33:53+00:00",
   "posts": [
+    {
+      "id": "65b667e9",
+      "image": "img/65b667e9.png",
+      "image_sha": "afd4117d64c209370bf16becb5a4dff6ffa3946b",
+      "url": "https://www.radiodos.com.ar/219066-violento-ataque-a-una-joven-para-robarle-un-celular-fueron-detenidos",
+      "title": "Violento ataque a una joven para robarle un celular: fueron detenidos",
+      "volanta": "B°Pirayuí",
+      "date": "2026-12-24T11:33:53+00:00"
+    },
     {
       "id": "c39e5d56",
       "image": "img/c39e5d56.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio de Corrientes asiste a más de 1.000 vecinos afectados por la creciente del Paraná",
       "volanta": "EMERGENCIA",
       "date": "2026-12-21T19:39:25+00:00"
-    },
-    {
-      "id": "58672380",
-      "image": "img/58672380.png",
-      "image_sha": "fa95d953d8b07f31e03027d484eb4abf1559683e",
-      "url": "https://www.radiodos.com.ar/218927-conmocion-un-hombre-murio-tras-ser-golpeado-y-atropellado-en-medio-de-una-pelea",
-      "title": "Conmoción: un hombre murió tras ser golpeado y atropellado en medio de una pelea",
-      "volanta": "EL BOLSÓN",
-      "date": "2026-12-21T19:05:51+00:00"
     }
   ]
 }
