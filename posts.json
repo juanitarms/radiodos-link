@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T22:39:10+00:00",
+  "updated": "2026-12-24T22:39:41+00:00",
   "posts": [
+    {
+      "id": "bb255ea5",
+      "image": "img/bb255ea5.png",
+      "image_sha": "3fb01f92b549d69f526a0268d3d1235c79dccd83",
+      "url": "https://www.radiodos.com.ar/219104-giro-en-el-caso-denisse-aguero-imputan-a-cinco-directivos-de-su-escuela-por-incumplimiento-de-deberes",
+      "title": "Giro en el caso Denisse Agüero: imputan a cinco directivos de su escuela por incumplimiento de deberes",
+      "volanta": "chaco",
+      "date": "2026-12-24T22:39:41+00:00"
+    },
     {
       "id": "96d13953",
       "image": "img/96d13953.png",
@@ -531,15 +540,6 @@
       "title": "Murió electrocutado un chico de 14 años",
       "volanta": "CORRIENTES",
       "date": "2026-12-21T22:48:50+00:00"
-    },
-    {
-      "id": "6275e0d7",
-      "image": "img/6275e0d7.png",
-      "image_sha": "95837c2ef0f3bc9ca348bdbe1a8c4eaaaaeb2b32",
-      "url": "https://www.radiodos.com.ar/218944-coninagro-revelo-el-retroceso-de-la-yerba-mate-frente-a-los-insumos",
-      "title": "Coninagro reveló el retroceso de la yerba mate frente a los insumos",
-      "volanta": "Golpe a la economía regional",
-      "date": "2026-12-21T22:47:27+00:00"
     }
   ]
 }
