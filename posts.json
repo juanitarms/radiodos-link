@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T16:51:44+00:00",
+  "updated": "2026-12-24T16:52:28+00:00",
   "posts": [
+    {
+      "id": "3fa6a819",
+      "image": "img/3fa6a819.png",
+      "image_sha": "32f041eab11157e175e7c6cc75ca3bbb3e4f06fd",
+      "url": "https://www.radiodos.com.ar/219101-paso-de-la-patria-prefectura-continua-con-las-tareas-de-asistencia-en-las-zonas-afectadas-por-la-crecida-del-rio-parana",
+      "title": "Paso de la Patria: Prefectura continúa con las tareas de asistencia en las zonas afectadas por la crecida del río Paraná",
+      "volanta": "PRESENCIA",
+      "date": "2026-12-24T16:52:28+00:00"
+    },
     {
       "id": "603fca3d",
       "image": "img/603fca3d.png",
@@ -531,15 +540,6 @@
       "title": "El Gobierno dictó la conciliación obligatoria y habrá vuelos durante las fiestas",
       "volanta": "Aerolíneas Argentinas",
       "date": "2026-12-21T22:45:00+00:00"
-    },
-    {
-      "id": "fa3506d5",
-      "image": "img/fa3506d5.png",
-      "image_sha": "9d6e6f12412b32f4492718cecfcacd81b9ff0879",
-      "url": "https://www.radiodos.com.ar/218942-chaco-ya-son-mas-de-2000-las-personas-evacuadas-por-la-crecida-del-rio-parana",
-      "title": "Chaco: ya son más de 2000 las personas evacuadas por la crecida del río Paraná",
-      "volanta": "El Niño",
-      "date": "2026-12-21T22:38:05+00:00"
     }
   ]
 }
