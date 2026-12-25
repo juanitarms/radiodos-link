@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-24T22:39:41+00:00",
+  "updated": "2026-12-25T22:03:12+00:00",
   "posts": [
+    {
+      "id": "0c425f9e",
+      "image": "img/0c425f9e.png",
+      "image_sha": "5fb40b73e683ee9ba68f82184d1812576bfb071a",
+      "url": "https://www.radiodos.com.ar/219117-rio-parana-subio-18-centimetros-en-24-horas-en-goya-y-capital-llego-a-815-metros",
+      "title": "Río Paraná: subió 18 centímetros en 24 horas en Goya y Capital llegó a 8,15 metros",
+      "volanta": "CRECIENTE",
+      "date": "2026-12-25T22:03:12+00:00"
+    },
     {
       "id": "bb255ea5",
       "image": "img/bb255ea5.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: murió un joven que había sido atacado a golpes tras una fiesta",
       "volanta": "LOCAL",
       "date": "2026-12-21T23:14:48+00:00"
-    },
-    {
-      "id": "f5c535e2",
-      "image": "img/f5c535e2.png",
-      "image_sha": "de8837b4b8d7ae4f03d2140a4008c508bb4967b0",
-      "url": "https://www.radiodos.com.ar/218947-murio-electrocutado-un-chico-de-14-anos",
-      "title": "Murió electrocutado un chico de 14 años",
-      "volanta": "CORRIENTES",
-      "date": "2026-12-21T22:48:50+00:00"
     }
   ]
 }
