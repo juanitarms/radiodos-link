@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-25T22:03:12+00:00",
+  "updated": "2026-12-25T22:04:02+00:00",
   "posts": [
+    {
+      "id": "8059067f",
+      "image": "img/8059067f.png",
+      "image_sha": "b5ee7898507b4aff66be14d24ea4c9948e7d21c0",
+      "url": "https://www.radiodos.com.ar/219116-nacimiento-navideno-llego-felipe-gabriel",
+      "title": "Nacimiento navideño: Llegó Felipe Gabriel",
+      "volanta": "Caá Catí",
+      "date": "2026-12-25T22:04:02+00:00"
+    },
     {
       "id": "0c425f9e",
       "image": "img/0c425f9e.png",
@@ -531,15 +540,6 @@
       "title": "\"El Paso\" instalará un puente Bailey para evitar el aislamiento ante el avance del agua",
       "volanta": "CRECIENTE",
       "date": "2026-12-22T10:34:40+00:00"
-    },
-    {
-      "id": "d9eea643",
-      "image": "img/d9eea643.png",
-      "image_sha": "9ede5f4eb27fd697274f8b6e8636ed7cbabed256",
-      "url": "https://www.radiodos.com.ar/218945-corrientes-murio-un-joven-que-habia-sido-atacado-a-golpes-tras-una-fiesta",
-      "title": "Corrientes: murió un joven que había sido atacado a golpes tras una fiesta",
-      "volanta": "LOCAL",
-      "date": "2026-12-21T23:14:48+00:00"
     }
   ]
 }
