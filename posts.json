@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-25T22:04:02+00:00",
+  "updated": "2026-12-25T22:04:38+00:00",
   "posts": [
+    {
+      "id": "c1289f8c",
+      "image": "img/c1289f8c.png",
+      "image_sha": "e8b0f888405e2c4c723d1519f3f5a901216e2871",
+      "url": "https://www.radiodos.com.ar/219115-tras-choque-entre-dos-vehiculos-una-mujer-herida-y-un-auto-volcado",
+      "title": "Tras choque entre dos vehículos: una mujer herida y un auto volcado",
+      "volanta": "CURUZÚ CUATIÁ",
+      "date": "2026-12-25T22:04:38+00:00"
+    },
     {
       "id": "8059067f",
       "image": "img/8059067f.png",
@@ -531,15 +540,6 @@
       "title": "Inundaciones: más de 1.000 personas fueron desplazadas por el río en Capital",
       "volanta": "CRECIENTE",
       "date": "2026-12-22T10:56:49+00:00"
-    },
-    {
-      "id": "3e415b6c",
-      "image": "img/3e415b6c.png",
-      "image_sha": "4c2044d1d823682b69419e98fdf35884e53f7f8b",
-      "url": "https://www.radiodos.com.ar/218949-el-paso-instalara-un-puente-bailey-para-evitar-el-aislamiento-ante-el-avance-del-agua",
-      "title": "\"El Paso\" instalará un puente Bailey para evitar el aislamiento ante el avance del agua",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-22T10:34:40+00:00"
     }
   ]
 }
