@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T12:49:49+00:00",
+  "updated": "2026-12-26T13:24:18+00:00",
   "posts": [
+    {
+      "id": "e1de3fa8",
+      "image": "img/e1de3fa8.png",
+      "image_sha": "c53db8eedd0582e221120ba628372298d50e05db",
+      "url": "https://www.radiodos.com.ar/219131-el-flaco-lopez-revoluciono-san-lorenzo-inauguro-un-mural-en-el-estadio-que-lleva-su-nombre",
+      "title": "El Flaco López revolucionó San Lorenzo: inauguró un mural en el estadio que lleva su nombre",
+      "volanta": "PRESENCIA DE LUJO",
+      "date": "2026-12-26T13:24:18+00:00"
+    },
     {
       "id": "6461a085",
       "image": "img/6461a085.png",
@@ -531,15 +540,6 @@
       "title": "Penúltimo recorrido del año de las Ferias de la Ciudad",
       "volanta": "ECONOMÍA FAMILIAR",
       "date": "2026-12-22T12:29:05+00:00"
-    },
-    {
-      "id": "619ebe60",
-      "image": "img/619ebe60.png",
-      "image_sha": "a7e4751168e63cb8cfc435b4930d280444c1a465",
-      "url": "https://www.radiodos.com.ar/218954-goya-la-edicion-de-oro-del-mundial-de-pesca-ya-tiene-su-grilla-oficial-de-artistas",
-      "title": "Goya: la Edición de Oro del Mundial de Pesca ya tiene su grilla oficial de artistas",
-      "volanta": "DE LUJO",
-      "date": "2026-12-22T12:12:45+00:00"
     }
   ]
 }
