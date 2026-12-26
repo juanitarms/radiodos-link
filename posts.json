@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T13:24:18+00:00",
+  "updated": "2026-12-26T15:05:35+00:00",
   "posts": [
+    {
+      "id": "fabd0dfc",
+      "image": "img/fabd0dfc.png",
+      "image_sha": "40f739ec085097179c61162cd2bb35fb5e335e04",
+      "url": "https://www.radiodos.com.ar/219135-un-temporal-causo-serios-danos-en-localidad-del-interior-de-corrientes",
+      "title": "Un temporal causó serios daños en localidad del interior de Corrientes",
+      "volanta": "FENÓMENO EL NIÑO",
+      "date": "2026-12-26T15:05:35+00:00"
+    },
     {
       "id": "e1de3fa8",
       "image": "img/e1de3fa8.png",
@@ -531,15 +540,6 @@
       "title": "PASO DE LOS LIBRES: MANTIENE CERRADO EL ACCESO A LA COSTANERA POR LA CRECIENTE DEL RÍO URUGUAY",
       "volanta": "ALERTA",
       "date": "2026-12-22T13:14:30+00:00"
-    },
-    {
-      "id": "28090460",
-      "image": "img/28090460.png",
-      "image_sha": "cdb9dcab8b40c290dcad1ab4c59ae52833aef324",
-      "url": "https://www.radiodos.com.ar/218958-penultimo-recorrido-del-ano-de-las-ferias-de-la-ciudad",
-      "title": "Penúltimo recorrido del año de las Ferias de la Ciudad",
-      "volanta": "ECONOMÍA FAMILIAR",
-      "date": "2026-12-22T12:29:05+00:00"
     }
   ]
 }
