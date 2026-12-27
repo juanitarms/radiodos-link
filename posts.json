@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T13:48:11+00:00",
+  "updated": "2026-12-27T14:23:31+00:00",
   "posts": [
+    {
+      "id": "f23df757",
+      "image": "img/f23df757.png",
+      "image_sha": "b683fa95eb9f9bea120e1f61ac615cfd19f7e3d9",
+      "url": "https://www.radiodos.com.ar/219162-monteoliva-en-corrientes-la-prioridad-son-los-evacuados-y-los-autoevacuados",
+      "title": "Monteoliva en Corrientes: \"La prioridad son los evacuados y los autoevacuados\"",
+      "volanta": "GOBIERNO NACIONAL",
+      "date": "2026-12-27T14:23:31+00:00"
+    },
     {
       "id": "0cf78d01",
       "image": "img/0cf78d01.png",
@@ -531,15 +540,6 @@
       "title": "La UNNE propone 63 experiencias de investigación para estudiantes secundarios en 2027",
       "volanta": "PASANTÍAS",
       "date": "2026-12-22T15:12:24+00:00"
-    },
-    {
-      "id": "d8686ec3",
-      "image": "img/d8686ec3.png",
-      "image_sha": "923f806e64330b5416719186e0a7fed6e5fd2652",
-      "url": "https://www.radiodos.com.ar/218973-el-estado-provincial-tomo-posesion-del-puerto-de-la-ciudad-de-corrientes",
-      "title": "El estado provincial tomó posesión del Puerto de la ciudad de Corrientes",
-      "volanta": "AVANCE",
-      "date": "2026-12-22T14:50:49+00:00"
     }
   ]
 }
