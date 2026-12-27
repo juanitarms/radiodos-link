@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T18:08:42+00:00",
+  "updated": "2026-12-27T22:06:40+00:00",
   "posts": [
+    {
+      "id": "064fb737",
+      "image": "img/064fb737.png",
+      "image_sha": "9ae751bb417bc8206a2b33d415f2312dd575157a",
+      "url": "https://www.radiodos.com.ar/219165-lcf-mandiyu-goleo-a-boca-unidos-en-el-leoncio-benitez-y-se-consagro-bicampeon-oficial",
+      "title": "LCF: Mandiyú goleó a Boca Unidos en el Leoncio Benítez y se consagró bicampeón oficial",
+      "volanta": "Fue 3 a 0",
+      "date": "2026-12-27T22:06:40+00:00"
+    },
     {
       "id": "f3d18863",
       "image": "img/f3d18863.png",
@@ -531,15 +540,6 @@
       "title": "Celina y Renato Novatti, padre e hija juntos en el básquet visitaron Deporteados",
       "volanta": "NOTA EN ESTUDIOS",
       "date": "2026-12-22T18:22:02+00:00"
-    },
-    {
-      "id": "25e32b2e",
-      "image": "img/25e32b2e.png",
-      "image_sha": "79be658ee79d4668c6c7b4a1e4e1253f9a5bce84",
-      "url": "https://www.radiodos.com.ar/218981-corrientes-suma-una-nueva-institucion-universitaria-con-foco-en-ciencias-empresariales",
-      "title": "Corrientes suma una nueva institución universitaria con foco en ciencias empresariales",
-      "volanta": "NOVEDAD",
-      "date": "2026-12-22T16:29:27+00:00"
     }
   ]
 }
