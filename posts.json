@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T13:22:52+00:00",
+  "updated": "2026-12-27T13:48:11+00:00",
   "posts": [
+    {
+      "id": "0cf78d01",
+      "image": "img/0cf78d01.png",
+      "image_sha": "165fd16b7a75182133784320624b38c7613c6826",
+      "url": "https://www.radiodos.com.ar/219161-la-creciente-del-rio-parana-no-da-tregua-en-corrientes",
+      "title": "La creciente del río Paraná no da tregua en Corrientes",
+      "volanta": "EMERGENCIA HÍDRICA",
+      "date": "2026-12-27T13:48:11+00:00"
+    },
     {
       "id": "2cacbf75",
       "image": "img/2cacbf75.png",
@@ -531,15 +540,6 @@
       "title": "El estado provincial tomó posesión del Puerto de la ciudad de Corrientes",
       "volanta": "AVANCE",
       "date": "2026-12-22T14:50:49+00:00"
-    },
-    {
-      "id": "6ce44baa",
-      "image": "img/6ce44baa.png",
-      "image_sha": "2aa610cd342d85033967b9037ee3f62a0e5ede7d",
-      "url": "https://www.radiodos.com.ar/218965-cruce-a-paraguay-habilitaron-el-paso-ayolas-ituzaingo-como-opcion-ante-el-cierre-clorinda-puerto-falcon",
-      "title": "Cruce a Paraguay: habilitaron el paso Ayolas - Ituzaingó como opción ante el cierre Clorinda-Puerto Falcón",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-22T14:19:00+00:00"
     }
   ]
 }
