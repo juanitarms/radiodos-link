@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T14:23:31+00:00",
+  "updated": "2026-12-27T15:12:53+00:00",
   "posts": [
+    {
+      "id": "4e48396a",
+      "image": "img/4e48396a.png",
+      "image_sha": "103bb190255b82609ba8d7bfd37ae7635ddbcfa9",
+      "url": "https://www.radiodos.com.ar/219163-valdes-tras-reunirse-con-funcionarios-nacionales-el-ano-que-viene-vamos-a-poder-contar-con-la-defensa-costera",
+      "title": "Valdés tras reunirse con funcionarios nacionales: \"El año que viene vamos a poder contar con la defensa costera\"",
+      "volanta": "COBERTURA RADIO DOS",
+      "date": "2026-12-27T15:12:53+00:00"
+    },
     {
       "id": "f23df757",
       "image": "img/f23df757.png",
@@ -531,15 +540,6 @@
       "title": "San Martín recibe a La Unión",
       "volanta": "LIGA NACIONAL DE BÁSQUET",
       "date": "2026-12-22T16:28:54+00:00"
-    },
-    {
-      "id": "1836375c",
-      "image": "img/1836375c.png",
-      "image_sha": "53230b82374a86d5df1a811d195c592c503c654d",
-      "url": "https://www.radiodos.com.ar/218962-la-unne-propone-63-experiencias-de-investigacion-para-estudiantes-secundarios-en-2027",
-      "title": "La UNNE propone 63 experiencias de investigación para estudiantes secundarios en 2027",
-      "volanta": "PASANTÍAS",
-      "date": "2026-12-22T15:12:24+00:00"
     }
   ]
 }
