@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T15:12:53+00:00",
+  "updated": "2026-12-27T18:08:42+00:00",
   "posts": [
+    {
+      "id": "f3d18863",
+      "image": "img/f3d18863.png",
+      "image_sha": "e387684a602994f33303abe0d1581b71ce8d089e",
+      "url": "https://www.radiodos.com.ar/219164-rey-vazquez-tenemos-que-mejorar-los-tiempos-y-brindar-respuestas-oportunas-a-la-sociedad",
+      "title": "Rey Vázquez: \"Tenemos que mejorar los tiempos y brindar respuestas oportunas a la sociedad\"",
+      "volanta": "LO BUENO, LO MALO Y LO FEO",
+      "date": "2026-12-27T18:08:42+00:00"
+    },
     {
       "id": "4e48396a",
       "image": "img/4e48396a.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes suma una nueva institución universitaria con foco en ciencias empresariales",
       "volanta": "NOVEDAD",
       "date": "2026-12-22T16:29:27+00:00"
-    },
-    {
-      "id": "e780a0b4",
-      "image": "img/e780a0b4.png",
-      "image_sha": "75dc5b0265639581976035f4e45a0ce759ac5776",
-      "url": "https://www.radiodos.com.ar/218984-san-martin-recibe-a-la-union",
-      "title": "San Martín recibe a La Unión",
-      "volanta": "LIGA NACIONAL DE BÁSQUET",
-      "date": "2026-12-22T16:28:54+00:00"
     }
   ]
 }
