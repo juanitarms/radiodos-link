@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-26T17:28:20+00:00",
+  "updated": "2026-12-27T13:22:52+00:00",
   "posts": [
+    {
+      "id": "2cacbf75",
+      "image": "img/2cacbf75.png",
+      "image_sha": "78b75dd94357850ac1b82eaaa53adc8c08179eaf",
+      "url": "https://www.radiodos.com.ar/219160-detuvieron-a-un-hombre-que-amenazaba-con-machete",
+      "title": "Detuvieron a un hombre que amenazaba con machete",
+      "volanta": "ITATÍ",
+      "date": "2026-12-27T13:22:52+00:00"
+    },
     {
       "id": "a292075f",
       "image": "img/a292075f.png",
@@ -531,15 +540,6 @@
       "title": "Cruce a Paraguay: habilitaron el paso Ayolas - Ituzaingó como opción ante el cierre Clorinda-Puerto Falcón",
       "volanta": "CRECIENTE",
       "date": "2026-12-22T14:19:00+00:00"
-    },
-    {
-      "id": "d9099498",
-      "image": "img/d9099498.png",
-      "image_sha": "951555ee622cb3e38e04ad4c916691d93336a828",
-      "url": "https://www.radiodos.com.ar/218956-alerta-yacyreta-anuncia-que-descendera-el-rio-parana-pero-preve-lluvias-significativas",
-      "title": "Alerta: Yacyretá anuncia que descenderá el río Paraná pero prevé lluvias \"significativas\"",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-22T13:41:51+00:00"
     }
   ]
 }
