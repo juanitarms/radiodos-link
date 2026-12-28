@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T20:19:02+00:00",
+  "updated": "2026-12-28T20:19:32+00:00",
   "posts": [
+    {
+      "id": "713864e8",
+      "image": "img/713864e8.png",
+      "image_sha": "88c19394df420e77063d9a4eda021b9ba23e0d21",
+      "url": "https://www.radiodos.com.ar/219214-en-curuzu-cuatia-jp-valdes-acompano-la-asuncion-de-un-nuevo-jefe-militar",
+      "title": "En Curuzú Cuatiá, JP Valdés acompañó la asunción de un nuevo jefe militar",
+      "volanta": "nuevo comandante de la 1ra División del Ejército",
+      "date": "2026-12-28T20:19:32+00:00"
+    },
     {
       "id": "f1e177a5",
       "image": "img/f1e177a5.png",
@@ -531,15 +540,6 @@
       "title": "Diego Leuco y Sofi Martínez se reconciliaron: \"Decidieron volver a apostar al amor\"",
       "volanta": "AL FIN",
       "date": "2026-12-23T13:24:51+00:00"
-    },
-    {
-      "id": "55be46dd",
-      "image": "img/55be46dd.png",
-      "image_sha": "51b61271d36c62de00a1e1c49f513a3f743ea2a9",
-      "url": "https://www.radiodos.com.ar/219028-papa-noel-ahora-viene-de-asia-record-de-compras-a-china-para-regalar-en-navidad",
-      "title": "Papá Noel ahora viene de Asia: récord de compras a China para regalar en Navidad",
-      "volanta": "APLICACIONES",
-      "date": "2026-12-23T12:57:19+00:00"
     }
   ]
 }
