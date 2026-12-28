@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:53:54+00:00",
+  "updated": "2026-12-28T21:54:33+00:00",
   "posts": [
+    {
+      "id": "6dce33e4",
+      "image": "img/6dce33e4.png",
+      "image_sha": "7b911375a86f91ecc5a6996ffdc19abda2694b02",
+      "url": "https://www.radiodos.com.ar/219221-la-pena-de-velez-en-corrientes-lanzo-una-colecta-solidaria-para-asistir-a-los-inundados",
+      "title": "La Peña de Vélez en Corrientes lanzó una colecta solidaria para asistir a los inundados",
+      "volanta": "El Fortín es familia",
+      "date": "2026-12-28T21:54:33+00:00"
+    },
     {
       "id": "fc92443a",
       "image": "img/fc92443a.png",
@@ -531,15 +540,6 @@
       "title": "Femicidio: mató a su pareja, escondió el cuerpo en un pozo ciego e intentó suicidarse",
       "volanta": "DOCK SUD",
       "date": "2026-12-23T18:04:23+00:00"
-    },
-    {
-      "id": "1f77d16c",
-      "image": "img/1f77d16c.png",
-      "image_sha": "1e55bf56f1616e9b6992fa8a92ba87c83753897a",
-      "url": "https://www.radiodos.com.ar/219053-andis-diego-spagnuolo-vuelve-a-ser-citado-a-indagatoria",
-      "title": "ANDIS: Diego Spagnuolo vuelve a ser citado a indagatoria",
-      "volanta": "CAUSA ABIERTA",
-      "date": "2026-12-23T17:02:07+00:00"
     }
   ]
 }
