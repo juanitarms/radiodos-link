@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T16:52:20+00:00",
+  "updated": "2026-12-28T17:49:50+00:00",
   "posts": [
+    {
+      "id": "6c492263",
+      "image": "img/6c492263.png",
+      "image_sha": "e3c6512ffeff091825e551a26d2231ecc87c346a",
+      "url": "https://www.radiodos.com.ar/219212-comunicado-de-cancilleria-la-argentina-reafirma-su-apoyo-a-la-libertad-del-pueblo-cubano",
+      "title": "Comunicado de Cancillería: \"La Argentina reafirma su apoyo a la libertad del pueblo cubano\"",
+      "volanta": "CONFLICTO",
+      "date": "2026-12-28T17:49:50+00:00"
+    },
     {
       "id": "072164eb",
       "image": "img/072164eb.png",
@@ -531,15 +540,6 @@
       "title": "Un apostador de Monte Caseros ganó más de $178 millones en la Poceada",
       "volanta": "NUEVO MILLONARIO",
       "date": "2026-12-23T11:50:44+00:00"
-    },
-    {
-      "id": "69adb318",
-      "image": "img/69adb318.png",
-      "image_sha": "5f274e060f11449b955ef83021c3c6f4739e710f",
-      "url": "https://www.radiodos.com.ar/219016-inundaciones-en-corrientes-se-incrementa-la-cantidad-de-evacuados-y-familias-afectadas-en-varias-localidades",
-      "title": "Inundaciones en Corrientes: se incrementa la cantidad de evacuados y familias afectadas en varias localidades",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-23T11:10:35+00:00"
     }
   ]
 }
