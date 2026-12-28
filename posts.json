@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:53:12+00:00",
+  "updated": "2026-12-28T21:53:54+00:00",
   "posts": [
+    {
+      "id": "fc92443a",
+      "image": "img/fc92443a.png",
+      "image_sha": "fb5908900faaeb12944213536b8429417b8843a1",
+      "url": "https://www.radiodos.com.ar/219222-corrientes-registro-la-mayor-caida-del-pais-en-ventas-de-supermercados-durante-octubre",
+      "title": "Corrientes registró la mayor caída del país en ventas de supermercados durante octubre",
+      "volanta": "crisis",
+      "date": "2026-12-28T21:53:54+00:00"
+    },
     {
       "id": "93efc50f",
       "image": "img/93efc50f.png",
@@ -531,15 +540,6 @@
       "title": "ANDIS: Diego Spagnuolo vuelve a ser citado a indagatoria",
       "volanta": "CAUSA ABIERTA",
       "date": "2026-12-23T17:02:07+00:00"
-    },
-    {
-      "id": "644d2ef0",
-      "image": "img/644d2ef0.png",
-      "image_sha": "f6bf42a049588fd2a8c304ccc8d91c64f80bc059",
-      "url": "https://www.radiodos.com.ar/219041-ordenan-reducir-a-500-cabezas-de-ganado-de-un-feedlot-y-restringir-el-ingreso-de-nuevos-animales",
-      "title": "Ordenan reducir a 500 cabezas de ganado de un feedlot y restringir el ingreso de nuevos animales",
-      "volanta": "PODER JUDICIAL",
-      "date": "2026-12-23T16:32:20+00:00"
     }
   ]
 }
