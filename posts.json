@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:51:43+00:00",
+  "updated": "2026-12-28T21:52:30+00:00",
   "posts": [
+    {
+      "id": "0962f5b4",
+      "image": "img/0962f5b4.png",
+      "image_sha": "b891810c81d4f1b2a9452067d99c564f7c74cbd7",
+      "url": "https://www.radiodos.com.ar/219217-claudio-polich-en-la-dos-la-situacion-es-compleja-en-extrema-pero-estamos-preparados-para-afrontarla",
+      "title": "Claudio Polich en La Dos: \"La situación es compleja en extrema, pero estamos preparados para afrontarla\"",
+      "volanta": "NOTA EN ESTUDIOS",
+      "date": "2026-12-28T21:52:30+00:00"
+    },
     {
       "id": "90392d0f",
       "image": "img/90392d0f.png",
@@ -531,15 +540,6 @@
       "title": "Con precios reducidos, están vigentes las Canastas Navideña y Porá 2026",
       "volanta": "TRADICIONAL PROMOCIÓN OFICIAL",
       "date": "2026-12-23T15:11:42+00:00"
-    },
-    {
-      "id": "80611eff",
-      "image": "img/80611eff.png",
-      "image_sha": "e6c3d96818a0a8e8f930a1c43ef75e22a3b070b0",
-      "url": "https://www.radiodos.com.ar/219037-el-mano-a-mano-entre-javier-milei-y-pedro-rosemblat-hora-lugar-temario-y-condiciones-impuestas",
-      "title": "El mano a mano entre Javier Milei y Pedro Rosemblat: hora, lugar, temario y condiciones impuestas",
-      "volanta": "MUY ESPERADO",
-      "date": "2026-12-23T14:42:12+00:00"
     }
   ]
 }
