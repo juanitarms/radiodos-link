@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T20:20:06+00:00",
+  "updated": "2026-12-28T20:42:02+00:00",
   "posts": [
+    {
+      "id": "6cb9c38e",
+      "image": "img/6cb9c38e.png",
+      "image_sha": "4dc15b8af5696192d2564b79c5491d9f6110c1ea",
+      "url": "https://www.radiodos.com.ar/219216-la-iglesia-creo-una-mesa-tecnica-para-acompanar-la-reglamentacion-contra-la-ludopatia-y-apuestas-online",
+      "title": "La Iglesia creó una mesa técnica para acompañar la reglamentación contra la ludopatía y apuestas online",
+      "volanta": "cuidado integral",
+      "date": "2026-12-28T20:42:02+00:00"
+    },
     {
       "id": "a0286975",
       "image": "img/a0286975.png",
@@ -531,15 +540,6 @@
       "title": "La Joaqui tuvo que irse de imprevisto del casamiento de Tini Stoessel y Rodrigo De Paul: qué le pasó",
       "volanta": "¿QUÉ PASÓ?",
       "date": "2026-12-23T14:22:47+00:00"
-    },
-    {
-      "id": "6492cc81",
-      "image": "img/6492cc81.png",
-      "image_sha": "e6e5dcf0801a756ef184c47671803d768fa97fb4",
-      "url": "https://www.radiodos.com.ar/219039-griffin-el-equipo-esta-yendo-en-una-buena-direccion",
-      "title": "Griffin: \"El equipo está yendo en una buena dirección\"",
-      "volanta": "Liga Nacional de Básquet",
-      "date": "2026-12-23T13:45:50+00:00"
     }
   ]
 }
