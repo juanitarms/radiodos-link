@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-27T22:06:40+00:00",
+  "updated": "2026-12-28T00:05:24+00:00",
   "posts": [
+    {
+      "id": "3986deaf",
+      "image": "img/3986deaf.png",
+      "image_sha": "e0d0876d65ecb12f8f3a58db0e82bb4176b8bcca",
+      "url": "https://www.radiodos.com.ar/219166-escribio-a-messi-por-las-inundaciones-en-paso-de-la-patria-y-le-respondieron-mami-me-leyo",
+      "title": "Escribió a Messi por las inundaciones en Paso de la Patria y le respondieron: \"Mami, me leyó\"",
+      "volanta": "NOTICIAS",
+      "date": "2026-12-28T00:05:24+00:00"
+    },
     {
       "id": "064fb737",
       "image": "img/064fb737.png",
@@ -531,15 +540,6 @@
       "title": "La Corte Suprema falló contra Gildo Insfrán y no podrá presentarse como candidato a gobernador de Formosa",
       "volanta": "JUSTICIA",
       "date": "2026-12-22T18:22:38+00:00"
-    },
-    {
-      "id": "f6b87aaf",
-      "image": "img/f6b87aaf.png",
-      "image_sha": "b3a5d5e1dd4c53950b4dda57f352ee1d9a5367c5",
-      "url": "https://www.radiodos.com.ar/218996-celina-y-renato-novatti-padre-e-hija-juntos-en-el-basquet-visitaron-deporteados",
-      "title": "Celina y Renato Novatti, padre e hija juntos en el básquet visitaron Deporteados",
-      "volanta": "NOTA EN ESTUDIOS",
-      "date": "2026-12-22T18:22:02+00:00"
     }
   ]
 }
