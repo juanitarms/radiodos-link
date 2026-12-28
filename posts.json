@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:54:33+00:00",
+  "updated": "2026-12-28T21:55:06+00:00",
   "posts": [
+    {
+      "id": "60fb7f3b",
+      "image": "img/60fb7f3b.png",
+      "image_sha": "32382950505453b5d7b998d2e433ebed29eed786",
+      "url": "https://www.radiodos.com.ar/219220-amet-solicita-que-educacion-prorrogue-los-plazos-para-entregar-documentacion-y-habilite-la-via-digital",
+      "title": "AMET solicita que Educación prorrogue los plazos para entregar documentación y habilite la vía digital",
+      "volanta": "EN EL CONTEXTO DE INUNDACIONES",
+      "date": "2026-12-28T21:55:06+00:00"
+    },
     {
       "id": "6dce33e4",
       "image": "img/6dce33e4.png",
@@ -531,15 +540,6 @@
       "title": "La pobreza alcanza a casi el 40 por ciento de la población urbana del país, según la Universidad Di Tella",
       "volanta": "CRISIS",
       "date": "2026-12-23T18:38:34+00:00"
-    },
-    {
-      "id": "b71b2f1f",
-      "image": "img/b71b2f1f.png",
-      "image_sha": "c6138fd9e3c09f3ab46cb4ade7cec5feba9b137a",
-      "url": "https://www.radiodos.com.ar/219054-femicidio-mato-a-su-pareja-escondio-el-cuerpo-en-un-pozo-ciego-e-intento-suicidarse",
-      "title": "Femicidio: mató a su pareja, escondió el cuerpo en un pozo ciego e intentó suicidarse",
-      "volanta": "DOCK SUD",
-      "date": "2026-12-23T18:04:23+00:00"
     }
   ]
 }
