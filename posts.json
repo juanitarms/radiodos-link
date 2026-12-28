@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T10:20:08+00:00",
+  "updated": "2026-12-28T10:43:11+00:00",
   "posts": [
+    {
+      "id": "16b03f99",
+      "image": "img/16b03f99.png",
+      "image_sha": "26959a354d287e1a1367f9441df46444eeba4de3",
+      "url": "https://www.radiodos.com.ar/219170-inundacion-en-la-ciudad-mas-de-mil-autoevacuados-y-un-barrio-sin-luz",
+      "title": "Inundación en la ciudad: más de mil autoevacuados y un barrio sin luz",
+      "volanta": "CRECIENTE",
+      "date": "2026-12-28T10:43:11+00:00"
+    },
     {
       "id": "82c4697f",
       "image": "img/82c4697f.png",
@@ -531,15 +540,6 @@
       "title": "Desbordó el río Santa Lucía y ya hay una familia evacuada en localidad del interior de Corrientes",
       "volanta": "FENOMENO DEL NIÑO",
       "date": "2026-12-22T20:03:32+00:00"
-    },
-    {
-      "id": "e30e2dc3",
-      "image": "img/e30e2dc3.png",
-      "image_sha": "3bc9d60037fea7bb08bb429b7f6f9d27683bec5a",
-      "url": "https://www.radiodos.com.ar/218998-el-agua-del-rio-parana-comenzo-a-llegar-a-la-plaza-principal-de-paso-de-la-patria",
-      "title": "El agua del río Paraná comenzó a llegar a la plaza principal de Paso de la Patria",
-      "volanta": "IMPRESIONANTE",
-      "date": "2026-12-22T20:03:00+00:00"
     }
   ]
 }
