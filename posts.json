@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T11:13:36+00:00",
+  "updated": "2026-12-28T12:13:00+00:00",
   "posts": [
+    {
+      "id": "d792c182",
+      "image": "img/d792c182.png",
+      "image_sha": "b45d26c1ca9403f0a9a380683146436c2811bfc8",
+      "url": "https://www.radiodos.com.ar/219177-chaco-buscan-a-una-mujer-y-dos-ninos-que-desaparecieron-en-medio-de-la-crecida-del-rio-parana",
+      "title": "Chaco: buscan a una mujer y dos niños que desaparecieron en medio de la crecida del río Paraná",
+      "volanta": "DESASTRE",
+      "date": "2026-12-28T12:13:00+00:00"
+    },
     {
       "id": "797249d1",
       "image": "img/797249d1.png",
@@ -531,15 +540,6 @@
       "title": "José Pereyra: \"No soy un escritor nato, encontrar palabras lindas y poéticas es todo un desafío\"",
       "volanta": "De los números a las letras",
       "date": "2026-12-22T20:19:36+00:00"
-    },
-    {
-      "id": "09331333",
-      "image": "img/09331333.png",
-      "image_sha": "9e29cfe4eef564cd16f8e4fdd8f6ea53b151f7df",
-      "url": "https://www.radiodos.com.ar/219000-goya-enorme-arbol-cayo-sobre-un-puesto-de-la-feria-en-la-plaza-principal",
-      "title": "Goya: enorme árbol cayó sobre un puesto de la feria en la plaza principal",
-      "volanta": "PUSO SER UNA TRAGEDIA",
-      "date": "2026-12-22T20:04:11+00:00"
     }
   ]
 }
