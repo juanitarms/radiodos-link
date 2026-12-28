@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T10:43:11+00:00",
+  "updated": "2026-12-28T11:13:36+00:00",
   "posts": [
+    {
+      "id": "797249d1",
+      "image": "img/797249d1.png",
+      "image_sha": "475f0168c48cb4d4bef5232ca87d92a5963ae03e",
+      "url": "https://www.radiodos.com.ar/219171-corrientes-alerta-amarilla-por-tormentas-fuertes-en-todo-el-territorio-provincial",
+      "title": "Corrientes: alerta amarilla por tormentas fuertes en todo el territorio provincial",
+      "volanta": "PRONÓSTICO",
+      "date": "2026-12-28T11:13:36+00:00"
+    },
     {
       "id": "16b03f99",
       "image": "img/16b03f99.png",
@@ -531,15 +540,6 @@
       "title": "Goya: enorme árbol cayó sobre un puesto de la feria en la plaza principal",
       "volanta": "PUSO SER UNA TRAGEDIA",
       "date": "2026-12-22T20:04:11+00:00"
-    },
-    {
-      "id": "d8451a60",
-      "image": "img/d8451a60.png",
-      "image_sha": "4dbb8fbe305b65251b994e821390f63aba4ab469",
-      "url": "https://www.radiodos.com.ar/219001-desbordo-el-rio-santa-lucia-y-ya-hay-una-familia-evacuada-en-localidad-del-interior-de-corrientes",
-      "title": "Desbordó el río Santa Lucía y ya hay una familia evacuada en localidad del interior de Corrientes",
-      "volanta": "FENOMENO DEL NIÑO",
-      "date": "2026-12-22T20:03:32+00:00"
     }
   ]
 }
