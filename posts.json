@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T14:44:12+00:00",
+  "updated": "2026-12-28T14:55:47+00:00",
   "posts": [
+    {
+      "id": "931a5f91",
+      "image": "img/931a5f91.png",
+      "image_sha": "e9b32b26a32a92a08c60ac3035a162a0bc974f01",
+      "url": "https://www.radiodos.com.ar/219198-sorpresa-en-la-nueva-serie-de-harry-potter-la-figurita-de-diego-maradona-y-la-pelota-del-mundial-78",
+      "title": "Sorpresa en la nueva serie de Harry Potter: la figurita de Diego Maradona y la pelota del Mundial 78",
+      "volanta": "RECUERDO",
+      "date": "2026-12-28T14:55:47+00:00"
+    },
     {
       "id": "65e61b79",
       "image": "img/65e61b79.png",
@@ -531,15 +540,6 @@
       "title": "Reconocido exfutbolista reveló que tuvo un romance con la vicepresidenta Victoria Villarruel: \"Fue una linda relación\"",
       "volanta": "sorpresa",
       "date": "2026-12-22T22:38:38+00:00"
-    },
-    {
-      "id": "43752bd9",
-      "image": "img/43752bd9.png",
-      "image_sha": "54dd378535d3e2d89d472e4652cc370f3e47cbb5",
-      "url": "https://www.radiodos.com.ar/219006-lanzan-colecta-para-preparar-400-porciones-de-arroz-con-pollo-para-los-afectadas-por-inundaciones",
-      "title": "Lanzan colecta para preparar 400 porciones de arroz con pollo para los afectadas por inundaciones",
-      "volanta": "Navidad SOLIDARIA",
-      "date": "2026-12-22T22:38:05+00:00"
     }
   ]
 }
