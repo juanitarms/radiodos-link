@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:52:30+00:00",
+  "updated": "2026-12-28T21:53:12+00:00",
   "posts": [
+    {
+      "id": "93efc50f",
+      "image": "img/93efc50f.png",
+      "image_sha": "70b096609417a638d30ced8af374352541d51e0a",
+      "url": "https://www.radiodos.com.ar/219219-rechazan-la-prision-preventiva-para-el-conductor-acusado-de-matar-a-dos-jovenes-en-la-ruta-27",
+      "title": "Rechazan la prisión preventiva para el conductor acusado de matar a dos jóvenes en la Ruta 27",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-28T21:53:12+00:00"
+    },
     {
       "id": "0962f5b4",
       "image": "img/0962f5b4.png",
@@ -531,15 +540,6 @@
       "title": "Ordenan reducir a 500 cabezas de ganado de un feedlot y restringir el ingreso de nuevos animales",
       "volanta": "PODER JUDICIAL",
       "date": "2026-12-23T16:32:20+00:00"
-    },
-    {
-      "id": "f1a99c13",
-      "image": "img/f1a99c13.png",
-      "image_sha": "83419b9088ac8818865687620c57c4efa7bda269",
-      "url": "https://www.radiodos.com.ar/219044-con-precios-reducidos-estan-vigentes-las-canastas-navidena-y-pora-2026",
-      "title": "Con precios reducidos, están vigentes las Canastas Navideña y Porá 2026",
-      "volanta": "TRADICIONAL PROMOCIÓN OFICIAL",
-      "date": "2026-12-23T15:11:42+00:00"
     }
   ]
 }
