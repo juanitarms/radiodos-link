@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T14:22:19+00:00",
+  "updated": "2026-12-28T14:44:12+00:00",
   "posts": [
+    {
+      "id": "65e61b79",
+      "image": "img/65e61b79.png",
+      "image_sha": "e01dc7413befd9667630c8210e459cfb38c0fa7e",
+      "url": "https://www.radiodos.com.ar/219205-inundaciones-por-el-nino-en-argentina-superan-los-18000-afectados-y-avanzan-hacia-el-sur",
+      "title": "Inundaciones por El Niño en Argentina superan los 18.000 afectados y avanzan hacia el sur",
+      "volanta": "CRECIENTE DE RÍOS",
+      "date": "2026-12-28T14:44:12+00:00"
+    },
     {
       "id": "bc3a30fd",
       "image": "img/bc3a30fd.png",
@@ -531,15 +540,6 @@
       "title": "Lanzan colecta para preparar 400 porciones de arroz con pollo para los afectadas por inundaciones",
       "volanta": "Navidad SOLIDARIA",
       "date": "2026-12-22T22:38:05+00:00"
-    },
-    {
-      "id": "2e654c11",
-      "image": "img/2e654c11.png",
-      "image_sha": "7911afb08d878ca0a9563e86abce78644ccf3a10",
-      "url": "https://www.radiodos.com.ar/219002-la-camara-de-diputados-de-la-nacion-convirtio-en-ley-el-nuevo-regimen-de-cabotaje-y-marina-mercante",
-      "title": "La Cámara de Diputados de la Nación convirtió en ley el nuevo Régimen de Cabotaje y Marina Mercante",
-      "volanta": "ADELANTO",
-      "date": "2026-12-22T22:37:34+00:00"
     }
   ]
 }
