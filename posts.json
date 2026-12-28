@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T14:08:23+00:00",
+  "updated": "2026-12-28T14:22:19+00:00",
   "posts": [
+    {
+      "id": "bc3a30fd",
+      "image": "img/bc3a30fd.png",
+      "image_sha": "e48af3752043821a87475ec8bbbfcf6f3e411801",
+      "url": "https://www.radiodos.com.ar/219203-cristina-kirchner-cruzo-a-donald-trump-por-el-ataque-a-cuba-intenta-privarnos-del-sentido-comun",
+      "title": "Cristina Kirchner cruzó a Donald Trump por el ataque a Cuba: \"Intenta privarnos del sentido común\"",
+      "volanta": "REDES SOCIALES",
+      "date": "2026-12-28T14:22:19+00:00"
+    },
     {
       "id": "8097e44e",
       "image": "img/8097e44e.png",
@@ -531,15 +540,6 @@
       "title": "La Cámara de Diputados de la Nación convirtió en ley el nuevo Régimen de Cabotaje y Marina Mercante",
       "volanta": "ADELANTO",
       "date": "2026-12-22T22:37:34+00:00"
-    },
-    {
-      "id": "7bbfe96c",
-      "image": "img/7bbfe96c.png",
-      "image_sha": "49e2a39d441b52ec86a3f375c402a56859addea2",
-      "url": "https://www.radiodos.com.ar/219005-el-consumo-masivo-se-mantuvo-al-alza-por-segundo-mes-consecutivo",
-      "title": "El consumo masivo se mantuvo al alza por segundo mes consecutivo",
-      "volanta": "DATOS OFICIALES",
-      "date": "2026-12-22T22:37:01+00:00"
     }
   ]
 }
