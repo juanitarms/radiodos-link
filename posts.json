@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T12:13:00+00:00",
+  "updated": "2026-12-28T13:01:43+00:00",
   "posts": [
+    {
+      "id": "3c877a2b",
+      "image": "img/3c877a2b.png",
+      "image_sha": "8a84dc78be6cd8ff46b8b612561654a5fb79036a",
+      "url": "https://www.radiodos.com.ar/219179-prefectura-refuerza-la-asistencia-frente-a-la-crecida-alimentos-agua-y-rescates-en-el-litoral",
+      "title": "Prefectura refuerza la asistencia frente a la crecida: alimentos, agua y rescates en el Litoral",
+      "volanta": "FENÓMENO DE EL NIÑO",
+      "date": "2026-12-28T13:01:43+00:00"
+    },
     {
       "id": "d792c182",
       "image": "img/d792c182.png",
@@ -531,15 +540,6 @@
       "title": "Otra cadena de electrodomésticos cierra en Corrientes y habría más de un centenar de despedidos",
       "volanta": "DESASTRE",
       "date": "2026-12-22T22:35:11+00:00"
-    },
-    {
-      "id": "661bf9ec",
-      "image": "img/661bf9ec.png",
-      "image_sha": "0ea765f57b658aaca39f6c0bbe7957abf5855c92",
-      "url": "https://www.radiodos.com.ar/218997-jose-pereyra-no-soy-un-escritor-nato-encontrar-palabras-lindas-y-poeticas-es-todo-un-desafio",
-      "title": "José Pereyra: \"No soy un escritor nato, encontrar palabras lindas y poéticas es todo un desafío\"",
-      "volanta": "De los números a las letras",
-      "date": "2026-12-22T20:19:36+00:00"
     }
   ]
 }
