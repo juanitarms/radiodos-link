@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T00:05:24+00:00",
+  "updated": "2026-12-28T10:20:08+00:00",
   "posts": [
+    {
+      "id": "82c4697f",
+      "image": "img/82c4697f.png",
+      "image_sha": "3d91fc39ceb0d7bceaf1ac10da43b018a41809ca",
+      "url": "https://www.radiodos.com.ar/219169-zona-del-puerto-de-corrientes-inhabilitaron-el-transito-en-un-tramo-de-avenida-vera",
+      "title": "Zona del puerto de Corrientes: inhabilitaron el tránsito en un tramo de avenida Vera",
+      "volanta": "INUNDACIONES",
+      "date": "2026-12-28T10:20:08+00:00"
+    },
     {
       "id": "3986deaf",
       "image": "img/3986deaf.png",
@@ -531,15 +540,6 @@
       "title": "El agua del río Paraná comenzó a llegar a la plaza principal de Paso de la Patria",
       "volanta": "IMPRESIONANTE",
       "date": "2026-12-22T20:03:00+00:00"
-    },
-    {
-      "id": "d451e0e5",
-      "image": "img/d451e0e5.png",
-      "image_sha": "78ce129d14e2d020d4036bd77ed37b64568d276c",
-      "url": "https://www.radiodos.com.ar/218995-la-corte-suprema-fallo-contra-gildo-insfran-y-no-podra-presentarse-como-candidato-a-gobernador-de-formosa",
-      "title": "La Corte Suprema falló contra Gildo Insfrán y no podrá presentarse como candidato a gobernador de Formosa",
-      "volanta": "JUSTICIA",
-      "date": "2026-12-22T18:22:38+00:00"
     }
   ]
 }
