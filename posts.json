@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T17:50:32+00:00",
+  "updated": "2026-12-28T20:19:02+00:00",
   "posts": [
+    {
+      "id": "f1e177a5",
+      "image": "img/f1e177a5.png",
+      "image_sha": "a1988cf39594dd8b4d4100d0fb8d6dab190fd1e1",
+      "url": "https://www.radiodos.com.ar/219215-salud-publica-de-corrientes-recuerda-medidas-de-prevencion-ante-alacranes-y-ofidios",
+      "title": "Salud Pública de Corrientes recuerda medidas de prevención ante alacranes y ofidios",
+      "volanta": "DE INTERES",
+      "date": "2026-12-28T20:19:02+00:00"
+    },
     {
       "id": "4277d939",
       "image": "img/4277d939.png",
@@ -531,15 +540,6 @@
       "title": "Papá Noel ahora viene de Asia: récord de compras a China para regalar en Navidad",
       "volanta": "APLICACIONES",
       "date": "2026-12-23T12:57:19+00:00"
-    },
-    {
-      "id": "07ba8429",
-      "image": "img/07ba8429.png",
-      "image_sha": "cbc134e6ffc5baecfb60c2521f51bea808278526",
-      "url": "https://www.radiodos.com.ar/219023-corrientes-salio-al-patio-de-su-casa-y-fue-mordido-por-una-yarara",
-      "title": "Corrientes: salió al patio de su casa y fue mordido por una yarará",
-      "volanta": "SORPRESA",
-      "date": "2026-12-23T12:15:56+00:00"
     }
   ]
 }
