@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:55:06+00:00",
+  "updated": "2026-12-28T21:56:13+00:00",
   "posts": [
+    {
+      "id": "2da2a91c",
+      "image": "img/2da2a91c.png",
+      "image_sha": "238ef611653c087ad811042dbc194b2abfd7e3b8",
+      "url": "https://www.radiodos.com.ar/219223-la-confianza-en-el-gobierno-cayo-47-en-diciembre-y-retrocedio-a-194-puntos",
+      "title": "La confianza en el Gobierno cayó 4,7% en diciembre y retrocedió a 1,94 puntos",
+      "volanta": "informe",
+      "date": "2026-12-28T21:56:13+00:00"
+    },
     {
       "id": "60fb7f3b",
       "image": "img/60fb7f3b.png",
@@ -531,15 +540,6 @@
       "title": "Paraguay declaró la catástrofe climática por El Niño: al menos 26 muertos y más de 42.000 familias afectadas",
       "volanta": "catástrofe",
       "date": "2026-12-23T20:59:53+00:00"
-    },
-    {
-      "id": "7c62147f",
-      "image": "img/7c62147f.png",
-      "image_sha": "596c2f88bf04eb3b8c4eebabc015225e4fa40f8b",
-      "url": "https://www.radiodos.com.ar/219049-la-pobreza-alcanza-a-casi-el-40-por-ciento-de-la-poblacion-urbana-del-pais-segun-la-universidad-di-tella",
-      "title": "La pobreza alcanza a casi el 40 por ciento de la población urbana del país, según la Universidad Di Tella",
-      "volanta": "CRISIS",
-      "date": "2026-12-23T18:38:34+00:00"
     }
   ]
 }
