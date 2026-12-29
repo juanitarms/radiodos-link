@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T17:41:53+00:00",
+  "updated": "2026-12-29T20:43:13+00:00",
   "posts": [
+    {
+      "id": "e753056d",
+      "image": "img/e753056d.png",
+      "image_sha": "f8c6e1f5713e727cb5959e8206950f323c21740c",
+      "url": "https://www.radiodos.com.ar/219275-el-gobierno-de-corrientes-lleva-asistencia-y-elementos-esenciales-a-familias-de-san-isidro",
+      "title": "El Gobierno de Corrientes lleva asistencia y elementos esenciales a familias de San Isidro",
+      "volanta": "EMERGENCIA",
+      "date": "2026-12-29T20:43:13+00:00"
+    },
     {
       "id": "353f74f3",
       "image": "img/353f74f3.png",
@@ -531,15 +540,6 @@
       "title": "Una familia realiza meriendas solidarias para los vecinos afectados por la crecida",
       "volanta": "Paso de la Patria",
       "date": "2026-12-24T21:12:42+00:00"
-    },
-    {
-      "id": "f3ec08dd",
-      "image": "img/f3ec08dd.png",
-      "image_sha": "ce74538b8cf408a7beece703ec48d766aec057d3",
-      "url": "https://www.radiodos.com.ar/219095-angel-de-brito-se-despidio-de-lam-despues-de-10-anos-hoy-termino",
-      "title": "Ángel de Brito se despidió de LAM después de 10 años: \"Hoy termino\"",
-      "volanta": "SORPRESA",
-      "date": "2026-12-24T16:53:10+00:00"
     }
   ]
 }
