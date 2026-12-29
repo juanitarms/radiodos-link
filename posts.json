@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T23:02:55+00:00",
+  "updated": "2026-12-29T23:03:39+00:00",
   "posts": [
+    {
+      "id": "3e4665c6",
+      "image": "img/3e4665c6.png",
+      "image_sha": "bc219d73db90dacf338ed1990f3fb77cf663e61c",
+      "url": "https://www.radiodos.com.ar/219280-buscan-reformar-el-codigo-civil-para-reconocer-a-los-animales-como-sujetos-de-derecho",
+      "title": "Buscan reformar el Código Civil para reconocer a los animales como sujetos de derecho",
+      "volanta": "iniciativa",
+      "date": "2026-12-29T23:03:39+00:00"
+    },
     {
       "id": "b9e35294",
       "image": "img/b9e35294.png",
@@ -531,15 +540,6 @@
       "title": "Una localidad correntina rozó los 50°C de térmica",
       "volanta": "NAVIDAD CALIENTE",
       "date": "2026-12-25T22:05:07+00:00"
-    },
-    {
-      "id": "c1289f8c",
-      "image": "img/c1289f8c.png",
-      "image_sha": "e8b0f888405e2c4c723d1519f3f5a901216e2871",
-      "url": "https://www.radiodos.com.ar/219115-tras-choque-entre-dos-vehiculos-una-mujer-herida-y-un-auto-volcado",
-      "title": "Tras choque entre dos vehículos: una mujer herida y un auto volcado",
-      "volanta": "CURUZÚ CUATIÁ",
-      "date": "2026-12-25T22:04:38+00:00"
     }
   ]
 }
