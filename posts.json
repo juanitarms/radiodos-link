@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T10:36:34+00:00",
+  "updated": "2026-12-29T10:49:46+00:00",
   "posts": [
+    {
+      "id": "5f27917f",
+      "image": "img/5f27917f.png",
+      "image_sha": "bd666eb9c731955fd929761f6cbd9a1313daf8fe",
+      "url": "https://www.radiodos.com.ar/219231-un-policia-alcoholizado-protagonizo-un-siniestro-vial",
+      "title": "Un policía alcoholizado protagonizó un siniestro vial",
+      "volanta": "MERCEDES",
+      "date": "2026-12-29T10:49:46+00:00"
+    },
     {
       "id": "af06baa0",
       "image": "img/af06baa0.png",
@@ -531,15 +540,6 @@
       "title": "San Lorenzo inaugura un mural en homenaje a José Manuel \"Flaco\" López con su presencia",
       "volanta": "Vierne 25 a las 20 horas",
       "date": "2026-12-23T21:05:20+00:00"
-    },
-    {
-      "id": "8ad73841",
-      "image": "img/8ad73841.png",
-      "image_sha": "956c76d45f6409e839b5408ec5ce05e8e7f66c22",
-      "url": "https://www.radiodos.com.ar/219062-una-localidad-correntina-rozo-los-50-grados-de-sensacion-termica",
-      "title": "Una localidad correntina rozó los 50 grados de sensación térmica",
-      "volanta": "calor extremo",
-      "date": "2026-12-23T21:01:51+00:00"
     }
   ]
 }
