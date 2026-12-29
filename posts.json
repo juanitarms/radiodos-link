@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T11:09:15+00:00",
+  "updated": "2026-12-29T11:51:12+00:00",
   "posts": [
+    {
+      "id": "5b672e1d",
+      "image": "img/5b672e1d.png",
+      "image_sha": "b7db9931065417b5057bfead0ee8221a276fb87d",
+      "url": "https://www.radiodos.com.ar/219235-efectuaron-disparos-contra-inspectores-de-transito-en-corrientes",
+      "title": "Efectuaron disparos contra inspectores de Tránsito en Corrientes",
+      "volanta": "COMISARIA 16",
+      "date": "2026-12-29T11:51:12+00:00"
+    },
     {
       "id": "9e514ace",
       "image": "img/9e514ace.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: pronostican temperaturas extremas y una Nochebuena con mucho calor",
       "volanta": "CLIMA",
       "date": "2026-12-24T11:47:13+00:00"
-    },
-    {
-      "id": "65b667e9",
-      "image": "img/65b667e9.png",
-      "image_sha": "afd4117d64c209370bf16becb5a4dff6ffa3946b",
-      "url": "https://www.radiodos.com.ar/219066-violento-ataque-a-una-joven-para-robarle-un-celular-fueron-detenidos",
-      "title": "Violento ataque a una joven para robarle un celular: fueron detenidos",
-      "volanta": "B°Pirayuí",
-      "date": "2026-12-24T11:33:53+00:00"
     }
   ]
 }
