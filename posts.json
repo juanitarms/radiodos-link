@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T14:59:50+00:00",
+  "updated": "2026-12-29T16:36:36+00:00",
   "posts": [
+    {
+      "id": "1ccb570d",
+      "image": "img/1ccb570d.png",
+      "image_sha": "8d18764a4c67233a7b0f24aecc961e45775dd5a6",
+      "url": "https://www.radiodos.com.ar/219271-pago-anual-anticipado-2027-los-contribuyentes-podran-acceder-a-descuentos-de-hasta-el-43",
+      "title": "Pago Anual Anticipado 2027: los contribuyentes podrán acceder a descuentos de hasta el 43%",
+      "volanta": "IMPORTANTES BENEFICIOS",
+      "date": "2026-12-29T16:36:36+00:00"
+    },
     {
       "id": "c38f96e9",
       "image": "img/c38f96e9.png",
@@ -531,15 +540,6 @@
       "title": "Alerta por la aparición de alacranes debido al calor: qué hacer si pican a una persona",
       "volanta": "En el AMBA",
       "date": "2026-12-24T14:33:24+00:00"
-    },
-    {
-      "id": "59d494e6",
-      "image": "img/59d494e6.png",
-      "image_sha": "53848d38edc928ba1d9ff74ab1e52c5ee0030c25",
-      "url": "https://www.radiodos.com.ar/219085-el-municipio-realiza-tareas-para-fortalecer-la-defensa-del-parque-mitre-y-mitigar-el-impacto-del-agua",
-      "title": "El Municipio realiza tareas para fortalecer la defensa del Parque Mitre y mitigar el impacto del agua",
-      "volanta": "MEJOR INFRAESTRUCTURA",
-      "date": "2026-12-24T13:47:22+00:00"
     }
   ]
 }
