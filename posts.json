@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-28T21:56:13+00:00",
+  "updated": "2026-12-29T10:20:46+00:00",
   "posts": [
+    {
+      "id": "56aca226",
+      "image": "img/56aca226.png",
+      "image_sha": "9dcf5b32d352601be0839ed809607ff59807172c",
+      "url": "https://www.radiodos.com.ar/219230-javier-milei-se-dirige-a-estados-unidos-para-respaldar-a-trump-en-medio-de-la-ofensiva-contra-cuba",
+      "title": "Javier Milei se dirige a Estados Unidos para respaldar a Trump en medio de la ofensiva contra Cuba",
+      "volanta": "TENSIÓN MUNDIAL",
+      "date": "2026-12-29T10:20:46+00:00"
+    },
     {
       "id": "2da2a91c",
       "image": "img/2da2a91c.png",
@@ -531,15 +540,6 @@
       "title": "La Selección argentina jugará tres amistosos en el continente asiático",
       "volanta": "agenda",
       "date": "2026-12-23T21:00:27+00:00"
-    },
-    {
-      "id": "1da4f179",
-      "image": "img/1da4f179.png",
-      "image_sha": "1f3d7299342c28aaaf3d80b2e2c79569b0f0a424",
-      "url": "https://www.radiodos.com.ar/219058-paraguay-declaro-la-catastrofe-climatica-por-el-nino-al-menos-26-muertos-y-mas-de-42000-familias-afectadas",
-      "title": "Paraguay declaró la catástrofe climática por El Niño: al menos 26 muertos y más de 42.000 familias afectadas",
-      "volanta": "catástrofe",
-      "date": "2026-12-23T20:59:53+00:00"
     }
   ]
 }
