@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T12:07:52+00:00",
+  "updated": "2026-12-29T12:22:23+00:00",
   "posts": [
+    {
+      "id": "e775899f",
+      "image": "img/e775899f.png",
+      "image_sha": "ad06c113c03636f8f337b1d8edcb53bb7534620b",
+      "url": "https://www.radiodos.com.ar/219238-esta-noche-se-juega-el-clasico-correntino-san-martin-regatas",
+      "title": "Esta noche se juega el clásico correntino San Martín- Regatas",
+      "volanta": "LIGA NACIONAL DE BÁSQUET",
+      "date": "2026-12-29T12:22:23+00:00"
+    },
     {
       "id": "bd4ead20",
       "image": "img/bd4ead20.png",
@@ -531,15 +540,6 @@
       "title": "Caso Nanci: dejaron en libertad al primer detenido de la causa",
       "volanta": "Por unanimidad",
       "date": "2026-12-24T12:36:56+00:00"
-    },
-    {
-      "id": "6f450cb0",
-      "image": "img/6f450cb0.png",
-      "image_sha": "a20aef48a24c397852ff1216eed8cd2d52a966b2",
-      "url": "https://www.radiodos.com.ar/219070-nea-ropa-y-calzado-subieron-125",
-      "title": "NEA: ropa y calzado subieron 12,5%",
-      "volanta": "NÚMEROS ANUALES",
-      "date": "2026-12-24T12:05:56+00:00"
     }
   ]
 }
