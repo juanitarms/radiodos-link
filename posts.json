@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T23:03:39+00:00",
+  "updated": "2026-12-29T23:04:18+00:00",
   "posts": [
+    {
+      "id": "c3805564",
+      "image": "img/c3805564.png",
+      "image_sha": "c5b36c3af2fc0667d514685a0d3b00c7a2a96e0d",
+      "url": "https://www.radiodos.com.ar/219282-paso-de-la-patria-avanzan-las-obras-viales-y-refuerzan-la-ayuda-por-la-emergencia-hidrica",
+      "title": "Paso de la Patria: avanzan las obras viales y refuerzan la ayuda por la emergencia hídrica",
+      "volanta": "INUNDACIONES EN CORRIENTES",
+      "date": "2026-12-29T23:04:18+00:00"
+    },
     {
       "id": "3e4665c6",
       "image": "img/3e4665c6.png",
@@ -531,15 +540,6 @@
       "title": "El río Paraná registró 8,17 metros en Corrientes y quedó cerca de la marca histórica de 1998",
       "volanta": "INUNDACIONES",
       "date": "2026-12-26T12:49:49+00:00"
-    },
-    {
-      "id": "a1059962",
-      "image": "img/a1059962.png",
-      "image_sha": "cfa427d083d7feb69e27a1c8f0b29baddac75ffe",
-      "url": "https://www.radiodos.com.ar/219114-una-localidad-correntina-rozo-los-50-c-de-termica",
-      "title": "Una localidad correntina rozó los 50°C de térmica",
-      "volanta": "NAVIDAD CALIENTE",
-      "date": "2026-12-25T22:05:07+00:00"
     }
   ]
 }
