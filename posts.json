@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T21:08:58+00:00",
+  "updated": "2026-12-29T21:10:42+00:00",
   "posts": [
+    {
+      "id": "9a16fc3b",
+      "image": "img/9a16fc3b.png",
+      "image_sha": "213c2e1d9d2c0ab228e3738825393ed8598285ce",
+      "url": "https://www.radiodos.com.ar/219276-la-justicia-prohibio-salir-del-pais-a-manuel-adorni-y-pidio-su-indagatoria",
+      "title": "La Justicia prohibió salir del país a Manuel Adorni y pidió su indagatoria",
+      "volanta": "JUSTICIA",
+      "date": "2026-12-29T21:10:42+00:00"
+    },
     {
       "id": "093619b4",
       "image": "img/093619b4.png",
@@ -531,15 +540,6 @@
       "title": "Río Paraná: subió 18 centímetros en 24 horas en Goya y Capital llegó a 8,15 metros",
       "volanta": "CRECIENTE",
       "date": "2026-12-25T22:03:12+00:00"
-    },
-    {
-      "id": "bb255ea5",
-      "image": "img/bb255ea5.png",
-      "image_sha": "3fb01f92b549d69f526a0268d3d1235c79dccd83",
-      "url": "https://www.radiodos.com.ar/219104-giro-en-el-caso-denisse-aguero-imputan-a-cinco-directivos-de-su-escuela-por-incumplimiento-de-deberes",
-      "title": "Giro en el caso Denisse Agüero: imputan a cinco directivos de su escuela por incumplimiento de deberes",
-      "volanta": "chaco",
-      "date": "2026-12-24T22:39:41+00:00"
     }
   ]
 }
