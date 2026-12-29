@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T23:04:18+00:00",
+  "updated": "2026-12-29T23:04:59+00:00",
   "posts": [
+    {
+      "id": "278bf260",
+      "image": "img/278bf260.png",
+      "image_sha": "3030edf8547d9abe340f10e5d99b222882418a3a",
+      "url": "https://www.radiodos.com.ar/219283-un-motociclista-resulto-herido-al-caer-tras-ser-perseguido-por-un-perro",
+      "title": "Un motociclista resultó herido al caer tras ser perseguido por un perro",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-29T23:04:59+00:00"
+    },
     {
       "id": "c3805564",
       "image": "img/c3805564.png",
@@ -531,15 +540,6 @@
       "title": "El Flaco López revolucionó San Lorenzo: inauguró un mural en el estadio que lleva su nombre",
       "volanta": "PRESENCIA DE LUJO",
       "date": "2026-12-26T13:24:18+00:00"
-    },
-    {
-      "id": "6461a085",
-      "image": "img/6461a085.png",
-      "image_sha": "e0bd6979df8e2c72e8f673e52e250faf58d3b39a",
-      "url": "https://www.radiodos.com.ar/219130-el-rio-parana-registro-817-metros-en-corrientes-y-quedo-cerca-de-la-marca-historica-de-1998",
-      "title": "El río Paraná registró 8,17 metros en Corrientes y quedó cerca de la marca histórica de 1998",
-      "volanta": "INUNDACIONES",
-      "date": "2026-12-26T12:49:49+00:00"
     }
   ]
 }
