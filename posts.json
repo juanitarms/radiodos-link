@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T11:51:12+00:00",
+  "updated": "2026-12-29T12:07:52+00:00",
   "posts": [
+    {
+      "id": "bd4ead20",
+      "image": "img/bd4ead20.png",
+      "image_sha": "61da218f4dfa0aa32601caed84a54869092b6482",
+      "url": "https://www.radiodos.com.ar/219236-inta-evalua-alternativas-para-diversificar-y-fortalecer-los-sistemas-productivos-de-corrientes",
+      "title": "INTA evalúa alternativas para diversificar y fortalecer los sistemas productivos de Corrientes",
+      "volanta": "PRODUCCIÓN",
+      "date": "2026-12-29T12:07:52+00:00"
+    },
     {
       "id": "5b672e1d",
       "image": "img/5b672e1d.png",
@@ -531,15 +540,6 @@
       "title": "NEA: ropa y calzado subieron 12,5%",
       "volanta": "NÚMEROS ANUALES",
       "date": "2026-12-24T12:05:56+00:00"
-    },
-    {
-      "id": "438da6d9",
-      "image": "img/438da6d9.png",
-      "image_sha": "1e5420c55bbf57aff546a31930ced28f7d921b0e",
-      "url": "https://www.radiodos.com.ar/219065-corrientes-pronostican-temperaturas-extremas-y-una-nochebuena-con-mucho-calor",
-      "title": "Corrientes: pronostican temperaturas extremas y una Nochebuena con mucho calor",
-      "volanta": "CLIMA",
-      "date": "2026-12-24T11:47:13+00:00"
     }
   ]
 }
