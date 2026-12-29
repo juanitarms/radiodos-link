@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T23:02:13+00:00",
+  "updated": "2026-12-29T23:02:55+00:00",
   "posts": [
+    {
+      "id": "b9e35294",
+      "image": "img/b9e35294.png",
+      "image_sha": "3c236e70e258c03dc2f00d8cc9359530405c4329",
+      "url": "https://www.radiodos.com.ar/219281-mandiyu-formalizo-el-pedido-para-jugar-el-torneo-argentino-del-interior",
+      "title": "Mandiyú formalizó el pedido para jugar el Torneo Argentino del Interior",
+      "volanta": "fútbol de ascenso",
+      "date": "2026-12-29T23:02:55+00:00"
+    },
     {
       "id": "fcce6c18",
       "image": "img/fcce6c18.png",
@@ -531,15 +540,6 @@
       "title": "Tras choque entre dos vehículos: una mujer herida y un auto volcado",
       "volanta": "CURUZÚ CUATIÁ",
       "date": "2026-12-25T22:04:38+00:00"
-    },
-    {
-      "id": "8059067f",
-      "image": "img/8059067f.png",
-      "image_sha": "b5ee7898507b4aff66be14d24ea4c9948e7d21c0",
-      "url": "https://www.radiodos.com.ar/219116-nacimiento-navideno-llego-felipe-gabriel",
-      "title": "Nacimiento navideño: Llegó Felipe Gabriel",
-      "volanta": "Caá Catí",
-      "date": "2026-12-25T22:04:02+00:00"
     }
   ]
 }
