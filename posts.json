@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T10:20:46+00:00",
+  "updated": "2026-12-29T10:36:34+00:00",
   "posts": [
+    {
+      "id": "af06baa0",
+      "image": "img/af06baa0.png",
+      "image_sha": "98cb69374c3c5021cfc05de8df48632e273eb39c",
+      "url": "https://www.radiodos.com.ar/219229-el-gabinete-de-la-municipalidad-de-corrientes-se-reunio-para-coordinar-tareas-ante-la-creciente",
+      "title": "El gabinete de la Municipalidad de Corrientes se reunió para coordinar tareas ante la creciente",
+      "volanta": "ALERTA",
+      "date": "2026-12-29T10:36:34+00:00"
+    },
     {
       "id": "56aca226",
       "image": "img/56aca226.png",
@@ -531,15 +540,6 @@
       "title": "Una localidad correntina rozó los 50 grados de sensación térmica",
       "volanta": "calor extremo",
       "date": "2026-12-23T21:01:51+00:00"
-    },
-    {
-      "id": "11955e8a",
-      "image": "img/11955e8a.png",
-      "image_sha": "b84a56805a39785ee95ad52f4810cbf81b848066",
-      "url": "https://www.radiodos.com.ar/219060-la-seleccion-argentina-jugara-tres-amistosos-en-el-continente-asiatico",
-      "title": "La Selección argentina jugará tres amistosos en el continente asiático",
-      "volanta": "agenda",
-      "date": "2026-12-23T21:00:27+00:00"
     }
   ]
 }
