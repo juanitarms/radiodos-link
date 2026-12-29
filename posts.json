@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T13:01:53+00:00",
+  "updated": "2026-12-29T14:24:33+00:00",
   "posts": [
+    {
+      "id": "005fdb0c",
+      "image": "img/005fdb0c.png",
+      "image_sha": "98819062abb3eb22d28074fa54adee54c8ea5d5d",
+      "url": "https://www.radiodos.com.ar/219258-cambian-el-sentido-de-circulacion-en-una-calle-del-microcentro-de-corrientes",
+      "title": "Cambian el sentido de circulación en una calle del microcentro de Corrientes",
+      "volanta": "DE MANERA TEMPORAL",
+      "date": "2026-12-29T14:24:33+00:00"
+    },
     {
       "id": "10c2331e",
       "image": "img/10c2331e.png",
@@ -531,15 +540,6 @@
       "title": "Empedrado: el agua superó la defensa y ya hay evacuados en zonas ribereñas",
       "volanta": "SIN PLAYAS",
       "date": "2026-12-24T13:17:34+00:00"
-    },
-    {
-      "id": "9ae7926f",
-      "image": "img/9ae7926f.png",
-      "image_sha": "4b5cf1950fe10db5487ac1b1bc3a5e04dbe2bd30",
-      "url": "https://www.radiodos.com.ar/219077-yacyreta-amplia-el-horario-del-paso-fronterizo-entre-ituzaingo-y-ayolas",
-      "title": "Yacyretá amplía el horario del paso fronterizo entre Ituzaingó y Ayolas",
-      "volanta": "CRECIDA DEL NIÑO",
-      "date": "2026-12-24T12:52:27+00:00"
     }
   ]
 }
