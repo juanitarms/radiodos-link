@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T21:08:15+00:00",
+  "updated": "2026-12-29T21:08:58+00:00",
   "posts": [
+    {
+      "id": "093619b4",
+      "image": "img/093619b4.png",
+      "image_sha": "2ff4dd1b84b7279b1cad35d8dc9eb01b7581593a",
+      "url": "https://www.radiodos.com.ar/219278-corrientes-una-familia-tipo-necesito-1464947-para-no-caer-en-la-pobreza",
+      "title": "Corrientes: una familia tipo necesitó $1.464.947 para no caer en la pobreza",
+      "volanta": "durante noviembre",
+      "date": "2026-12-29T21:08:58+00:00"
+    },
     {
       "id": "629d6a1b",
       "image": "img/629d6a1b.png",
@@ -531,15 +540,6 @@
       "title": "Giro en el caso Denisse Agüero: imputan a cinco directivos de su escuela por incumplimiento de deberes",
       "volanta": "chaco",
       "date": "2026-12-24T22:39:41+00:00"
-    },
-    {
-      "id": "96d13953",
-      "image": "img/96d13953.png",
-      "image_sha": "6546c24174d4fe824aba2f7e53850768497a6cb4",
-      "url": "https://www.radiodos.com.ar/219103-esquina-ingreso-en-etapa-de-evacuacion-por-la-crecida-del-rio-corriente",
-      "title": "Esquina ingresó en etapa de evacuación por la crecida del río Corriente",
-      "volanta": "Cambio climático",
-      "date": "2026-12-24T22:39:10+00:00"
     }
   ]
 }
