@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T14:24:33+00:00",
+  "updated": "2026-12-29T14:59:50+00:00",
   "posts": [
+    {
+      "id": "c38f96e9",
+      "image": "img/c38f96e9.png",
+      "image_sha": "14496775764cd90a0e6b396b9fb9f576550822c6",
+      "url": "https://www.radiodos.com.ar/219264-horror-en-misiones-mato-a-sus-hijos-recien-nacidos-tirandolos-al-piso-porque-no-habia-nada-para-comer",
+      "title": "Horror en Misiones: mató a sus hijos recién nacidos tirándolos al piso porque no había nada para comer",
+      "volanta": "FILICIDIO",
+      "date": "2026-12-29T14:59:50+00:00"
+    },
     {
       "id": "005fdb0c",
       "image": "img/005fdb0c.png",
@@ -531,15 +540,6 @@
       "title": "El Municipio realiza tareas para fortalecer la defensa del Parque Mitre y mitigar el impacto del agua",
       "volanta": "MEJOR INFRAESTRUCTURA",
       "date": "2026-12-24T13:47:22+00:00"
-    },
-    {
-      "id": "5a15a333",
-      "image": "img/5a15a333.png",
-      "image_sha": "d1e5c292f1759f315bb44d4765041d6bb864feb5",
-      "url": "https://www.radiodos.com.ar/219072-empedrado-el-agua-supero-la-defensa-y-ya-hay-evacuados-en-zonas-riberenas",
-      "title": "Empedrado: el agua superó la defensa y ya hay evacuados en zonas ribereñas",
-      "volanta": "SIN PLAYAS",
-      "date": "2026-12-24T13:17:34+00:00"
     }
   ]
 }
