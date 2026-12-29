@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T10:49:46+00:00",
+  "updated": "2026-12-29T11:09:15+00:00",
   "posts": [
+    {
+      "id": "9e514ace",
+      "image": "img/9e514ace.png",
+      "image_sha": "e9bf7449f8c941cdbeb6dc1b4f66efadf4db3ccb",
+      "url": "https://www.radiodos.com.ar/219232-corrientes-en-alerta-por-tormentas-en-toda-la-provincia",
+      "title": "Corrientes en alerta por tormentas en toda la provincia",
+      "volanta": "HOY Y MAÑANA",
+      "date": "2026-12-29T11:09:15+00:00"
+    },
     {
       "id": "5f27917f",
       "image": "img/5f27917f.png",
@@ -531,15 +540,6 @@
       "title": "Violento ataque a una joven para robarle un celular: fueron detenidos",
       "volanta": "B°Pirayuí",
       "date": "2026-12-24T11:33:53+00:00"
-    },
-    {
-      "id": "c39e5d56",
-      "image": "img/c39e5d56.png",
-      "image_sha": "434812231af00cffa0d0b1e5594c3a5146abc820",
-      "url": "https://www.radiodos.com.ar/219059-san-lorenzo-inaugura-un-mural-en-homenaje-a-jose-manuel-flaco-lopez-con-su-presencia",
-      "title": "San Lorenzo inaugura un mural en homenaje a José Manuel \"Flaco\" López con su presencia",
-      "volanta": "Vierne 25 a las 20 horas",
-      "date": "2026-12-23T21:05:20+00:00"
     }
   ]
 }
