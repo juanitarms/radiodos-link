@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T12:22:23+00:00",
+  "updated": "2026-12-29T13:01:53+00:00",
   "posts": [
+    {
+      "id": "10c2331e",
+      "image": "img/10c2331e.png",
+      "image_sha": "955a16a3d40442ad6aa8b86e6a7efb07d9c88bd5",
+      "url": "https://www.radiodos.com.ar/219246-ataque-de-eeuu-a-cuba-el-consejo-de-seguridad-de-la-onu-se-reunira-este-martes-a-pedido-de-rusia-y-china",
+      "title": "Ataque de EEUU a Cuba: el Consejo de Seguridad de la ONU se reunirá este martes a pedido de Rusia y China",
+      "volanta": "DIÁLOGO",
+      "date": "2026-12-29T13:01:53+00:00"
+    },
     {
       "id": "e775899f",
       "image": "img/e775899f.png",
@@ -531,15 +540,6 @@
       "title": "Yacyretá amplía el horario del paso fronterizo entre Ituzaingó y Ayolas",
       "volanta": "CRECIDA DEL NIÑO",
       "date": "2026-12-24T12:52:27+00:00"
-    },
-    {
-      "id": "806560aa",
-      "image": "img/806560aa.png",
-      "image_sha": "f3c2ccf7c81927c526bf3df0ac8f8856c74efbce",
-      "url": "https://www.radiodos.com.ar/219076-caso-nanci-dejaron-en-libertad-al-primer-detenido-de-la-causa",
-      "title": "Caso Nanci: dejaron en libertad al primer detenido de la causa",
-      "volanta": "Por unanimidad",
-      "date": "2026-12-24T12:36:56+00:00"
     }
   ]
 }
