@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T21:47:11+00:00",
+  "updated": "2026-12-30T21:47:58+00:00",
   "posts": [
+    {
+      "id": "57945718",
+      "image": "img/57945718.png",
+      "image_sha": "e8a5cc929e75bb8cda930cf4b87f918032f40546",
+      "url": "https://www.radiodos.com.ar/219336-el-gobierno-de-corrientes-llevo-asistencia-a-personas-aisladas-en-la-tosquera",
+      "title": "El Gobierno de Corrientes llevó asistencia a personas aisladas en La Tosquera",
+      "volanta": "EMERGENCIA",
+      "date": "2026-12-30T21:47:58+00:00"
+    },
     {
       "id": "fec4cc6c",
       "image": "img/fec4cc6c.png",
@@ -531,15 +540,6 @@
       "title": "Javier Milei viaja a Estados Unidos para reunirse con Donald Trump en medio de la tensión con Cuba",
       "volanta": "GIRA",
       "date": "2026-12-28T15:04:34+00:00"
-    },
-    {
-      "id": "931a5f91",
-      "image": "img/931a5f91.png",
-      "image_sha": "e9b32b26a32a92a08c60ac3035a162a0bc974f01",
-      "url": "https://www.radiodos.com.ar/219198-sorpresa-en-la-nueva-serie-de-harry-potter-la-figurita-de-diego-maradona-y-la-pelota-del-mundial-78",
-      "title": "Sorpresa en la nueva serie de Harry Potter: la figurita de Diego Maradona y la pelota del Mundial 78",
-      "volanta": "RECUERDO",
-      "date": "2026-12-28T14:55:47+00:00"
     }
   ]
 }
