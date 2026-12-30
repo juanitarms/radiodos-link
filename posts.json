@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T13:15:29+00:00",
+  "updated": "2026-12-30T13:31:32+00:00",
   "posts": [
+    {
+      "id": "ab36f4c5",
+      "image": "img/ab36f4c5.png",
+      "image_sha": "4d3fbf24303a35169ce4c0567301d5b5e7c38e7e",
+      "url": "https://www.radiodos.com.ar/219295-el-papa-leon-xiv-abogo-por-el-dialogo-urgente-entre-estados-unidos-y-cuba-espiral-de-violencia",
+      "title": "El papa León XIV abogó por el diálogo urgente entre Estados Unidos y Cuba: \"Espiral de violencia\"",
+      "volanta": "VATICANO",
+      "date": "2026-12-30T13:31:32+00:00"
+    },
     {
       "id": "5c3c0b81",
       "image": "img/5c3c0b81.png",
@@ -531,15 +540,6 @@
       "title": "Valdés tras reunirse con funcionarios nacionales: \"El año que viene vamos a poder contar con la defensa costera\"",
       "volanta": "COBERTURA RADIO DOS",
       "date": "2026-12-27T15:12:53+00:00"
-    },
-    {
-      "id": "f23df757",
-      "image": "img/f23df757.png",
-      "image_sha": "b683fa95eb9f9bea120e1f61ac615cfd19f7e3d9",
-      "url": "https://www.radiodos.com.ar/219162-monteoliva-en-corrientes-la-prioridad-son-los-evacuados-y-los-autoevacuados",
-      "title": "Monteoliva en Corrientes: \"La prioridad son los evacuados y los autoevacuados\"",
-      "volanta": "GOBIERNO NACIONAL",
-      "date": "2026-12-27T14:23:31+00:00"
     }
   ]
 }
