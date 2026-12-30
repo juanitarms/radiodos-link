@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T19:27:25+00:00",
+  "updated": "2026-12-30T20:13:34+00:00",
   "posts": [
+    {
+      "id": "1dc71d00",
+      "image": "img/1dc71d00.png",
+      "image_sha": "4c6f1463d685be7ecb85bc5386d57131fc73ce08",
+      "url": "https://www.radiodos.com.ar/219331-un-policia-choco-con-su-auto-estando-alcoholizado",
+      "title": "Un policía chocó con su auto estando alcoholizado",
+      "volanta": "CORRIENTES",
+      "date": "2026-12-30T20:13:34+00:00"
+    },
     {
       "id": "7beb7f5d",
       "image": "img/7beb7f5d.png",
@@ -531,15 +540,6 @@
       "title": "Gastón Edul reveló que está de novio: quién es Oriana Barquet y cómo comenzó la relación",
       "volanta": "AL FIN",
       "date": "2026-12-28T13:50:00+00:00"
-    },
-    {
-      "id": "34624433",
-      "image": "img/34624433.png",
-      "image_sha": "afcc30012ebb3e3ff26ed1fe5298a6cd061bcea5",
-      "url": "https://www.radiodos.com.ar/219195-las-ferias-de-la-ciudad-inician-el-ultimo-recorrido-de-2026-y-comienzan-el-nuevo-ano",
-      "title": "Las Ferias de la Ciudad inician el último recorrido de 2026 y comienzan el nuevo año",
-      "volanta": "ECONOMÍA FAMILIAR",
-      "date": "2026-12-28T13:34:04+00:00"
     }
   ]
 }
