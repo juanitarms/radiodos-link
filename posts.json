@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T22:35:43+00:00",
+  "updated": "2026-12-30T22:36:15+00:00",
   "posts": [
+    {
+      "id": "bab53c3d",
+      "image": "img/bab53c3d.png",
+      "image_sha": "fdaf8ce7b711f9be45d01bb3e84940e7117eb73a",
+      "url": "https://www.radiodos.com.ar/219338-una-pareja-de-correntinos-volco-en-la-autovia-14-y-se-salvo-de-milagro",
+      "title": "Una pareja de correntinos volcó en la Autovía 14 y se salvó de milagro",
+      "volanta": "entre ríos",
+      "date": "2026-12-30T22:36:15+00:00"
+    },
     {
       "id": "65849d95",
       "image": "img/65849d95.png",
@@ -531,15 +540,6 @@
       "title": "Comunicado de Cancillería: \"La Argentina reafirma su apoyo a la libertad del pueblo cubano\"",
       "volanta": "CONFLICTO",
       "date": "2026-12-28T17:49:50+00:00"
-    },
-    {
-      "id": "072164eb",
-      "image": "img/072164eb.png",
-      "image_sha": "29d5bf27645df87baf0712db03a3294aa6b86a23",
-      "url": "https://www.radiodos.com.ar/219207-milei-respaldo-el-ataque-a-cuba-y-viaja-esta-noche-a-estados-unidos",
-      "title": "Milei respaldó el ataque a Cuba y viaja esta noche a Estados Unidos",
-      "volanta": "ATAQUE A CUBA",
-      "date": "2026-12-28T16:52:20+00:00"
     }
   ]
 }
