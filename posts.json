@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T16:40:35+00:00",
+  "updated": "2026-12-30T16:41:15+00:00",
   "posts": [
+    {
+      "id": "85e49b04",
+      "image": "img/85e49b04.png",
+      "image_sha": "6823b3b49d89da539b91b97a58b7222a7272b133",
+      "url": "https://www.radiodos.com.ar/219325-resguardaron-a-una-vibora-de-cascabel-en-la-costanera",
+      "title": "Resguardaron a una víbora de cascabel en la Costanera",
+      "volanta": "GRIM 1",
+      "date": "2026-12-30T16:41:15+00:00"
+    },
     {
       "id": "55f4659f",
       "image": "img/55f4659f.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes: alerta amarilla por tormentas fuertes en todo el territorio provincial",
       "volanta": "PRONÓSTICO",
       "date": "2026-12-28T11:13:36+00:00"
-    },
-    {
-      "id": "16b03f99",
-      "image": "img/16b03f99.png",
-      "image_sha": "26959a354d287e1a1367f9441df46444eeba4de3",
-      "url": "https://www.radiodos.com.ar/219170-inundacion-en-la-ciudad-mas-de-mil-autoevacuados-y-un-barrio-sin-luz",
-      "title": "Inundación en la ciudad: más de mil autoevacuados y un barrio sin luz",
-      "volanta": "CRECIENTE",
-      "date": "2026-12-28T10:43:11+00:00"
     }
   ]
 }
