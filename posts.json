@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T11:27:14+00:00",
+  "updated": "2026-12-30T11:36:13+00:00",
   "posts": [
+    {
+      "id": "91820a8e",
+      "image": "img/91820a8e.png",
+      "image_sha": "b3b34723d24bca9d79e8076ad69bd9efa50e1e2d",
+      "url": "https://www.radiodos.com.ar/219291-corrientes-en-situacion-extrema-un-policia-abrazo-a-un-joven-para-salvarle-la-vida",
+      "title": "Corrientes: en situación extrema, un policía abrazó a un joven para salvarle la vida",
+      "volanta": "SAN ROQUE",
+      "date": "2026-12-30T11:36:13+00:00"
+    },
     {
       "id": "22ceeabe",
       "image": "img/22ceeabe.png",
@@ -531,15 +540,6 @@
       "title": "Detuvieron a un hombre que amenazaba con machete",
       "volanta": "ITATÍ",
       "date": "2026-12-27T13:22:52+00:00"
-    },
-    {
-      "id": "a292075f",
-      "image": "img/a292075f.png",
-      "image_sha": "c52d41c8a73850aa04e4dbe89fad3eeeba447d4f",
-      "url": "https://www.radiodos.com.ar/218989-paulo-dybala-explico-por-que-no-fue-con-oriana-sabatini-a-la-boda-de-rodrigo-de-paul-y-tini-stoessel",
-      "title": "Paulo Dybala explicó por qué no fue con Oriana Sabatini a la boda de Rodrigo de Paul y Tini Stoessel",
-      "volanta": "¿QUÉ PASÓ?",
-      "date": "2026-12-26T17:28:20+00:00"
     }
   ]
 }
