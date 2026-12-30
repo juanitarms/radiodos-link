@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-29T23:04:59+00:00",
+  "updated": "2026-12-30T11:22:02+00:00",
   "posts": [
+    {
+      "id": "4507a95e",
+      "image": "img/4507a95e.png",
+      "image_sha": "4565888c55a29a4ca2c5648d627fa13e94ce6d94",
+      "url": "https://www.radiodos.com.ar/219288-un-joven-de-18-anos-fue-nadar-con-un-amigo-y-murio-ahogado",
+      "title": "Un joven de 18 años fue nadar con un amigo y murió ahogado",
+      "volanta": "COLONIA CAROLINA",
+      "date": "2026-12-30T11:22:02+00:00"
+    },
     {
       "id": "278bf260",
       "image": "img/278bf260.png",
@@ -531,15 +540,6 @@
       "title": "Un temporal causó serios daños en localidad del interior de Corrientes",
       "volanta": "FENÓMENO EL NIÑO",
       "date": "2026-12-26T15:05:35+00:00"
-    },
-    {
-      "id": "e1de3fa8",
-      "image": "img/e1de3fa8.png",
-      "image_sha": "c53db8eedd0582e221120ba628372298d50e05db",
-      "url": "https://www.radiodos.com.ar/219131-el-flaco-lopez-revoluciono-san-lorenzo-inauguro-un-mural-en-el-estadio-que-lleva-su-nombre",
-      "title": "El Flaco López revolucionó San Lorenzo: inauguró un mural en el estadio que lleva su nombre",
-      "volanta": "PRESENCIA DE LUJO",
-      "date": "2026-12-26T13:24:18+00:00"
     }
   ]
 }
