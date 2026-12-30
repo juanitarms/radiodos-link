@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T20:13:34+00:00",
+  "updated": "2026-12-30T20:14:12+00:00",
   "posts": [
+    {
+      "id": "816c7516",
+      "image": "img/816c7516.png",
+      "image_sha": "179bca7ab3f57c55487642682582e4c46d9c32a9",
+      "url": "https://www.radiodos.com.ar/219330-lluvias-intensas-en-el-interior-de-corrientes-el-agua-arrastro-un-puente-en-zona-rural-de-goya",
+      "title": "Lluvias intensas en el interior de Corrientes: el agua arrastró un puente en zona rural de Goya",
+      "volanta": "COMPLICACIONES",
+      "date": "2026-12-30T20:14:12+00:00"
+    },
     {
       "id": "1dc71d00",
       "image": "img/1dc71d00.png",
@@ -531,15 +540,6 @@
       "title": "La respuesta de Cuba tras la ofensiva de Estados Unidos: \"¡Patria o muerte, venceremos!\"",
       "volanta": "CONTUNDENTE",
       "date": "2026-12-28T14:08:23+00:00"
-    },
-    {
-      "id": "9f3c2351",
-      "image": "img/9f3c2351.png",
-      "image_sha": "0b64a78b6ef081f563ce55983addc42fbf64c141",
-      "url": "https://www.radiodos.com.ar/219202-gaston-edul-revelo-que-esta-de-novio-quien-es-oriana-barquet-y-como-comenzo-la-relacion",
-      "title": "Gastón Edul reveló que está de novio: quién es Oriana Barquet y cómo comenzó la relación",
-      "volanta": "AL FIN",
-      "date": "2026-12-28T13:50:00+00:00"
     }
   ]
 }
