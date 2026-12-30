@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T14:41:46+00:00",
+  "updated": "2026-12-30T15:00:00+00:00",
   "posts": [
+    {
+      "id": "37da0ac7",
+      "image": "img/37da0ac7.png",
+      "image_sha": "8546c8fe36137fd5dfe56938cd0605a6185620bb",
+      "url": "https://www.radiodos.com.ar/219319-la-provincia-refuerza-la-prevencion-del-dengue-en-las-zonas-afectadas-por-la-creciente",
+      "title": "La Provincia refuerza la prevención del dengue en las zonas afectadas por la creciente",
+      "volanta": "SALUD",
+      "date": "2026-12-30T15:00:00+00:00"
+    },
     {
       "id": "a53869f8",
       "image": "img/a53869f8.png",
@@ -531,15 +540,6 @@
       "title": "Zona del puerto de Corrientes: inhabilitaron el tránsito en un tramo de avenida Vera",
       "volanta": "INUNDACIONES",
       "date": "2026-12-28T10:20:08+00:00"
-    },
-    {
-      "id": "3986deaf",
-      "image": "img/3986deaf.png",
-      "image_sha": "e0d0876d65ecb12f8f3a58db0e82bb4176b8bcca",
-      "url": "https://www.radiodos.com.ar/219166-escribio-a-messi-por-las-inundaciones-en-paso-de-la-patria-y-le-respondieron-mami-me-leyo",
-      "title": "Escribió a Messi por las inundaciones en Paso de la Patria y le respondieron: \"Mami, me leyó\"",
-      "volanta": "NOTICIAS",
-      "date": "2026-12-28T00:05:24+00:00"
     }
   ]
 }
