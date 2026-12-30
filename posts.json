@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T17:37:42+00:00",
+  "updated": "2026-12-30T17:38:24+00:00",
   "posts": [
+    {
+      "id": "f6cb799d",
+      "image": "img/f6cb799d.png",
+      "image_sha": "3f2889ac9e00b97849f46fb512ce7323038933e1",
+      "url": "https://www.radiodos.com.ar/219327-con-precios-bajos-estan-vigentes-las-ofertas-de-canastas-para-fiestas-de-fin-de-ano",
+      "title": "Con precios bajos, están vigentes las ofertas de Canastas para fiestas de fin de año",
+      "volanta": "GOBIERNO DE LA PROVINCIA",
+      "date": "2026-12-30T17:38:24+00:00"
+    },
     {
       "id": "26f04f99",
       "image": "img/26f04f99.png",
@@ -531,15 +540,6 @@
       "title": "Prefectura refuerza la asistencia frente a la crecida: alimentos, agua y rescates en el Litoral",
       "volanta": "FENÓMENO DE EL NIÑO",
       "date": "2026-12-28T13:01:43+00:00"
-    },
-    {
-      "id": "d792c182",
-      "image": "img/d792c182.png",
-      "image_sha": "b45d26c1ca9403f0a9a380683146436c2811bfc8",
-      "url": "https://www.radiodos.com.ar/219177-chaco-buscan-a-una-mujer-y-dos-ninos-que-desaparecieron-en-medio-de-la-crecida-del-rio-parana",
-      "title": "Chaco: buscan a una mujer y dos niños que desaparecieron en medio de la crecida del río Paraná",
-      "volanta": "DESASTRE",
-      "date": "2026-12-28T12:13:00+00:00"
     }
   ]
 }
