@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T21:46:30+00:00",
+  "updated": "2026-12-30T21:47:11+00:00",
   "posts": [
+    {
+      "id": "fec4cc6c",
+      "image": "img/fec4cc6c.png",
+      "image_sha": "9373ab8bcf051d09cb65bdb65d4b7dacb14f9a76",
+      "url": "https://www.radiodos.com.ar/219334-goya-llovieron-mas-de-100-mm-hubo-zonas-anegadas-pero-las-bombas-de-desague-funcionaron-a-full",
+      "title": "Goya: llovieron más de 100 mm, hubo zonas anegadas pero las bombas de desagüe funcionaron a full",
+      "volanta": "SITUACION CONTROLADA",
+      "date": "2026-12-30T21:47:11+00:00"
+    },
     {
       "id": "8948917b",
       "image": "img/8948917b.png",
@@ -531,15 +540,6 @@
       "title": "Sorpresa en la nueva serie de Harry Potter: la figurita de Diego Maradona y la pelota del Mundial 78",
       "volanta": "RECUERDO",
       "date": "2026-12-28T14:55:47+00:00"
-    },
-    {
-      "id": "65e61b79",
-      "image": "img/65e61b79.png",
-      "image_sha": "e01dc7413befd9667630c8210e459cfb38c0fa7e",
-      "url": "https://www.radiodos.com.ar/219205-inundaciones-por-el-nino-en-argentina-superan-los-18000-afectados-y-avanzan-hacia-el-sur",
-      "title": "Inundaciones por El Niño en Argentina superan los 18.000 afectados y avanzan hacia el sur",
-      "volanta": "CRECIENTE DE RÍOS",
-      "date": "2026-12-28T14:44:12+00:00"
     }
   ]
 }
