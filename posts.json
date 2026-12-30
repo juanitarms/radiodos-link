@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T21:24:50+00:00",
+  "updated": "2026-12-30T21:46:30+00:00",
   "posts": [
+    {
+      "id": "8948917b",
+      "image": "img/8948917b.png",
+      "image_sha": "f5b30b9a678cdc765345952614dd1d0ab807e2ef",
+      "url": "https://www.radiodos.com.ar/219332-confirman-la-ampliacion-del-saldo-negativo-de-la-sube",
+      "title": "Confirman la ampliación del saldo negativo de la SUBE",
+      "volanta": "transporte",
+      "date": "2026-12-30T21:46:30+00:00"
+    },
     {
       "id": "126272d8",
       "image": "img/126272d8.png",
@@ -531,15 +540,6 @@
       "title": "Inundaciones por El Niño en Argentina superan los 18.000 afectados y avanzan hacia el sur",
       "volanta": "CRECIENTE DE RÍOS",
       "date": "2026-12-28T14:44:12+00:00"
-    },
-    {
-      "id": "bc3a30fd",
-      "image": "img/bc3a30fd.png",
-      "image_sha": "e48af3752043821a87475ec8bbbfcf6f3e411801",
-      "url": "https://www.radiodos.com.ar/219203-cristina-kirchner-cruzo-a-donald-trump-por-el-ataque-a-cuba-intenta-privarnos-del-sentido-comun",
-      "title": "Cristina Kirchner cruzó a Donald Trump por el ataque a Cuba: \"Intenta privarnos del sentido común\"",
-      "volanta": "REDES SOCIALES",
-      "date": "2026-12-28T14:22:19+00:00"
     }
   ]
 }
