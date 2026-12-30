@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T20:14:12+00:00",
+  "updated": "2026-12-30T21:24:50+00:00",
   "posts": [
+    {
+      "id": "126272d8",
+      "image": "img/126272d8.png",
+      "image_sha": "b18296f43b9b41d06545ef795cb82922e373b0e1",
+      "url": "https://www.radiodos.com.ar/219333-el-gobierno-de-corrientes-brinda-comida-caliente-a-las-familias-afectadas-por-la-creciente-en-el-paso",
+      "title": "El Gobierno de Corrientes brinda comida caliente a las familias afectadas por la creciente en \"el Paso\"",
+      "volanta": "EMERGENCIA",
+      "date": "2026-12-30T21:24:50+00:00"
+    },
     {
       "id": "816c7516",
       "image": "img/816c7516.png",
@@ -531,15 +540,6 @@
       "title": "Cristina Kirchner cruzó a Donald Trump por el ataque a Cuba: \"Intenta privarnos del sentido común\"",
       "volanta": "REDES SOCIALES",
       "date": "2026-12-28T14:22:19+00:00"
-    },
-    {
-      "id": "8097e44e",
-      "image": "img/8097e44e.png",
-      "image_sha": "41af5b162bb8b427ad344ce67df0c0e12b8f33de",
-      "url": "https://www.radiodos.com.ar/219204-la-respuesta-de-cuba-tras-la-ofensiva-de-estados-unidos-patria-o-muerte-venceremos",
-      "title": "La respuesta de Cuba tras la ofensiva de Estados Unidos: \"¡Patria o muerte, venceremos!\"",
-      "volanta": "CONTUNDENTE",
-      "date": "2026-12-28T14:08:23+00:00"
     }
   ]
 }
