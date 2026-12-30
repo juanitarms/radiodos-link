@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T21:49:30+00:00",
+  "updated": "2026-12-30T22:35:43+00:00",
   "posts": [
+    {
+      "id": "65849d95",
+      "image": "img/65849d95.png",
+      "image_sha": "9d4f33f2430d2d327cd53ed9645d5ae2410c3bb1",
+      "url": "https://www.radiodos.com.ar/219337-beneficios-para-clientes-de-personal-y-movistar-afectados-por-las-inundaciones-en-zonas-de-chaco-corrientes-y-formosa",
+      "title": "Beneficios para clientes de Personal y Movistar afectados por las inundaciones en zonas de Chaco, Corrientes y Formosa",
+      "volanta": "para que sigan comunicados",
+      "date": "2026-12-30T22:35:43+00:00"
+    },
     {
       "id": "cc11130f",
       "image": "img/cc11130f.png",
@@ -531,15 +540,6 @@
       "title": "Milei respaldó el ataque a Cuba y viaja esta noche a Estados Unidos",
       "volanta": "ATAQUE A CUBA",
       "date": "2026-12-28T16:52:20+00:00"
-    },
-    {
-      "id": "27dd0d48",
-      "image": "img/27dd0d48.png",
-      "image_sha": "7f7678679abaeececee35d5eae6a54f1a82c109c",
-      "url": "https://www.radiodos.com.ar/219208-trump-revelo-que-eeuu-lanzo-32-bombas-contra-objetivos-militares-en-cuba",
-      "title": "Trump reveló que EE.UU. lanzó 32 bombas contra objetivos militares en Cuba",
-      "volanta": "Ataque",
-      "date": "2026-12-28T16:51:33+00:00"
     }
   ]
 }
