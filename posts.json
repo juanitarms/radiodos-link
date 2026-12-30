@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T13:45:06+00:00",
+  "updated": "2026-12-30T14:22:12+00:00",
   "posts": [
+    {
+      "id": "75777394",
+      "image": "img/75777394.png",
+      "image_sha": "6987d38e32757e2c0f340151886415f3809dfc3d",
+      "url": "https://www.radiodos.com.ar/219318-las-jubilaciones-subiran-152-en-enero-pero-no-alcanzara-para-salir-de-la-pobreza",
+      "title": "Las jubilaciones subirán 1,52% en enero, pero no alcanzará para salir de la pobreza",
+      "volanta": "ECONOMÍA",
+      "date": "2026-12-30T14:22:12+00:00"
+    },
     {
       "id": "969dc0ab",
       "image": "img/969dc0ab.png",
@@ -531,15 +540,6 @@
       "title": "LCF: Mandiyú goleó a Boca Unidos en el Leoncio Benítez y se consagró bicampeón oficial",
       "volanta": "Fue 3 a 0",
       "date": "2026-12-27T22:06:40+00:00"
-    },
-    {
-      "id": "f3d18863",
-      "image": "img/f3d18863.png",
-      "image_sha": "e387684a602994f33303abe0d1581b71ce8d089e",
-      "url": "https://www.radiodos.com.ar/219164-rey-vazquez-tenemos-que-mejorar-los-tiempos-y-brindar-respuestas-oportunas-a-la-sociedad",
-      "title": "Rey Vázquez: \"Tenemos que mejorar los tiempos y brindar respuestas oportunas a la sociedad\"",
-      "volanta": "LO BUENO, LO MALO Y LO FEO",
-      "date": "2026-12-27T18:08:42+00:00"
     }
   ]
 }
