@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T12:48:03+00:00",
+  "updated": "2026-12-30T13:15:29+00:00",
   "posts": [
+    {
+      "id": "5c3c0b81",
+      "image": "img/5c3c0b81.png",
+      "image_sha": "eedbd7ff638b03a00e30ba63afe51aa970edf953",
+      "url": "https://www.radiodos.com.ar/219301-ataque-de-estados-unidos-aerolineas-argentinas-modifico-vuelos-a-miami-para-no-sobrevolar-cuba",
+      "title": "Ataque de Estados Unidos: Aerolíneas Argentinas modificó vuelos a Miami para no sobrevolar Cuba",
+      "volanta": "CONFLICTO",
+      "date": "2026-12-30T13:15:29+00:00"
+    },
     {
       "id": "4e93fc5e",
       "image": "img/4e93fc5e.png",
@@ -531,15 +540,6 @@
       "title": "Monteoliva en Corrientes: \"La prioridad son los evacuados y los autoevacuados\"",
       "volanta": "GOBIERNO NACIONAL",
       "date": "2026-12-27T14:23:31+00:00"
-    },
-    {
-      "id": "0cf78d01",
-      "image": "img/0cf78d01.png",
-      "image_sha": "165fd16b7a75182133784320624b38c7613c6826",
-      "url": "https://www.radiodos.com.ar/219161-la-creciente-del-rio-parana-no-da-tregua-en-corrientes",
-      "title": "La creciente del río Paraná no da tregua en Corrientes",
-      "volanta": "EMERGENCIA HÍDRICA",
-      "date": "2026-12-27T13:48:11+00:00"
     }
   ]
 }
