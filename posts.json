@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T11:22:02+00:00",
+  "updated": "2026-12-30T11:27:14+00:00",
   "posts": [
+    {
+      "id": "22ceeabe",
+      "image": "img/22ceeabe.png",
+      "image_sha": "d02556cf5cc440fefc8075b82f25f30e5c38238e",
+      "url": "https://www.radiodos.com.ar/219287-corrientes-alerta-naranja-por-tormentas-fuertes-en-todo-el-territorio-provincial",
+      "title": "Corrientes: alerta naranja por tormentas fuertes en todo el territorio provincial",
+      "volanta": "PRONÓSTICO",
+      "date": "2026-12-30T11:27:14+00:00"
+    },
     {
       "id": "4507a95e",
       "image": "img/4507a95e.png",
@@ -531,15 +540,6 @@
       "title": "Paulo Dybala explicó por qué no fue con Oriana Sabatini a la boda de Rodrigo de Paul y Tini Stoessel",
       "volanta": "¿QUÉ PASÓ?",
       "date": "2026-12-26T17:28:20+00:00"
-    },
-    {
-      "id": "fabd0dfc",
-      "image": "img/fabd0dfc.png",
-      "image_sha": "40f739ec085097179c61162cd2bb35fb5e335e04",
-      "url": "https://www.radiodos.com.ar/219135-un-temporal-causo-serios-danos-en-localidad-del-interior-de-corrientes",
-      "title": "Un temporal causó serios daños en localidad del interior de Corrientes",
-      "volanta": "FENÓMENO EL NIÑO",
-      "date": "2026-12-26T15:05:35+00:00"
     }
   ]
 }
