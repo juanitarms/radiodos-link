@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-30T22:36:15+00:00",
+  "updated": "2026-12-31T11:31:42+00:00",
   "posts": [
+    {
+      "id": "cbb16de5",
+      "image": "img/cbb16de5.png",
+      "image_sha": "971949b1ad2e72e5bc743f71da4d38b9f8a0ba81",
+      "url": "https://www.radiodos.com.ar/219341-mas-de-800-policias-blindaran-la-ciudad-de-corrientes-con-operativos-para-el-ano-nuevo",
+      "title": "Más de 800 policías blindarán la ciudad de Corrientes con operativos para el Año Nuevo",
+      "volanta": "SEGURIDAD",
+      "date": "2026-12-31T11:31:42+00:00"
+    },
     {
       "id": "bab53c3d",
       "image": "img/bab53c3d.png",
@@ -531,15 +540,6 @@
       "title": "Cuba desafía a Estados Unidos tras el bombardeo: \"Moriremos en defensa de la patria\"",
       "volanta": "CONFLICTO",
       "date": "2026-12-28T17:50:32+00:00"
-    },
-    {
-      "id": "6c492263",
-      "image": "img/6c492263.png",
-      "image_sha": "e3c6512ffeff091825e551a26d2231ecc87c346a",
-      "url": "https://www.radiodos.com.ar/219212-comunicado-de-cancilleria-la-argentina-reafirma-su-apoyo-a-la-libertad-del-pueblo-cubano",
-      "title": "Comunicado de Cancillería: \"La Argentina reafirma su apoyo a la libertad del pueblo cubano\"",
-      "volanta": "CONFLICTO",
-      "date": "2026-12-28T17:49:50+00:00"
     }
   ]
 }
