@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T13:54:28+00:00",
+  "updated": "2026-12-31T14:18:00+00:00",
   "posts": [
+    {
+      "id": "24db7eac",
+      "image": "img/24db7eac.png",
+      "image_sha": "8e87639680710c1817aac9f9e22b9185cfcfc704",
+      "url": "https://www.radiodos.com.ar/219377-victoria-villarruel-tensiona-aun-mas-la-interna-libertaria-y-no-descarto-ser-candidata-el-proximo-ano",
+      "title": "Victoria Villarruel tensiona aún más la interna libertaria y no descartó ser candidata el próximo año",
+      "volanta": "ELECCIONES 2027",
+      "date": "2026-12-31T14:18:00+00:00"
+    },
     {
       "id": "2d467d35",
       "image": "img/2d467d35.png",
@@ -531,15 +540,6 @@
       "title": "Rechazan la prisión preventiva para el conductor acusado de matar a dos jóvenes en la Ruta 27",
       "volanta": "CORRIENTES",
       "date": "2026-12-28T21:53:12+00:00"
-    },
-    {
-      "id": "0962f5b4",
-      "image": "img/0962f5b4.png",
-      "image_sha": "b891810c81d4f1b2a9452067d99c564f7c74cbd7",
-      "url": "https://www.radiodos.com.ar/219217-claudio-polich-en-la-dos-la-situacion-es-compleja-en-extrema-pero-estamos-preparados-para-afrontarla",
-      "title": "Claudio Polich en La Dos: \"La situación es compleja en extrema, pero estamos preparados para afrontarla\"",
-      "volanta": "NOTA EN ESTUDIOS",
-      "date": "2026-12-28T21:52:30+00:00"
     }
   ]
 }
