@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T11:46:08+00:00",
+  "updated": "2026-12-31T12:07:11+00:00",
   "posts": [
+    {
+      "id": "8418995d",
+      "image": "img/8418995d.png",
+      "image_sha": "0020175b534169d8ccd057a977cc2b831f5589fc",
+      "url": "https://www.radiodos.com.ar/219347-disparo-a-mansalva-contra-voluntarios-que-llevaban-ayuda-a-familias-afectadas-por-la-creciente-en-el-interior-de-corrientes",
+      "title": "Disparó a mansalva contra voluntarios que llevaban ayuda a familias afectadas por la creciente en el interior de Corrientes",
+      "volanta": "INCOMPRENSIBLE",
+      "date": "2026-12-31T12:07:11+00:00"
+    },
     {
       "id": "800c08be",
       "image": "img/800c08be.png",
@@ -531,15 +540,6 @@
       "title": "En Curuzú Cuatiá, JP Valdés acompañó la asunción de un nuevo jefe militar",
       "volanta": "nuevo comandante de la 1ra División del Ejército",
       "date": "2026-12-28T20:19:32+00:00"
-    },
-    {
-      "id": "f1e177a5",
-      "image": "img/f1e177a5.png",
-      "image_sha": "a1988cf39594dd8b4d4100d0fb8d6dab190fd1e1",
-      "url": "https://www.radiodos.com.ar/219215-salud-publica-de-corrientes-recuerda-medidas-de-prevencion-ante-alacranes-y-ofidios",
-      "title": "Salud Pública de Corrientes recuerda medidas de prevención ante alacranes y ofidios",
-      "volanta": "DE INTERES",
-      "date": "2026-12-28T20:19:02+00:00"
     }
   ]
 }
