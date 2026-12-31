@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T14:33:39+00:00",
+  "updated": "2026-12-31T14:42:16+00:00",
   "posts": [
+    {
+      "id": "afe5de09",
+      "image": "img/afe5de09.png",
+      "image_sha": "0aa8d9ba10c9993cc79eb721f960b18f86188de8",
+      "url": "https://www.radiodos.com.ar/219378-paso-de-la-patria-la-provincia-continua-la-asistencia-a-los-afectados-por-el-nino-con-comida-caliente",
+      "title": "Paso de la Patria: La Provincia continúa la asistencia a los afectados por El Niño con comida caliente",
+      "volanta": "PASO DE LA PATRIA",
+      "date": "2026-12-31T14:42:16+00:00"
+    },
     {
       "id": "faf82ee2",
       "image": "img/faf82ee2.png",
@@ -531,15 +540,6 @@
       "title": "AMET solicita que Educación prorrogue los plazos para entregar documentación y habilite la vía digital",
       "volanta": "EN EL CONTEXTO DE INUNDACIONES",
       "date": "2026-12-28T21:55:06+00:00"
-    },
-    {
-      "id": "6dce33e4",
-      "image": "img/6dce33e4.png",
-      "image_sha": "7b911375a86f91ecc5a6996ffdc19abda2694b02",
-      "url": "https://www.radiodos.com.ar/219221-la-pena-de-velez-en-corrientes-lanzo-una-colecta-solidaria-para-asistir-a-los-inundados",
-      "title": "La Peña de Vélez en Corrientes lanzó una colecta solidaria para asistir a los inundados",
-      "volanta": "El Fortín es familia",
-      "date": "2026-12-28T21:54:33+00:00"
     }
   ]
 }
