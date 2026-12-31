@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T13:15:09+00:00",
+  "updated": "2026-12-31T13:54:28+00:00",
   "posts": [
+    {
+      "id": "2d467d35",
+      "image": "img/2d467d35.png",
+      "image_sha": "9f2de52e809d423a24a5cd01f9e1cb94a25766bd",
+      "url": "https://www.radiodos.com.ar/219367-los-pilotos-de-la-formula-1-eligieron-a-los-10-mejores-de-2026-que-puesto-ocupo-franco-colapinto",
+      "title": "Los pilotos de la Fórmula 1 eligieron a los 10 mejores de 2026: qué puesto ocupó Franco Colapinto",
+      "volanta": "LISTA",
+      "date": "2026-12-31T13:54:28+00:00"
+    },
     {
       "id": "27bd168c",
       "image": "img/27bd168c.png",
@@ -531,15 +540,6 @@
       "title": "Claudio Polich en La Dos: \"La situación es compleja en extrema, pero estamos preparados para afrontarla\"",
       "volanta": "NOTA EN ESTUDIOS",
       "date": "2026-12-28T21:52:30+00:00"
-    },
-    {
-      "id": "90392d0f",
-      "image": "img/90392d0f.png",
-      "image_sha": "d6f17e273f1204aac0add5811b8dbd4877b80fbf",
-      "url": "https://www.radiodos.com.ar/219218-juan-cruz-meza-visito-itati-compartio-con-hinchas-de-river-y-recibio-un-obsequio",
-      "title": "Juan Cruz Meza visitó Itatí, compartió con hinchas de River y recibió un obsequio",
-      "volanta": "este lunes",
-      "date": "2026-12-28T21:51:43+00:00"
     }
   ]
 }
