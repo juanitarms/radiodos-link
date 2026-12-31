@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T12:07:11+00:00",
+  "updated": "2026-12-31T12:29:50+00:00",
   "posts": [
+    {
+      "id": "55da16c7",
+      "image": "img/55da16c7.png",
+      "image_sha": "eeb11640c6b1319a83b378240396d9128badee86",
+      "url": "https://www.radiodos.com.ar/219344-imperio-bahiano-cierra-el-ano-con-un-desfile-solidario-por-los-inundados-de-el-paso",
+      "title": "Imperio Bahiano cierra el año con un Desfile Solidario por los inundados de \"El Paso\"",
+      "volanta": "Desde las 10:30",
+      "date": "2026-12-31T12:29:50+00:00"
+    },
     {
       "id": "8418995d",
       "image": "img/8418995d.png",
@@ -531,15 +540,6 @@
       "title": "Restringen el acceso a otro sector de la Costanera de Corrientes",
       "volanta": "CRECIDA HISTÓRICA DEL PARANA",
       "date": "2026-12-28T20:20:06+00:00"
-    },
-    {
-      "id": "713864e8",
-      "image": "img/713864e8.png",
-      "image_sha": "88c19394df420e77063d9a4eda021b9ba23e0d21",
-      "url": "https://www.radiodos.com.ar/219214-en-curuzu-cuatia-jp-valdes-acompano-la-asuncion-de-un-nuevo-jefe-militar",
-      "title": "En Curuzú Cuatiá, JP Valdés acompañó la asunción de un nuevo jefe militar",
-      "volanta": "nuevo comandante de la 1ra División del Ejército",
-      "date": "2026-12-28T20:19:32+00:00"
     }
   ]
 }
