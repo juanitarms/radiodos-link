@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T12:29:50+00:00",
+  "updated": "2026-12-31T12:56:16+00:00",
   "posts": [
+    {
+      "id": "e709a5db",
+      "image": "img/e709a5db.png",
+      "image_sha": "c1c1d9ace0fce741264c1c5dbf539a80ebed9ff6",
+      "url": "https://www.radiodos.com.ar/219354-donald-trump-no-oculta-su-pretension-de-controlar-america-latina-y-amenazo-con-una-reforzada-doctrina-monroe",
+      "title": "Donald Trump no oculta su pretensión de controlar América latina y amenazó con una \"reforzada Doctrina Monroe\"",
+      "volanta": "CONFLICTO",
+      "date": "2026-12-31T12:56:16+00:00"
+    },
     {
       "id": "55da16c7",
       "image": "img/55da16c7.png",
@@ -531,15 +540,6 @@
       "title": "La Iglesia creó una mesa técnica para acompañar la reglamentación contra la ludopatía y apuestas online",
       "volanta": "cuidado integral",
       "date": "2026-12-28T20:42:02+00:00"
-    },
-    {
-      "id": "a0286975",
-      "image": "img/a0286975.png",
-      "image_sha": "d67650f33d6b171c506c0d83cca3a02f6d2e790a",
-      "url": "https://www.radiodos.com.ar/219213-restringen-el-acceso-a-otro-sector-de-la-costanera-de-corrientes",
-      "title": "Restringen el acceso a otro sector de la Costanera de Corrientes",
-      "volanta": "CRECIDA HISTÓRICA DEL PARANA",
-      "date": "2026-12-28T20:20:06+00:00"
     }
   ]
 }
