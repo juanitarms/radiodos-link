@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T16:33:05+00:00",
+  "updated": "2026-12-31T19:41:25+00:00",
   "posts": [
+    {
+      "id": "64965338",
+      "image": "img/64965338.png",
+      "image_sha": "9a90e21234899de680e83a052aa3653a4634a521",
+      "url": "https://www.radiodos.com.ar/219374-valentin-yankelevich-publico-un-mensaje-intimo-pude-sacarme-una-mochila-que-nunca-me-correspondio-cargar",
+      "title": "Valentín Yankelevich publicó un mensaje íntimo: \"Pude sacarme una mochila que nunca me correspondió cargar\"",
+      "volanta": "A CORAZÓN ABIERTO",
+      "date": "2026-12-31T19:41:25+00:00"
+    },
     {
       "id": "add8882b",
       "image": "img/add8882b.png",
@@ -531,15 +540,6 @@
       "title": "El gabinete de la Municipalidad de Corrientes se reunió para coordinar tareas ante la creciente",
       "volanta": "ALERTA",
       "date": "2026-12-29T10:36:34+00:00"
-    },
-    {
-      "id": "56aca226",
-      "image": "img/56aca226.png",
-      "image_sha": "9dcf5b32d352601be0839ed809607ff59807172c",
-      "url": "https://www.radiodos.com.ar/219230-javier-milei-se-dirige-a-estados-unidos-para-respaldar-a-trump-en-medio-de-la-ofensiva-contra-cuba",
-      "title": "Javier Milei se dirige a Estados Unidos para respaldar a Trump en medio de la ofensiva contra Cuba",
-      "volanta": "TENSIÓN MUNDIAL",
-      "date": "2026-12-29T10:20:46+00:00"
     }
   ]
 }
