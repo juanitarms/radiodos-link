@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T14:22:40+00:00",
+  "updated": "2026-12-31T14:33:39+00:00",
   "posts": [
+    {
+      "id": "faf82ee2",
+      "image": "img/faf82ee2.png",
+      "image_sha": "4719baed8ab2269241864f5c76342fe2539f525d",
+      "url": "https://www.radiodos.com.ar/219350-polich-recorrio-barrios-de-la-zona-norte-y-superviso-la-asistencia-municipal-a-las-familias-afectadas-por-la-creciente",
+      "title": "Polich recorrió barrios de la zona norte y supervisó la asistencia municipal a las familias afectadas por la creciente",
+      "volanta": "CRECIENTE DEL PARANÁ",
+      "date": "2026-12-31T14:33:39+00:00"
+    },
     {
       "id": "6d654d39",
       "image": "img/6d654d39.png",
@@ -531,15 +540,6 @@
       "title": "La Peña de Vélez en Corrientes lanzó una colecta solidaria para asistir a los inundados",
       "volanta": "El Fortín es familia",
       "date": "2026-12-28T21:54:33+00:00"
-    },
-    {
-      "id": "fc92443a",
-      "image": "img/fc92443a.png",
-      "image_sha": "fb5908900faaeb12944213536b8429417b8843a1",
-      "url": "https://www.radiodos.com.ar/219222-corrientes-registro-la-mayor-caida-del-pais-en-ventas-de-supermercados-durante-octubre",
-      "title": "Corrientes registró la mayor caída del país en ventas de supermercados durante octubre",
-      "volanta": "crisis",
-      "date": "2026-12-28T21:53:54+00:00"
     }
   ]
 }
