@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T14:56:59+00:00",
+  "updated": "2026-12-31T16:33:05+00:00",
   "posts": [
+    {
+      "id": "add8882b",
+      "image": "img/add8882b.png",
+      "image_sha": "fc65bd38eb4cd0458a7050b4112eea3072a41bf2",
+      "url": "https://www.radiodos.com.ar/219378-paso-de-la-patria-la-provincia-continua-la-asistencia-a-los-afectados-por-el-nino-con-comida-caliente",
+      "title": "Paso de la Patria: La Provincia continúa la asistencia a los afectados por El Niño con comida caliente",
+      "volanta": "CRECIENTE",
+      "date": "2026-12-31T16:33:05+00:00"
+    },
     {
       "id": "10b6e0b3",
       "image": "img/10b6e0b3.png",
@@ -531,15 +540,6 @@
       "title": "Javier Milei se dirige a Estados Unidos para respaldar a Trump en medio de la ofensiva contra Cuba",
       "volanta": "TENSIÓN MUNDIAL",
       "date": "2026-12-29T10:20:46+00:00"
-    },
-    {
-      "id": "2da2a91c",
-      "image": "img/2da2a91c.png",
-      "image_sha": "238ef611653c087ad811042dbc194b2abfd7e3b8",
-      "url": "https://www.radiodos.com.ar/219223-la-confianza-en-el-gobierno-cayo-47-en-diciembre-y-retrocedio-a-194-puntos",
-      "title": "La confianza en el Gobierno cayó 4,7% en diciembre y retrocedió a 1,94 puntos",
-      "volanta": "informe",
-      "date": "2026-12-28T21:56:13+00:00"
     }
   ]
 }
