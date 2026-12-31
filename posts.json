@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T12:56:16+00:00",
+  "updated": "2026-12-31T13:15:09+00:00",
   "posts": [
+    {
+      "id": "27bd168c",
+      "image": "img/27bd168c.png",
+      "image_sha": "c83a785944a30f6dfd5144f45f8abfb8a0ebcad7",
+      "url": "https://www.radiodos.com.ar/219346-corrientes-un-auto-se-incrusto-contra-el-frente-de-una-casa",
+      "title": "Corrientes: un auto se incrustó contra el frente de una casa",
+      "volanta": "ESTA MAÑANA",
+      "date": "2026-12-31T13:15:09+00:00"
+    },
     {
       "id": "e709a5db",
       "image": "img/e709a5db.png",
@@ -531,15 +540,6 @@
       "title": "Juan Cruz Meza visitó Itatí, compartió con hinchas de River y recibió un obsequio",
       "volanta": "este lunes",
       "date": "2026-12-28T21:51:43+00:00"
-    },
-    {
-      "id": "6cb9c38e",
-      "image": "img/6cb9c38e.png",
-      "image_sha": "4dc15b8af5696192d2564b79c5491d9f6110c1ea",
-      "url": "https://www.radiodos.com.ar/219216-la-iglesia-creo-una-mesa-tecnica-para-acompanar-la-reglamentacion-contra-la-ludopatia-y-apuestas-online",
-      "title": "La Iglesia creó una mesa técnica para acompañar la reglamentación contra la ludopatía y apuestas online",
-      "volanta": "cuidado integral",
-      "date": "2026-12-28T20:42:02+00:00"
     }
   ]
 }
