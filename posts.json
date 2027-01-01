@@ -1,6 +1,15 @@
 {
-  "updated": "2027-01-01T14:53:55+00:00",
+  "updated": "2027-01-01T15:22:38+00:00",
   "posts": [
+    {
+      "id": "c8edf6fa",
+      "image": "img/c8edf6fa.png",
+      "image_sha": "a3c601011b5738ff1bfd5b8f64de0cad8540af34",
+      "url": "https://www.radiodos.com.ar/219392-el-saludo-de-j-p-valdes-en-el-inicio-de-2027",
+      "title": "EL SALUDO DE JP VALDÉS EN EL INICIO DE 2027",
+      "volanta": "AÑO NUEVO",
+      "date": "2027-01-01T15:22:38+00:00"
+    },
     {
       "id": "03ddfcee",
       "image": "img/03ddfcee.png",
@@ -531,15 +540,6 @@
       "title": "Corrientes en alerta por tormentas en toda la provincia",
       "volanta": "HOY Y MAÑANA",
       "date": "2026-12-29T11:09:15+00:00"
-    },
-    {
-      "id": "5f27917f",
-      "image": "img/5f27917f.png",
-      "image_sha": "bd666eb9c731955fd929761f6cbd9a1313daf8fe",
-      "url": "https://www.radiodos.com.ar/219231-un-policia-alcoholizado-protagonizo-un-siniestro-vial",
-      "title": "Un policía alcoholizado protagonizó un siniestro vial",
-      "volanta": "MERCEDES",
-      "date": "2026-12-29T10:49:46+00:00"
     }
   ]
 }
