@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T19:41:25+00:00",
+  "updated": "2027-01-01T14:53:55+00:00",
   "posts": [
+    {
+      "id": "03ddfcee",
+      "image": "img/03ddfcee.png",
+      "image_sha": "e45cd85487464345697848b8a00a786cd98bcc4d",
+      "url": "https://www.radiodos.com.ar/219389-inundaciones-en-corrientes-el-rio-parana-bajo-dos-centimetros-en-paso-de-la-patria",
+      "title": "Inundaciones en Corrientes: el río Paraná bajó dos centímetros en Paso de la Patria",
+      "volanta": "CIERTO ALIVIO",
+      "date": "2027-01-01T14:53:55+00:00"
+    },
     {
       "id": "64965338",
       "image": "img/64965338.png",
@@ -531,15 +540,6 @@
       "title": "Un policía alcoholizado protagonizó un siniestro vial",
       "volanta": "MERCEDES",
       "date": "2026-12-29T10:49:46+00:00"
-    },
-    {
-      "id": "af06baa0",
-      "image": "img/af06baa0.png",
-      "image_sha": "98cb69374c3c5021cfc05de8df48632e273eb39c",
-      "url": "https://www.radiodos.com.ar/219229-el-gabinete-de-la-municipalidad-de-corrientes-se-reunio-para-coordinar-tareas-ante-la-creciente",
-      "title": "El gabinete de la Municipalidad de Corrientes se reunió para coordinar tareas ante la creciente",
-      "volanta": "ALERTA",
-      "date": "2026-12-29T10:36:34+00:00"
     }
   ]
 }
